@@ -1,0 +1,5 @@
+protein,clade,localisation,n_domains,omega_first,omega_last,omega_min,omega_max,log_range,spearman,spearman_p,slope_per_domain,slope_z,endpoint_log_ratio,endpoint_se,endpoint_z,endpoint_p
+TGFBI,Chordata,secreted,4,0.045,0.1246,0.045,0.1434,1.159,0.8,0.2,0.3217,11.88,1.019,0.091,11.23,2.775996620837733e-29
+POSTN,Chordata,secreted,4,0.064,0.0934,0.064,0.1008,0.455,0.8,0.2,0.1184,4.28,0.378,0.088,4.28,1.847765669536906e-05
+Fas1,Arthropoda,membrane,4,0.1238,0.0561,0.055,0.1238,0.811,-0.8,0.2,-0.2694,-7.89,-0.792,0.109,-7.3,2.8847088162893463e-13
+Mfas,Arthropoda,membrane,4,0.0845,0.0568,0.0555,0.0845,0.421,-0.4,0.6,-0.1386,-4.79,-0.397,0.092,-4.29,1.7785389208801893e-05

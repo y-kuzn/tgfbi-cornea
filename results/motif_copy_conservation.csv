@@ -1,0 +1,4 @@
+window,mean_identity,mean_identity_FAS1_4,species_FAS1_4_higher,species_other_higher,species_tied,wilcoxon_p
+FAS1-2,0.9571,0.9857,25,5,96,0.0028260207743104815
+FAS1-1,0.9524,0.9857,23,2,101,0.0009637300380783699
+FAS1-3,0.8667,0.9857,59,2,65,2.1088916704831355e-10

@@ -1,0 +1,72 @@
+set,n_species
+"protein orthologues (conservation, motif)",126
+TGFBI codon alignment (selection),76
+matched TGFBI (paralogue comparison),62
+matched periostin (paralogue comparison),62
+
+lost between protein and codon set,50
+,Alligator_sinensis
+,Amphiprion_ocellaris
+,Athene_cunicularia
+,Austrofundulus_limnaeus
+,Bos_indicus
+,Bos_taurus
+,Camelus_ferus
+,Carlito_syrichta
+,Catharus_ustulatus
+,Chrysochloris_asiatica
+,Clupea_harengus
+,Corvus_moneduloides
+,Cricetulus_griseus
+,Cyanistes_caeruleus
+,Echeneis_naucrates
+,Electrophorus_electricus
+,Esox_lucius
+,Felis_catus
+,Gekko_japonicus
+,Geospiza_fortis
+,Gouania_willdenowi
+,Leptonychotes_weddellii
+,Lynx_canadensis
+,Meleagris_gallopavo
+,Neogale_vison
+,Neomonachus_schauinslandi
+,Neophocaena_asiaeorientalis
+,Odocoileus_virginianus
+,Oncorhynchus_mykiss
+,Oncorhynchus_tshawytscha
+,Oreochromis_niloticus
+,Orycteropus_afer
+,Oryctolagus_cuniculus
+,Pelodiscus_sinensis
+,Physeter_macrocephalus
+,Piliocolobus_tephrosceles
+,Pteropus_vampyrus
+,Pygocentrus_nattereri
+,Salarias_fasciatus
+,Sander_lucioperca
+,Scleropages_formosus
+,Sinocyclocheilus_rhinocerous
+,Sphaeramia_orbicularis
+,Terrapene_triunguis
+,Ursus_maritimus
+,Varanus_komodoensis
+,Vicugna_pacos
+,Xenopus_laevis
+,Zalophus_californianus
+,Zonotrichia_albicollis
+lost between codon and matched set,14
+,Anabas_testudineus
+,Astatotilapia_calliptera
+,Danio_rerio
+,Denticeps_clupeoides
+,Erinaceus_europaeus
+,Gadus_morhua
+,Lates_calcarifer
+,Laticauda_laticaudata
+,Leptobrachium_leishanense
+,Nothobranchius_furzeri
+,Pundamilia_nyererei
+,Stegastes_partitus
+,Takifugu_rubripes
+,Urocitellus_parryii

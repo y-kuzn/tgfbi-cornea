@@ -1,0 +1,127 @@
+name,accession,anchor1,status,pairs
+Homo_sapiens_Q15582,Q15582,Q,complete,2
+Sus_scrofa_O11780,O11780,Q,complete,2
+Mus_musculus_P82198,P82198,Q,complete,2
+Mesocricetus_auratus_A0A1U7QGF1,A0A1U7QGF1,Q,complete,2
+Cebus_imitator_A0A2K5SJU9,A0A2K5SJU9,Q,complete,2
+Rhinopithecus_roxellana_A0A2K6QJF0,A0A2K6QJF0,Q,complete,2
+Physeter_macrocephalus_A0A2Y9F537,A0A2Y9F537,Q,complete,2
+Delphinapterus_leucas_A0A2Y9PP27,A0A2Y9PP27,Q,complete,2
+Capra_hircus_A0A452DR78,A0A452DR78,Q,complete,2
+Ursus_americanus_A0A452RS38,A0A452RS38,Q,complete,2
+Monodon_monoceros_A0A4U1EVK4,A0A4U1EVK4,Q,complete,2
+Vombatus_ursinus_A0A4X2KJI5,A0A4X2KJI5,H,complete,2
+Aquila_chrysaetos_chrysaetos_A0A663FGZ5,A0A663FGZ5,Q,complete,2
+Podarcis_muralis_A0A670J4K4,A0A670J4K4,Q,complete,2
+Pseudonaja_textilis_A0A670ZD87,A0A670ZD87,K,complete,2
+Rhinolophus_ferrumequinum_A0A671E7U8,A0A671E7U8,Q,complete,2
+Strigops_habroptila_A0A672U2J5,A0A672U2J5,Q,complete,2
+Terrapene_triunguis_A0A674K7E8,A0A674K7E8,Q,complete,2
+Peromyscus_maniculatus_bairdii_A0A6I9LGH1,A0A6I9LGH1,Q,complete,2
+Octodon_degus_A0A6P3EUI6,A0A6P3EUI6,Q,complete,2
+Bison_bison_bison_A0A6P3HK78,A0A6P3HK78,Q,complete,2
+Mus_caroli_A0A6P5QNK4,A0A6P5QNK4,Q,complete,2
+Ficedula_albicollis_A0A803W8W8,A0A803W8W8,Q,insertion within window,1
+Balaenoptera_musculus_A0A8B8X4R8,A0A8B8X4R8,Q,complete,2
+Bos_grunniens_A0A8B9WEV7,A0A8B9WEV7,Q,complete,2
+Chelonoidis_abingdonii_A0A8C0GC54,A0A8C0GC54,Q,complete,2
+Canis_lupus_dingo_A0A8C0K3U8,A0A8C0K3U8,Q,complete,2
+Cricetulus_griseus_A0A8C2M6Q6,A0A8C2M6Q6,Q,complete,2
+Coturnix_japonica_A0A8C2SZM0,A0A8C2SZM0,Q,complete,2
+Chinchilla_lanigera_A0A8C2VUV6,A0A8C2VUV6,Q,complete,2
+Catagonus_wagneri_A0A8C3VVA3,A0A8C3VVA3,Q,complete,2
+Equus_asinus_A0A8C4MWT4,A0A8C4MWT4,Q,complete,2
+Gopherus_evgoodei_A0A8C4W0P5,A0A8C4W0P5,Q,complete,2
+Jaculus_jaculus_A0A8C5KLE2,A0A8C5KLE2,Q,complete,2
+Microcebus_murinus_A0A8C5UXB1,A0A8C5UXB1,Q,complete,2
+Marmota_marmota_marmota_A0A8C5YZA7,A0A8C5YZA7,Q,complete,2
+Moschus_moschiferus_A0A8C6D1V7,A0A8C6D1V7,Q,complete,2
+Nannospalax_galili_A0A8C6QLW0,A0A8C6QLW0,Q,complete,2
+Naja_naja_A0A8C6VJB1,A0A8C6VJB1,K,complete,2
+Neogale_vison_A0A8C7BNR8,A0A8C7BNR8,Q,complete,2
+Panthera_leo_A0A8C8W9R2,A0A8C8W9R2,Q,complete,2
+Prolemur_simus_A0A8C8Y8R3,A0A8C8Y8R3,Q,complete,2
+Phocoena_sinus_A0A8C9CIS1,A0A8C9CIS1,Q,complete,2
+Sciurus_vulgaris_A0A8D2B4M0,A0A8D2B4M0,Q,complete,2
+Urocitellus_parryii_A0A8D2HL34,A0A8D2HL34,Q,complete,2
+Xenopus_laevis_A0A8J0Q2K9,A0A8J0Q2K9,H,no model or PAE in cache,0
+Gallus_gallus_A0A8V0YG54,A0A8V0YG54,Q,complete,2
+Panthera_pardus_A0A9V1EAN4,A0A9V1EAN4,Q,complete,2
+Rattus_norvegicus_D4A8G5,D4A8G5,Q,sequence mismatch,0
+Equus_caballus_F6UMQ4,F6UMQ4,Q,complete,2
+Monodelphis_domestica_F7D796,F7D796,H,complete,2
+Myotis_lucifugus_G1PTH1,G1PTH1,K,complete,2
+Nomascus_leucogenys_G1RAG7,G1RAG7,Q,complete,2
+Loxodonta_africana_G3STD5,G3STD5,Q,complete,2
+Sarcophilus_harrisii_G3VMG6,G3VMG6,H,complete,2
+Cavia_porcellus_H0V5Z2,H0V5Z2,Q,complete,2
+Pongo_abelii_H2PGM2,H2PGM2,Q,complete,2
+Anolis_carolinensis_H9G4P1,H9G4P1,Q,complete,2
+Ictidomys_tridecemlineatus_I3M6R2,I3M6R2,Q,complete,2
+Mustela_putorius_furo_M3YEV6,M3YEV6,Q,complete,2
+Bos_taurus_P55906,P55906,Q,complete,2
+Danio_rerio_Q7T1R2,Q7T1R2,H,complete,2
+Oryctolagus_cuniculus_Q95215,Q95215,Q,complete,2
+Callithrix_jacchus_U3D692,U3D692,Q,complete,2
+Erinaceus_europaeus_A0A1S3WNT9,A0A1S3WNT9,Q,complete,2
+Carlito_syrichta_A0A1U7TH82,A0A1U7TH82,Q,complete,2
+Austrofundulus_limnaeus_A0A2I4CYD0,A0A2I4CYD0,H,complete,2
+Leptonychotes_weddellii_A0A2U3YLY3,A0A2U3YLY3,Q,complete,2
+Neomonachus_schauinslandi_A0A2Y9I0M6,A0A2Y9I0M6,Q,complete,2
+Neophocaena_asiaeorientalis_asiaeorien_A0A341C0D8,A0A341C0D8,Q,complete,2
+Lates_calcarifer_A0A4W6BMH1,A0A4W6BMH1,H,complete,2
+Athene_cunicularia_A0A663MTA1,A0A663MTA1,Q,complete,2
+Echeneis_naucrates_A0A665UKP6,A0A665UKP6,H,complete,2
+Lynx_canadensis_A0A667GF12,A0A667GF12,Q,complete,2
+Oreochromis_niloticus_A0A669CAV3,A0A669CAV3,H,complete,2
+Sphaeramia_orbicularis_A0A672YWC6,A0A672YWC6,H,complete,2
+Sinocyclocheilus_rhinocerous_A0A673ML98,A0A673ML98,H,complete,2
+Takifugu_rubripes_A0A674P739,A0A674P739,H,complete,2
+Ornithorhynchus_anatinus_A0A6I8NVP8,A0A6I8NVP8,Q,complete,2
+Clupea_harengus_A0A6P3WF98,A0A6P3WF98,H,complete,2
+Pteropus_vampyrus_A0A6P6CKG0,A0A6P6CKG0,Q,alignment gap,1
+Camelus_ferus_A0A8B8ST61,A0A8B8ST61,Q,complete,2
+Catharus_ustulatus_A0A8C3Y3B2,A0A8C3Y3B2,Q,complete,2
+Erpetoichthys_calabaricus_A0A8C4SIQ7,A0A8C4SIQ7,Y,complete,2
+Gadus_morhua_A0A8C5AL72,A0A8C5AL72,H,sequence mismatch,0
+Gouania_willdenowi_A0A8C5H7K4,A0A8C5H7K4,H,complete,2
+Laticauda_laticaudata_A0A8C5RYK6,A0A8C5RYK6,K,complete,2
+Nothobranchius_furzeri_A0A8C6KHC0,A0A8C6KHC0,H,complete,2
+Oncorhynchus_mykiss_A0A8C7TE63,A0A8C7TE63,H,complete,2
+Piliocolobus_tephrosceles_A0A8C9IJS2,A0A8C9IJS2,Q,complete,2
+Scleropages_formosus_A0A8C9TU37,A0A8C9TU37,H,insertion within window,1
+Sander_lucioperca_A0A8C9ZTA6,A0A8C9ZTA6,H,complete,2
+Chrysochloris_asiatica_A0A9B0TKS7,A0A9B0TKS7,Q,complete,2
+Anabas_testudineus_A0AAQ6IDW0,A0AAQ6IDW0,H,complete,2
+Denticeps_clupeoides_A0AAY4DCZ6,A0AAY4DCZ6,H,complete,2
+Electrophorus_electricus_A0AAY5ES76,A0AAY5ES76,Q,complete,2
+Felis_catus_A0ABI7XX41,A0ABI7XX41,Q,no model or PAE in cache,0
+Gekko_japonicus_A0ABM1KCR1,A0ABM1KCR1,Q,no model or PAE in cache,0
+Vicugna_pacos_A0ABM5CWW0,A0ABM5CWW0,Q,no model or PAE in cache,0
+Pelodiscus_sinensis_K7F7K2,K7F7K2,Q,sequence mismatch,0
+Alligator_sinensis_A0A1U7RQR3,A0A1U7RQR3,Q,complete,2
+Pygocentrus_nattereri_A0A3B4D561,A0A3B4D561,H,complete,2
+Pundamilia_nyererei_A0A3B4F1U4,A0A3B4F1U4,H,complete,2
+Stegastes_partitus_A0A3B4ZHT1,A0A3B4ZHT1,H,complete,2
+Esox_lucius_A0A3P9AIQ1,A0A3P9AIQ1,H,complete,2
+Callorhinchus_milii_A0A4W3HCF1,A0A4W3HCF1,Y,complete,2
+Macaca_mulatta_A0A5F8AMW0,A0A5F8AMW0,Q,complete,2
+Salarias_fasciatus_A0A672GD76,A0A672GD76,H,complete,2
+Taeniopygia_guttata_A0A674GMF2,A0A674GMF2,Q,complete,2
+Geospiza_fortis_A0A6I9HF92,A0A6I9HF92,Q,no model or PAE in cache,0
+Zalophus_californianus_A0A6J2E277,A0A6J2E277,Q,complete,2
+Bos_indicus_A0A6P5C4Y6,A0A6P5C4Y6,Q,no model or PAE in cache,0
+Phascolarctos_cinereus_A0A6P5KS29,A0A6P5KS29,H,complete,2
+Meleagris_gallopavo_A0A803YNW6,A0A803YNW6,Q,sequence mismatch,0
+Orycteropus_afer_afer_A0A8B7A1Z0,A0A8B7A1Z0,Q,complete,2
+Cyanistes_caeruleus_A0A8C0UR02,A0A8C0UR02,Q,complete,2
+Corvus_moneduloides_A0A8C3EHE9,A0A8C3EHE9,Q,complete,2
+Chrysemys_picta_bellii_A0A8C3FNL0,A0A8C3FNL0,Q,complete,2
+Leptobrachium_leishanense_A0A8C5PY00,A0A8C5PY00,H,complete,2
+Oncorhynchus_tshawytscha_A0A8C8GIQ3,A0A8C8GIQ3,H,complete,2
+Varanus_komodoensis_A0A8D2LG80,A0A8D2LG80,Q,complete,2
+Zonotrichia_albicollis_A0A8D2MQ75,A0A8D2MQ75,Q,complete,2
+Ursus_maritimus_A0A8M1F4J6,A0A8M1F4J6,Q,complete,2
+Amphiprion_ocellaris_A0AAQ5XIL5,A0AAQ5XIL5,H,complete,2
+Astatotilapia_calliptera_A0AAX7TM56,A0AAX7TM56,H,complete,2
+Odocoileus_virginianus_A0ABM4I103,A0ABM4I103,Q,no model or PAE in cache,0

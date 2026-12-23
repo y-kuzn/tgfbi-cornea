@@ -1,0 +1,9 @@
+partition,n_species,species_with_cys,mean_cys
+tgfbi_FAS1-1,62,62,1.0
+postn_FAS1-1,62,62,1.0
+tgfbi_FAS1-2,62,62,2.0
+postn_FAS1-2,62,62,2.0
+tgfbi_FAS1-3,62,62,2.0
+postn_FAS1-3,62,61,1.97
+tgfbi_FAS1-4,62,3,0.06
+postn_FAS1-4,62,0,0.0

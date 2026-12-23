@@ -1,0 +1,90 @@
+{
+ "transcript": "ENST00000379747",
+ "uniprot": "Q15063",
+ "protein_length": 836,
+ "window_protein": [
+  616,
+  620
+ ],
+ "window_sequence": "TTNGV",
+ "chrom": "13",
+ "start": 37579053,
+ "stop": 37579067,
+ "strand": -1,
+ "codons": [
+  "ACA",
+  "ACA",
+  "AAT",
+  "GGT",
+  "GTA"
+ ],
+ "dataset": "gnomad_r4",
+ "variants": [
+  {
+   "variant_id": "13-37579054-A-C",
+   "kind": "missense",
+   "protein_change": "V620G",
+   "allele_count": 8
+  },
+  {
+   "variant_id": "13-37579054-A-G",
+   "kind": "missense",
+   "protein_change": "V620A",
+   "allele_count": 1
+  },
+  {
+   "variant_id": "13-37579055-C-T",
+   "kind": "missense",
+   "protein_change": "V620I",
+   "allele_count": 2
+  },
+  {
+   "variant_id": "13-37579057-C-A",
+   "kind": "missense",
+   "protein_change": "G619V",
+   "allele_count": 1
+  },
+  {
+   "variant_id": "13-37579058-C-A",
+   "kind": "missense",
+   "protein_change": "G619C",
+   "allele_count": 0
+  },
+  {
+   "variant_id": "13-37579060-T-C",
+   "kind": "missense",
+   "protein_change": "N618S",
+   "allele_count": 1
+  },
+  {
+   "variant_id": "13-37579060-T-G",
+   "kind": "missense",
+   "protein_change": "N618T",
+   "allele_count": 6
+  },
+  {
+   "variant_id": "13-37579061-T-C",
+   "kind": "missense",
+   "protein_change": "N618D",
+   "allele_count": 1
+  },
+  {
+   "variant_id": "13-37579064-T-C",
+   "kind": "missense",
+   "protein_change": "T617A",
+   "allele_count": 2
+  },
+  {
+   "variant_id": "13-37579065-T-G",
+   "kind": "synonymous",
+   "protein_change": "T616T",
+   "allele_count": 9
+  },
+  {
+   "variant_id": "13-37579066-G-A",
+   "kind": "missense",
+   "protein_change": "T616I",
+   "allele_count": 1
+  }
+ ]
+}

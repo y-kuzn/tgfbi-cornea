@@ -1,0 +1,17 @@
+test,value
+"motif column ICTot, run1_ourMSA_models",0.934
+"motif column ICTot, run2_serverMSA_models",0.934
+"motif column ICTot, run3_ourMSA_crystal",0.934
+"positions with a different consensus state, run2_serverMSA_models",6
+"positions with a different consensus state, run3_ourMSA_crystal",2
+family motif column ICTot,0.691
+family motif column rank,22
+domains contributing at the motif column,129
+positions with a highly frustrated consensus state,1
+glycines at positive phi,81/91
+non-glycines at positive phi,1/38
+"odds ratio, positive phi against glycine",299.7
+"Fisher p, positive phi against glycine",6.06e-22
+"Mann-Whitney p, index by residue identity",7.94e-07
+"Fisher p, minimal frustration against glycine",6.16e-15
+"Mann-Whitney p, index by backbone region",0.000266

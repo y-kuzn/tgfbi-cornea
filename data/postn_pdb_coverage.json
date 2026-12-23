@@ -1,0 +1,25 @@
+{
+ "entries": {
+  "5YJG": {
+   "chain": "A",
+   "uniprot_first_observed": 38,
+   "uniprot_last_observed": 631,
+   "residues_observed": 594
+  },
+  "5YJH": {
+   "chain": "A",
+   "uniprot_first_observed": 33,
+   "uniprot_last_observed": 626,
+   "residues_observed": 594
+  },
+  "5WT7": {
+   "chain": "A",
+   "uniprot_first_observed": 493,
+   "uniprot_last_observed": 632,
+   "residues_observed": 140
+  }
+ },
+ "uniprot_length": 836,
+ "last_residue_in_any_structure": 632,
+ "residues_with_no_structure": 204
+}

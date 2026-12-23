@@ -1,0 +1,145 @@
+Third-party material shipped in data/
+=====================================
+
+Everything here is redistributed so that the analysis reproduces at the exact versions
+used, rather than at whatever the source serves later. Nothing here is our work and
+nothing here is relicensed by LICENSE.txt.
+
+
+Protein structures — PDB
+------------------------
+
+5NV6.cif, 7ASG.cif, 7AS7.cif, 7ASC.cif, 2VXP.cif, 2LTB.cif, 8HGA.cif, 8HIA.cif,
+9OEK.cif, 5YJG.pdb, 5YJH.pdb.
+
+Source: RCSB PDB / PDBe / PDBj. PDB coordinate data are released into the public domain
+(CC0 1.0) and may be redistributed without restriction. The structures are cited
+individually in the paper.
+
+
+AlphaFold models
+----------------
+
+data/afdb_q201/          119 TGFBIp monomer coordinate and PAE pairs, AFDB v6.
+                         These files are gzip-compressed without altering the
+                         original contents. See sources.csv in that directory.
+                         https://alphafold.ebi.ac.uk/download
+                         https://creativecommons.org/licenses/by/4.0/
+data/AF-Q15582.cif, data/AF-Q15582_pae.json  - human TGFBIp
+data/AF-Q15063.cif                           - human periostin
+frustraevo_outputs/run1_ourMSA_models.zip, run2_serverMSA_models.zip,
+frustraevo_outputs/run4_family.zip           - predicted coordinates for the FAS1
+                                               domains submitted to FrustraEvo, 129 of
+                                               them in the family run, redistributed
+                                               inside the archives the server returned
+
+Source: AlphaFold Protein Structure Database (EMBL-EBI / Google DeepMind), released
+under CC BY 4.0. The whole-protein models are used for the disordered C-terminal tail,
+which is not resolved crystallographically, and for the periostin comparison. The
+per-domain coordinates were cut from AlphaFold models of the FAS1 family proteins and
+are present here because the FrustraEvo output archives carry their input structures
+back with them; the accessions they came from are listed in the server inputs. Cite:
+Jumper et al., Nature 596:583 (2021); Varadi et al., Nucleic Acids Res (AFDB).
+
+
+AlphaMissense predictions
+-------------------------
+
+alphamissense_Q15582.tsv — the slice of the proteome-wide release for UniProt Q15582,
+12,977 rows.
+
+AlphaMissense predictions © 2023 DeepMind Technologies Limited. Licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). The non-commercial restriction that
+applied at first release was lifted on 13 March 2024.
+
+Changes made: the full release was filtered to the rows for Q15582 and no values were
+altered. This redistribution does not imply endorsement by DeepMind. Source:
+https://zenodo.org/records/8208688 and the AlphaMissense Database. Cite: Cheng et al.,
+Science 381:eadg7492 (2023).
+
+
+Ensembl
+-------
+
+tgfbi_orthologs.fasta, tgfbi_linsi.fasta, tgfbi_famsa.fasta, tgfbi_codon.fasta,
+tgfbi_codon_masked.fasta, tgfbi_prot.fasta, tgfbi_cds_ENST00000442011.json,
+postn_orthologue_lengths.csv.
+
+Source: Ensembl Compara and the Ensembl REST API. Ensembl data are freely available with
+no restriction on use or redistribution. Cite: Harrison et al., Nucleic Acids Res
+52:D891 (2024).
+
+
+gnomAD
+------
+
+gnomad_gene_constraint.csv, gnomad_windows_raw.json, postn_motif_window_gnomad.json.
+
+Source: gnomAD v4 (Broad Institute). gnomAD data are released into the public domain
+(CC0) and may be redistributed freely. Cite: Karczewski et al., Nature 581:434 (2020).
+
+
+UniProt
+-------
+
+Sequences for Q15582, Q15063, Q8WZ42, P10674, Q86B94, Q9NY15 and the FAS1 family set.
+UniProt is distributed under CC BY 4.0. Cite: The UniProt Consortium, Nucleic Acids Res
+51:D523 (2023).
+
+
+Curated dystrophy variants
+--------------------------
+
+kheir_table1.csv — one row per published report, re-extracted by us from table 1 of
+Kheir et al., Hum Mutat 40:675–693 (2019), doi:10.1002/humu.23737.
+
+This is a re-extraction of factual content — variant, phenotype, zygosity, originating
+report and source page — not a copy of the article, its formatting or its text. The
+underlying observations are the primary case reports, which Kheir et al. aggregated and
+which the reference column names row by row. The page number is retained in every row so
+that each assignment can be checked against the source. Cite Kheir et al. for the
+phenotypes.
+
+lovd_not_in_kheir.csv — distinct protein changes listed in the LOVD TGFBI database and
+absent from the curated table. LOVD content is community-submitted and openly available;
+the entries are used here only as counts per domain.
+
+
+Prediction-server outputs
+-------------------------
+
+camsol_intrinsic_tgfbi.tsv — CamSol intrinsic solubility, computed by us for the
+sequences of this study with the public CamSol server at pH 7.0, and shipped exactly as
+returned. Cite: Sormanni et al., J Mol Biol 427:478 (2015). The server is provided for
+academic use by the Vendruscolo group, University of Cambridge; the file here is the
+prediction for our own input sequences.
+
+mcsm_stability_5nv6.tsv — mCSM ΔΔG, computed by us on PDB 5NV6 chain A with the public
+mCSM server and shipped exactly as returned. Cite: Pires et al., Bioinformatics 30:335
+(2014).
+
+In both cases the content is a prediction made for sequences and coordinates that are
+themselves public, obtained through the normal public interface of the service.
+
+
+
+NMR chemical-shift assignments
+------------------------------
+
+data/nmr/kang2020_table1_amide.csv contains the factual backbone amide assignments
+transcribed from Table 1 of Kang et al., J Korean Magn Reson Soc 24:1–8 (2020),
+doi:10.6564/JKMRS.2020.24.1.001. See data/nmr/README.md for provenance and field definitions.
+
+data/nmr/bmr18466_3.str, bmr18467_3.str and bmr11311_3.str are BioMagResBank deposits.
+BMRB follows the wwPDB public-domain policy (CC0 1.0). Cite the individual deposits:
+https://doi.org/10.13018/BMR18466, https://doi.org/10.13018/BMR18467 and
+https://doi.org/10.13018/BMR11311. See https://bmrb.io/bmrb/.
+
+
+Software used
+-------------
+
+HyPhy (Kosakovsky Pond et al.), IQ-TREE 2 (Minh et al.), ModelFinder, UFBoot2, MAFFT
+(Katoh & Standley), FAMSA (Deorowicz et al.), Biopython (Cock et al.), NumPy, SciPy,
+pandas, statsmodels, Matplotlib. None of these is redistributed here; the versions used
+are recorded in the README.

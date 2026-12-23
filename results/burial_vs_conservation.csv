@@ -1,0 +1,9 @@
+quantity,median_amyloid,median_granular,p_mannwhitney
+accessibility,0.0415,0.4421,0.000166
+conservation,0.9841,0.9048,0.0319
+"accessibility vs conservation, Spearman",-0.326,,0.0308
+"logL, conservation only",-21.743,0.078,
+"logL, accessibility only",-13.383,0.432,
+"logL, accessibility + conservation",-13.34,0.434,
+"LR, accessibility added to conservation",16.81,1,4.14e-05
+"LR, conservation added to accessibility",0.09,1,0.769

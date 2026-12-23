@@ -1,0 +1,11 @@
+gene,partition,n_species,n_codons,mean_occupancy,p10_occupancy,min_occupancy,n_below_0.5,n_below_0.8
+tgfbi,EMI-CROPT,62,64,0.8616,0.0161,0.0161,9,9
+tgfbi,FAS1-1,62,134,0.9982,1.0,0.7581,0,1
+tgfbi,FAS1-2,62,133,0.9925,1.0,0.0,1,1
+tgfbi,FAS1-3,62,127,0.9749,1.0,0.0,3,3
+tgfbi,FAS1-4,62,137,0.9562,1.0,0.0161,6,6
+postn,EMI-CROPT,62,67,0.8972,0.6065,0.0161,7,7
+postn,FAS1-1,62,156,0.8495,0.0,0.0,23,23
+postn,FAS1-2,62,132,0.9956,0.9839,0.9839,0,0
+postn,FAS1-3,62,124,0.9982,0.9839,0.9839,0,0
+postn,FAS1-4,62,134,0.9911,1.0,0.0,1,1

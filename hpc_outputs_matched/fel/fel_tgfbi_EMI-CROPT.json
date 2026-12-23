@@ -1,0 +1,1450 @@
+{
+ "MLE":{
+   "content":{
+     "0":      [
+[1.355438135090143, 0.04563250384078479, 0.3471425516451051, 17.23960051837314, 3.294961412791952e-05, 8.867302761786656],
+      [0, 0, 0, 0, 1, 0],
+      [0, 0, 0, 0, 1, 0],
+      [0, 0, 0, 0, 1, 0],
+      [0, 0, 0, 0, 1, 0],
+      [0, 0, 0, 0, 1, 0],
+      [0, 0, 0, 0, 1, 0],
+      [0, 0, 0, 0, 1, 0],
+      [0, 0, 0, 0, 1, 0],
+      [0, 0, 0, 0, 1, 0],
+      [0.3008288726936264, 0.06102359527941061, 0.1092046179331178, 3.500809306884108, 0.06133884710906945, 2.789489233195956],
+      [1.830362111356103, 0.06038518729918754, 0.2586298118564207, 22.74281730815763, 1.851950492626209e-06, 6.606360511226987],
+      [0.9896051611582396, 0.04067104572094869, 0.2114426332561576, 16.49741580081704, 4.87164274339813e-05, 5.401025708160851],
+      [1.35062089116144, 0.01863963797457374, 0.2993370666172507, 26.14719716559846, 3.163559767482838e-07, 7.6461741291625],
+      [0.6047216534095206, 0.01994570790449068, 0.1720680629623436, 15.25962693375563, 9.369795558133998e-05, 4.39525377309873],
+      [0.8743306700578297, 0.02052381617899696, 0.189195561197297, 17.01070739793988, 3.716961674782304e-05, 4.832753329639885],
+      [0.5199807276328192, 0.07721999472790113, 0.1529884864619378, 3.983413718250773, 0.04595034808005827, 3.907890928659161],
+      [1.19886371246193, 0.04929858275478764, 0.2058632680072326, 12.90648530264627, 0.0003274455855827307, 5.258508115182542],
+      [0.6384681821485381, 0.2337646563715501, 0.3587812613691289, 2.970729838489987, 0.08478359620549536, 9.164598389736566],
+      [1.629002128349534, 0.2108131862356065, 0.5653604217640885, 13.46245182259031, 0.0002433854922704315, 14.44139304028261],
+      [1.231092336516298, 0.0289229381722804, 0.2719548151994819, 21.00246539340638, 4.586927429106602e-06, 6.946730305666769],
+      [1.545530882507615, 0.09993368675106544, 0.3247745260881977, 16.92822221468211, 3.882011170242006e-05, 8.295940784245929],
+      [0.8185941043083876, 0.0658543367996034, 0.126246773240204, 6.328136818721546, 0.0118837100445548, 3.224808816189098],
+      [0.2382559421829089, 0.3086343408578675, 0.3024262877008286, 0.05437857437200933, 0.8156122086579212, 7.72508424408896],
+      [1.405761525349048, 0.02805324084646231, 0.1418555947746136, 13.29462893012131, 0.0002661675190172019, 3.623515761345749],
+      [1.070360660235483, 0.04678455171318649, 0.1464147553762267, 10.54270993207972, 0.001166472630648063, 3.739973560029683],
+      [0.494641467833465, 0.1397217544442566, 0.1752560521397042, 1.514430541707128, 0.21846426785217, 4.476686789889639],
+      [0.7345923967475048, 0.07229043855773756, 0.2014320197289896, 9.805154499057153, 0.001740234156376363, 5.145317669615969],
+      [0.5044813433803905, 0.06251360266012233, 0.1056655902734471, 3.484627895979884, 0.06194128544457289, 2.699089397186453],
+      [0.1280974896033811, 0.02418742837220098, 0.03887279455056976, 0.9394951200226807, 0.3324077177480168, 0.9929547295285963],
+      [1.684647736747578, 0.04006075599331501, 0.2004568247107192, 19.41868506888881, 1.049749737469519e-05, 5.120407587467264],
+      [0.4133859552228365, 0.1119434933048327, 0.1619568473651694, 1.779437871628716, 0.1822183677800316, 4.136975986163796],
+      [476.7747803634982, 0.05455915809000701, 0.05278117595108871, 0.1572470803646482, 0.6917038143108323, 1.348226153963155],
+      [0.3727358479225921, 0.04842536273956776, 0.08264017345359362, 2.753808952990312, 0.09702304592363442, 2.110935219053003],
+      [1.314877787408606, 0.1102992430317558, 0.2346794276998686, 8.74431259342974, 0.003105691523965448, 5.99457925142234],
+      [0.9648393997324071, 0.0706070406816572, 0.2232462772534063, 10.87782998213966, 0.0009732220696903049, 5.702534366548986],
+      [2.612600381363746, 0.0215174466602218, 0.2696155627146913, 29.87172714437409, 4.615950077724307e-08, 6.886977158377282],
+      [0.07161714677238942, 0.06984626696497319, 0.06178685588953849, 0.003848325001385433, 0.9505350638321302, 1.578264477445959],
+      [3.039334507988966, 0.04545069230863204, 0.5062788867908538, 41.524197363005, 1.164209839643604e-10, 12.93223244975277],
+      [1.037728165106586, 5.279509003819823e-06, 0.2226556444180242, 26.40058041109903, 2.774570967423173e-07, 5.687447422734215],
+      [1.042582417817344, 0.04196917392213826, 0.138855909553989, 12.79483898137577, 0.0003475768980996108, 3.546892723013854],
+      [2.42229696427515, 0.1989487726232662, 0.7406507110429006, 17.44649237078798, 2.955090530754045e-05, 18.91895437314237],
+      [0.3842142864072537, 0.02397307259477294, 0.1079871585058885, 8.309224477567973, 0.0039444229779797, 2.758390823363239],
+      [0.7565151937254859, 0.1620500665482809, 0.3280594574286854, 3.869890955213108, 0.04915971529646379, 8.37985006188921],
+      [0.2114797050220809, 0.03795314302299463, 0.06336567968026208, 2.088100389045607, 0.148450558651086, 1.618593467636045],
+      [1.66491374293571, 0.0860724774351766, 0.2602437701429176, 11.14742153428418, 0.0008414855510919805, 6.647586966190351],
+      [3.726278534097874, 2.188513936894601e-06, 0.4785970971334644, 46.04721707931324, 1.154365492084253e-11, 12.22513731342645],
+      [0.6697964121086053, 2.861497628961116e-08, 0.05362074288731194, 13.39763318374474, 0.0002519420041386944, 1.369671794023691],
+      [1.759454780626402, 1.314172914821206e-06, 0.1798952730338759, 30.411947501541, 3.493697420253739e-08, 4.595189624107106],
+      [1.123523399822116, 0.0190630659893248, 0.2524938846874807, 21.62311480476231, 3.318286492692835e-06, 6.449626271435818],
+      [0.8326042585200207, 0.03319618524249146, 0.2563835372332133, 17.77447400825933, 2.486975472837383e-05, 6.548982361888336],
+      [0.8937482382559447, 1.01657532666226e-07, 0.2296773314773632, 24.60229726356721, 7.04676774709867e-07, 5.866807241225529],
+      [0.6223839695955399, 0.05197485684351725, 0.2108758885162948, 8.059878239709988, 0.00452562249838584, 5.386548954524056],
+      [3.582868271685053, 0.1316784960226981, 0.5559458323320265, 23.41396151971442, 1.306270353107486e-06, 14.20090965823569],
+      [1.105193951347795, 0.07884214811616844, 0.2478406234610133, 8.398802144970404, 0.003754683438207396, 6.330764795280771],
+      [0.7090066925442872, 0.07443019683759673, 0.2738074101361868, 8.41428623633675, 0.003722839222821128, 6.99405242195838],
+      [1.641103268660832, 0.03326264542021812, 0.3799408259471422, 30.92656112321757, 2.67978994550333e-08, 9.705091811046206],
+      [0.5588736968838274, 0.04852512132780624, 0.2214031902628133, 7.543950033353582, 0.006021189812586036, 5.655455118313789],
+      [0.5105156730103979, 0.07520379266854139, 0.1568296878621141, 3.313412317753894, 0.06871666653616504, 4.006009397924731],
+      [1.328534880726258, 0.04783126397770826, 0.2649634510828395, 13.2775881772863, 0.000268597817765448, 6.768145047114144],
+      [0.2405824428279864, 0.05139654093426654, 0.1053374644617265, 2.144413425205236, 0.1430897169778331, 2.6907078521909],
+      [2.801173336248027, 0.04623800032480201, 0.4675278399642275, 30.23195968361865, 3.833403028341564e-08, 11.9423876067064],
+      [1.092789508556011, 1.423514060766841e-05, 0.2122081499265972, 36.41343894947242, 1.59598967375274e-09, 5.420579830966636],
+      [0.292469731730196, 2.983136561350862e-08, 0.05614759620513501, 10.48853578178825, 0.001201175257074305, 1.434216959396184] 
+      ]
+    },
+   "headers":    [
+["alpha", "Synonymous substitution rate at a site"],
+    ["beta", "Non-synonymous substitution rate at a site"],
+    ["alpha=beta", "The rate estimate under the neutral model"],
+    ["LRT", "Likelihood ratio test statistic for beta = alpha, versus beta &neq; alpha"],
+    ["p-value", "Asymptotic p-value for evidence of selection, i.e. beta &neq; alpha"],
+    ["Total branch length", "The total length of branches contributing to inference at this site, and used to scale dN-dS"] 
+    ]
+  },
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond and Simon DW Frost",
+   "citation":"Not So Different After All: A Comparison of Methods for Detecting Amino Acid Sites Under Selection (2005). _Mol Biol Evol_ 22 (5): 1208-1222",
+   "contact":"spond@temple.edu",
+   "info":"FEL (Fixed Effects Likelihood)\n    estimates site-wise synonymous (&alpha;) and non-synonymous (&beta;) rates, and\n    uses a likelihood ratio test to determine if beta &neq; alpha at a site.\n    The estimates aggregate information over all branches,\n    so the signal is derived from\n    pervasive diversification or conservation. A subset of branches can be selected\n    for testing as well, in which case an additional (nuisance) parameter will be\n    inferred -- the non-synonymous rate on branches NOT selected for testing.\n    Multiple partitions within a NEXUS file are also supported\n    for recombination - aware analysis. Version 2.5 adds MH support. Version 2.6 adds substitution mapping.\n    ",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "settings":{
+     "ci":0,
+     "multihit":"None",
+     "pvalue":0.1,
+     "resample":0,
+     "site-filter":{
+       "site-filter":null,
+       "site-save-filter":null
+      },
+     "srv":1
+    },
+   "version":"2.6"
+  },
+ "branch attributes":{
+   "0":{
+     "Anolis_carolinensis":{
+       "Global MG94xREV":0.04016767004111472,
+       "Nucleotide GTR":0.04542856821382813,
+       "original name":"Anolis_carolinensis"
+      },
+     "Aquila_chrysaetos_chrysaetos":{
+       "Global MG94xREV":0.007093541068320549,
+       "Nucleotide GTR":0.007221760632551748,
+       "original name":"Aquila_chrysaetos_chrysaetos"
+      },
+     "Balaenoptera_musculus":{
+       "Global MG94xREV":0.008254779954944306,
+       "Nucleotide GTR":0.01084521113507491,
+       "original name":"Balaenoptera_musculus"
+      },
+     "Bison_bison_bison":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Bison_bison_bison"
+      },
+     "Bos_grunniens":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Bos_grunniens"
+      },
+     "Callithrix_jacchus":{
+       "Global MG94xREV":0.006233248973563847,
+       "Nucleotide GTR":0.006468702454368344,
+       "original name":"Callithrix_jacchus"
+      },
+     "Callorhinchus_milii":{
+       "Global MG94xREV":0.4843630140456077,
+       "Nucleotide GTR":0.2350312619685,
+       "original name":"Callorhinchus_milii"
+      },
+     "Canis_lupus_dingo":{
+       "Global MG94xREV":0.03479537087878992,
+       "Nucleotide GTR":0.03378343119782359,
+       "original name":"Canis_lupus_dingo"
+      },
+     "Capra_hircus":{
+       "Global MG94xREV":0.006183752670622364,
+       "Nucleotide GTR":0.006090076472884873,
+       "original name":"Capra_hircus"
+      },
+     "Catagonus_wagneri":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":0.001385353461675715,
+       "original name":"Catagonus_wagneri"
+      },
+     "Cavia_porcellus":{
+       "Global MG94xREV":0.04783280503300506,
+       "Nucleotide GTR":0.04266222012331265,
+       "original name":"Cavia_porcellus"
+      },
+     "Cebus_imitator":{
+       "Global MG94xREV":0.01186562726366595,
+       "Nucleotide GTR":0.01183348515473798,
+       "original name":"Cebus_imitator"
+      },
+     "Chelonoidis_abingdonii":{
+       "Global MG94xREV":0.005898806593501782,
+       "Nucleotide GTR":0.006144242844603473,
+       "original name":"Chelonoidis_abingdonii"
+      },
+     "Chinchilla_lanigera":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Chinchilla_lanigera"
+      },
+     "Chrysemys_picta_bellii":{
+       "Global MG94xREV":0.01202971063492116,
+       "Nucleotide GTR":0.01234177918588055,
+       "original name":"Chrysemys_picta_bellii"
+      },
+     "Coturnix_japonica":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":0.005288881320727975,
+       "original name":"Coturnix_japonica"
+      },
+     "Delphinapterus_leucas":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Delphinapterus_leucas"
+      },
+     "Equus_asinus":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Equus_asinus"
+      },
+     "Equus_caballus":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Equus_caballus"
+      },
+     "Erpetoichthys_calabaricus":{
+       "Global MG94xREV":0.4057287808150984,
+       "Nucleotide GTR":0.210917556248149,
+       "original name":"Erpetoichthys_calabaricus"
+      },
+     "Ficedula_albicollis":{
+       "Global MG94xREV":0.006134264733627414,
+       "Nucleotide GTR":0.006142674180711119,
+       "original name":"Ficedula_albicollis"
+      },
+     "Gallus_gallus":{
+       "Global MG94xREV":0.01892030597131947,
+       "Nucleotide GTR":0.01319839026054636,
+       "original name":"Gallus_gallus"
+      },
+     "Gopherus_evgoodei":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Gopherus_evgoodei"
+      },
+     "Homo_sapiens":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Homo_sapiens"
+      },
+     "Ictidomys_tridecemlineatus":{
+       "Global MG94xREV":0.006196733233159675,
+       "Nucleotide GTR":0.006081802042937299,
+       "original name":"Ictidomys_tridecemlineatus"
+      },
+     "Jaculus_jaculus":{
+       "Global MG94xREV":0.03505528091399812,
+       "Nucleotide GTR":0.03406261344234052,
+       "original name":"Jaculus_jaculus"
+      },
+     "Loxodonta_africana":{
+       "Global MG94xREV":0.0142457555874035,
+       "Nucleotide GTR":0.01334024234275086,
+       "original name":"Loxodonta_africana"
+      },
+     "Macaca_mulatta":{
+       "Global MG94xREV":3.801296276130212,
+       "Nucleotide GTR":0.8846527769519644,
+       "original name":"Macaca_mulatta"
+      },
+     "Marmota_marmota_marmota":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Marmota_marmota_marmota"
+      },
+     "Mesocricetus_auratus":{
+       "Global MG94xREV":0.03279897777316373,
+       "Nucleotide GTR":0.0293591007347917,
+       "original name":"Mesocricetus_auratus"
+      },
+     "Microcebus_murinus":{
+       "Global MG94xREV":0.04377205002457571,
+       "Nucleotide GTR":0.03770351273323248,
+       "original name":"Microcebus_murinus"
+      },
+     "Monodelphis_domestica":{
+       "Global MG94xREV":0.05000034309201429,
+       "Nucleotide GTR":0.0500420307447964,
+       "original name":"Monodelphis_domestica"
+      },
+     "Monodon_monoceros":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Monodon_monoceros"
+      },
+     "Moschus_moschiferus":{
+       "Global MG94xREV":0.007526428970301604,
+       "Nucleotide GTR":0.01081921575820432,
+       "original name":"Moschus_moschiferus"
+      },
+     "Mus_caroli":{
+       "Global MG94xREV":0.01271866517174905,
+       "Nucleotide GTR":0.01235931234166174,
+       "original name":"Mus_caroli"
+      },
+     "Mus_musculus":{
+       "Global MG94xREV":0.006067168172972739,
+       "Nucleotide GTR":0.00611536473711361,
+       "original name":"Mus_musculus"
+      },
+     "Mustela_putorius_furo":{
+       "Global MG94xREV":0.01361263914178501,
+       "Nucleotide GTR":0.01527856525357968,
+       "original name":"Mustela_putorius_furo"
+      },
+     "Myotis_lucifugus":{
+       "Global MG94xREV":0.02612917771348423,
+       "Nucleotide GTR":0.02459420780658834,
+       "original name":"Myotis_lucifugus"
+      },
+     "Naja_naja":{
+       "Global MG94xREV":0.0107225301770356,
+       "Nucleotide GTR":0.01227075436022646,
+       "original name":"Naja_naja"
+      },
+     "Nannospalax_galili":{
+       "Global MG94xREV":0.03294541478721231,
+       "Nucleotide GTR":0.02956234041381732,
+       "original name":"Nannospalax_galili"
+      },
+     "Node101":{
+       "Global MG94xREV":0.04640960468213662,
+       "Nucleotide GTR":0.04775678539168608
+      },
+     "Node102":{
+       "Global MG94xREV":0.01306968128963589,
+       "Nucleotide GTR":0.01068240442653914
+      },
+     "Node104":{
+       "Global MG94xREV":0.01320163017499594,
+       "Nucleotide GTR":0.01263684075529378
+      },
+     "Node109":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":0.0312457058678938
+      },
+     "Node112":{
+       "Global MG94xREV":0.07931957177223983,
+       "Nucleotide GTR":0.06989112030367621
+      },
+     "Node117":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":0.003790990124209104
+      },
+     "Node118":{
+       "Global MG94xREV":0.07206394258211044,
+       "Nucleotide GTR":0.07009561887366941
+      },
+     "Node12":{
+       "Global MG94xREV":0.02384893052910198,
+       "Nucleotide GTR":0.01919890106065138
+      },
+     "Node15":{
+       "Global MG94xREV":0.02799625832591149,
+       "Nucleotide GTR":0.02598853270643244
+      },
+     "Node17":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":0.00456383660221986
+      },
+     "Node18":{
+       "Global MG94xREV":0.07999257944994169,
+       "Nucleotide GTR":0.0612967353523545
+      },
+     "Node19":{
+       "Global MG94xREV":0.0113536863661334,
+       "Nucleotide GTR":0.0112758465691375
+      },
+     "Node2":{
+       "Global MG94xREV":0.07678152009050888,
+       "Nucleotide GTR":0.06806768313523105
+      },
+     "Node20":{
+       "Global MG94xREV":0.006181686401026201,
+       "Nucleotide GTR":0.006095315330064413
+      },
+     "Node23":{
+       "Global MG94xREV":0.02479883508153088,
+       "Nucleotide GTR":0.02027846227413823
+      },
+     "Node25":{
+       "Global MG94xREV":0.03463256243345229,
+       "Nucleotide GTR":0.03123334886854983
+      },
+     "Node27":{
+       "Global MG94xREV":0.011788313406685,
+       "Nucleotide GTR":0.007583685489670998
+      },
+     "Node3":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":0.01261529482553422
+      },
+     "Node32":{
+       "Global MG94xREV":0.01306224166913804,
+       "Nucleotide GTR":0.0124413482606188
+      },
+     "Node33":{
+       "Global MG94xREV":0.01178194069608011,
+       "Nucleotide GTR":0.007627236881499245
+      },
+     "Node34":{
+       "Global MG94xREV":0.007008807786669701,
+       "Nucleotide GTR":0.006240316198131289
+      },
+     "Node39":{
+       "Global MG94xREV":0.04334972406961659,
+       "Nucleotide GTR":0.04083759797642528
+      },
+     "Node4":{
+       "Global MG94xREV":0.104167025985106,
+       "Nucleotide GTR":0.07345020822640637
+      },
+     "Node43":{
+       "Global MG94xREV":0.008523769861486131,
+       "Nucleotide GTR":0.01572774916162811
+      },
+     "Node44":{
+       "Global MG94xREV":0.03436206258496888,
+       "Nucleotide GTR":0.03179080082003267
+      },
+     "Node45":{
+       "Global MG94xREV":0.01452095610845091,
+       "Nucleotide GTR":0.01890032331533495
+      },
+     "Node5":{
+       "Global MG94xREV":0.02942482198423017,
+       "Nucleotide GTR":0.03116587741828819
+      },
+     "Node50":{
+       "Global MG94xREV":0.01905274814163283,
+       "Nucleotide GTR":0.00898513436966124
+      },
+     "Node53":{
+       "Global MG94xREV":0.02495522078243619,
+       "Nucleotide GTR":0.01523633104182125
+      },
+     "Node59":{
+       "Global MG94xREV":0.02074855810234828,
+       "Nucleotide GTR":0.01888443110341774
+      },
+     "Node6":{
+       "Global MG94xREV":0.006138378751826784,
+       "Nucleotide GTR":0.006293593638969836
+      },
+     "Node62":{
+       "Global MG94xREV":0.04615257652745731,
+       "Nucleotide GTR":0.04347709979590834
+      },
+     "Node66":{
+       "Global MG94xREV":0.006232084512032822,
+       "Nucleotide GTR":0.00647087008273567
+      },
+     "Node71":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":0.003946933749984291
+      },
+     "Node76":{
+       "Global MG94xREV":0.01030408656729821,
+       "Nucleotide GTR":0.0105070849503151
+      },
+     "Node77":{
+       "Global MG94xREV":0.02596182326539413,
+       "Nucleotide GTR":0.02254133881191871
+      },
+     "Node79":{
+       "Global MG94xREV":0.007978268494373943,
+       "Nucleotide GTR":0.00768570706406786
+      },
+     "Node82":{
+       "Global MG94xREV":0.002970490870197792,
+       "Nucleotide GTR":0.004118767880560612
+      },
+     "Node84":{
+       "Global MG94xREV":0.01984224144905204,
+       "Nucleotide GTR":0.01822091571280017
+      },
+     "Node85":{
+       "Global MG94xREV":0.02494095736222132,
+       "Nucleotide GTR":0.02361713727577502
+      },
+     "Node86":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":0.004325110380647063
+      },
+     "Node89":{
+       "Global MG94xREV":0.01061050268192264,
+       "Nucleotide GTR":0.007633414027931002
+      },
+     "Node9":{
+       "Global MG94xREV":0.008185997946669183,
+       "Nucleotide GTR":0.007344018074653499
+      },
+     "Node90":{
+       "Global MG94xREV":0.006018218779125704,
+       "Nucleotide GTR":0.006101503657470092
+      },
+     "Node95":{
+       "Global MG94xREV":0.0136477494269059,
+       "Nucleotide GTR":0.01253018625432631
+      },
+     "Node96":{
+       "Global MG94xREV":0.03392160973265457,
+       "Nucleotide GTR":0.03143635142097334
+      },
+     "Nomascus_leucogenys":{
+       "Global MG94xREV":0.01832177440203719,
+       "Nucleotide GTR":0.01838945545440496,
+       "original name":"Nomascus_leucogenys"
+      },
+     "Octodon_degus":{
+       "Global MG94xREV":0.07813022693708166,
+       "Nucleotide GTR":0.06972832370165244,
+       "original name":"Octodon_degus"
+      },
+     "Ornithorhynchus_anatinus":{
+       "Global MG94xREV":0.1317731431063879,
+       "Nucleotide GTR":0.1049952715389032,
+       "original name":"Ornithorhynchus_anatinus"
+      },
+     "Panthera_leo":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Panthera_leo"
+      },
+     "Panthera_pardus":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Panthera_pardus"
+      },
+     "Peromyscus_maniculatus_bairdii":{
+       "Global MG94xREV":0.05397922203748953,
+       "Nucleotide GTR":0.04822908633666689,
+       "original name":"Peromyscus_maniculatus_bairdii"
+      },
+     "Phascolarctos_cinereus":{
+       "Global MG94xREV":0.01206364203745236,
+       "Nucleotide GTR":0.01222602356548055,
+       "original name":"Phascolarctos_cinereus"
+      },
+     "Phocoena_sinus":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Phocoena_sinus"
+      },
+     "Podarcis_muralis":{
+       "Global MG94xREV":0.09920884480875902,
+       "Nucleotide GTR":0.08757926019210338,
+       "original name":"Podarcis_muralis"
+      },
+     "Pongo_abelii":{
+       "Global MG94xREV":0.006062144225563604,
+       "Nucleotide GTR":0.006087622107716807,
+       "original name":"Pongo_abelii"
+      },
+     "Prolemur_simus":{
+       "Global MG94xREV":0.01264265132444626,
+       "Nucleotide GTR":0.01218698696798435,
+       "original name":"Prolemur_simus"
+      },
+     "Pseudonaja_textilis":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Pseudonaja_textilis"
+      },
+     "Rattus_norvegicus":{
+       "Global MG94xREV":0.02745012976918282,
+       "Nucleotide GTR":0.02502877917654266,
+       "original name":"Rattus_norvegicus"
+      },
+     "Rhinolophus_ferrumequinum":{
+       "Global MG94xREV":0.03988418258239516,
+       "Nucleotide GTR":0.03721827141726778,
+       "original name":"Rhinolophus_ferrumequinum"
+      },
+     "Rhinopithecus_roxellana":{
+       "Global MG94xREV":0.05180347047538204,
+       "Nucleotide GTR":0.0458513657661273,
+       "original name":"Rhinopithecus_roxellana"
+      },
+     "Sarcophilus_harrisii":{
+       "Global MG94xREV":0.01850178944845756,
+       "Nucleotide GTR":0.02157932419171581,
+       "original name":"Sarcophilus_harrisii"
+      },
+     "Sciurus_vulgaris":{
+       "Global MG94xREV":0.005085393144391452,
+       "Nucleotide GTR":0.005891568494307547,
+       "original name":"Sciurus_vulgaris"
+      },
+     "Strigops_habroptila":{
+       "Global MG94xREV":0.01787859612381876,
+       "Nucleotide GTR":0.01750712566247219,
+       "original name":"Strigops_habroptila"
+      },
+     "Sus_scrofa":{
+       "Global MG94xREV":0.9288724586527913,
+       "Nucleotide GTR":0.2713500618546738,
+       "original name":"Sus_scrofa"
+      },
+     "Taeniopygia_guttata":{
+       "Global MG94xREV":0.006225919981692214,
+       "Nucleotide GTR":0.006105539471773471,
+       "original name":"Taeniopygia_guttata"
+      },
+     "Ursus_americanus":{
+       "Global MG94xREV":0.01920930689278837,
+       "Nucleotide GTR":0.01549353266369188,
+       "original name":"Ursus_americanus"
+      },
+     "Vombatus_ursinus":{
+       "Global MG94xREV":0,
+       "Nucleotide GTR":1e-06,
+       "original name":"Vombatus_ursinus"
+      }
+    },
+   "attributes":{
+     "Global MG94xREV":{
+       "attribute type":"branch length",
+       "display order":1
+      },
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63] 
+      ],
+     "name":"fel.filter.default"
+    }
+  },
+ "fits":{
+   "Global MG94xREV":{
+     "AIC-c":4505.624177504907,
+     "Equilibrium frequencies":      [
+[0.02841885599030882],
+      [0.04685658720128744],
+      [0.03877234894527209],
+      [0.02222110648235759],
+      [0.01209962858444052],
+      [0.01994968770253677],
+      [0.01650773774088921],
+      [0.009460871164677332],
+      [0.01934654832877315],
+      [0.03189830122367392],
+      [0.02639483879806985],
+      [0.01512734047515309],
+      [0.01090336228128458],
+      [0.01797730160899019],
+      [0.01487565041994815],
+      [0.008525493579008527],
+      [0.01220061733075389],
+      [0.02011619644587236],
+      [0.01664551847748688],
+      [0.009539835697454955],
+      [0.005194541900397097],
+      [0.008564683448542046],
+      [0.007087005586773601],
+      [0.004061685971284507],
+      [0.008305747174016784],
+      [0.01369439244366061],
+      [0.01133167808697168],
+      [0.006494381492073635],
+      [0.004680967835506573],
+      [0.007717910166603157],
+      [0.006386327387061143],
+      [0.00366011512739124],
+      [0.02355097558347497],
+      [0.03883049836625373],
+      [0.03213101342416676],
+      [0.01841484176499795],
+      [0.01002707700332655],
+      [0.016532495472042],
+      [0.01368011888327477],
+      [0.00784031369431972],
+      [0.01603266815071059],
+      [0.02643442485965147],
+      [0.02187365333337424],
+      [0.01253617057262028],
+      [0.009035719768307415],
+      [0.01489796040327844],
+      [0.01232759263595892],
+      [0.007065157414667648],
+      [0.04333010795856734],
+      [0.02054872111584174],
+      [0.01118899698286114],
+      [0.01844825185789183],
+      [0.01526534690611852],
+      [0.008748835402513096],
+      [0.02949759934028476],
+      [0.02440833366195147],
+      [0.01398883988495814],
+      [0.01008276302176892],
+      [0.01662430975126307],
+      [0.01375609230525758],
+      [0.007883855381775695] 
+      ],
+     "Log Likelihood":-2125.84434681697,
+     "Rate Distributions":{
+       "non-synonymous/synonymous rate ratio for *test*":        [
+[0.05594132983874599, 1] 
+        ]
+      },
+     "display order":1,
+     "estimated parameters":123
+    },
+   "Nucleotide GTR":{
+     "AIC-c":5146.573451310408,
+     "Equilibrium frequencies":      [
+[0.2974553963147119],
+      [0.2337915569854733],
+      [0.276591595983231],
+      [0.1921614507165838] 
+      ],
+     "Log Likelihood":-2442.862400871783,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.4564698884552746,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.3453618289281229,
+       "Substitution rate from nucleotide C to nucleotide G":0.3997530305429404,
+       "Substitution rate from nucleotide C to nucleotide T":2.284273914094261,
+       "Substitution rate from nucleotide G to nucleotide T":0.2016278534439191
+      },
+     "display order":0,
+     "estimated parameters":129
+    }
+  },
+ "input":{
+   "file name":"./matched/tgfbi_EMI-CROPT.fasta",
+   "number of sequences":62,
+   "number of sites":64,
+   "partition count":1,
+   "trees":{
+     "0":"(Anolis_carolinensis:0.1244461265,(((((Aquila_chrysaetos_chrysaetos:0.0176974634,Strigops_habroptila:0.0398813028)Node6:0.0116803781,(Ficedula_albicollis:0.1538486374,Taeniopygia_guttata:0.06691800940000001)Node9:0.032172769)Node5:0.0117168319,(Coturnix_japonica:0.0099952437,Gallus_gallus:0.0680940726)Node12:0.0599698476)Node4:0.1278113473,((Callorhinchus_milii:0.6660917467,Erpetoichthys_calabaricus:0.5814864378)Node109:0.1799829996,((((((Nomascus_leucogenys:0.0102826357,(Macaca_mulatta:0.138864915,Rhinopithecus_roxellana:0.0083245005)Node71:0.0175685044,Homo_sapiens:0.0047266635,Pongo_abelii:0.0051669372)Node66:0.0102964342,Callithrix_jacchus:0.0102826357,Cebus_imitator:0.0102964342)Node62:0.0457772803,(Microcebus_murinus:0.0051669372,Prolemur_simus:0.138864915)Node59:0.0083245005,((Catagonus_wagneri:0.0403253218,Sus_scrofa:0.0491983921)Node39:0.0575201161,(Balaenoptera_musculus:0.0090079523,(Phocoena_sinus:0.0663354911,Delphinapterus_leucas:0.0020119449,Monodon_monoceros:0.0016196836)Node27:0.0159562882)Node25:0.0291906541,(((Bison_bison_bison:0.0031291734,Bos_grunniens:0.0020672814)Node34:0.0094995689,Capra_hircus:0.013515492)Node33:0.001150182,Moschus_moschiferus:0.0157212023)Node32:0.0403253218)Node23:0.0258935757,(((Canis_lupus_dingo:0.0337640858,Mustela_putorius_furo:0.0379708773,Ursus_americanus:0.0294418379)Node45:0.0131858295,(Panthera_leo:0.0008149541,Panthera_pardus:0.0002331216)Node50:0.0330145006)Node44:0.024334122,(Equus_asinus:0.0004045004,Equus_caballus:0.0232972815)Node53:0.0496211923)Node43:0.0051669372,Myotis_lucifugus:0.138864915,Rhinolophus_ferrumequinum:0.0083245005)Node20:0.009527641,((Cavia_porcellus:0.0456369975,(Chinchilla_lanigera:0.0278577205,Octodon_degus:0.045379869)Node79:0.0068456172)Node77:0.0411204738,(Jaculus_jaculus:0.0768977742,(((Mesocricetus_auratus:0.0375103247,Peromyscus_maniculatus_bairdii:0.0456150915)Node86:0.017513239,((Mus_caroli:0.0077144249,Mus_musculus:0.0095709838)Node90:0.0247705333,Rattus_norvegicus:0.0445446817)Node89:0.0212439886)Node85:0.0238307813,Nannospalax_galili:0.049935248)Node84:0.0109105503)Node82:0.0198631679)Node76:0.0077515919,((Ictidomys_tridecemlineatus:0.014421358,Marmota_marmota_marmota:0.0052059624)Node96:0.0267611917,Sciurus_vulgaris:0.0571567487)Node95:0.0288364585)Node19:0.011989967,Loxodonta_africana:0.6660917467)Node18:0.5814864378,((Monodelphis_domestica:0.1799829996,(Phascolarctos_cinereus:0.0289086452,Vombatus_ursinus:0.0112095626)Node104:0.0172903399)Node102:0.0066484006,Sarcophilus_harrisii:0.0876052875)Node101:0.1048792039)Node17:0.0289483903,Ornithorhynchus_anatinus:0.2363249602)Node15:0.0450214998)Node3:0.0550832355,(Chrysemys_picta_bellii:0.027582494,Chelonoidis_abingdonii:0.0142822473,Gopherus_evgoodei:0.0115393857)Node112:0.07594241710000001)Node2:0.1166538672,((Naja_naja:0.0069390984,Pseudonaja_textilis:0.0174259805)Node118:0.1230478358,Podarcis_muralis:0.1455384506)Node117:0.0188372085)"
+    }
+  },
+ "runtime":"2.5.103",
+ "substitutions":{
+   "0":{
+     "0":{
+       "Erpetoichthys_calabaricus":"GGG",
+       "Gallus_gallus":"GGA",
+       "Macaca_mulatta":"GGG",
+       "Monodelphis_domestica":"GGG",
+       "Nannospalax_galili":"GGT",
+       "Node118":"GGC",
+       "Node2":"GGC",
+       "Octodon_degus":"GGA",
+       "Ornithorhynchus_anatinus":"AGG",
+       "Peromyscus_maniculatus_bairdii":"GGT",
+       "Taeniopygia_guttata":"AGC",
+       "root":"GGT"
+      },
+     "1":null,
+     "10":{
+       "Macaca_mulatta":"GTG",
+       "Monodelphis_domestica":"CCT",
+       "Node59":"CCG",
+       "Octodon_degus":"TCC",
+       "Rhinopithecus_roxellana":"CCT",
+       "root":"CCC"
+      },
+     "11":{
+       "Cebus_imitator":"AAT",
+       "Macaca_mulatta":"TGG",
+       "Mesocricetus_auratus":"AAC",
+       "Node20":"AAC",
+       "Node23":"AAT",
+       "Node27":"AAC",
+       "Node33":"AAC",
+       "Node4":"AAC",
+       "Node96":"AAC",
+       "Rhinopithecus_roxellana":"AAT",
+       "root":"AAT"
+      },
+     "12":{
+       "Callorhinchus_milii":"GTA",
+       "Erpetoichthys_calabaricus":"GTT",
+       "Macaca_mulatta":"ACC",
+       "Node101":"GTC",
+       "Node118":"GTA",
+       "Node12":"GTC",
+       "Node84":"GTA",
+       "Rhinolophus_ferrumequinum":"GTA",
+       "root":"GTG"
+      },
+     "13":{
+       "Callithrix_jacchus":"TGC",
+       "Erpetoichthys_calabaricus":"TGC",
+       "Jaculus_jaculus":"TGC",
+       "Macaca_mulatta":"AGC",
+       "Node25":"TGC",
+       "Node33":"TGC",
+       "Node5":"TGC",
+       "Node53":"TGC",
+       "Peromyscus_maniculatus_bairdii":"TGC",
+       "Rhinopithecus_roxellana":"TGC",
+       "Sus_scrofa":"TGC",
+       "root":"TGT"
+      },
+     "14":{
+       "Canis_lupus_dingo":"GCC",
+       "Gallus_gallus":"GCT",
+       "Macaca_mulatta":"GTG",
+       "Node39":"GCC",
+       "Node4":"GCC",
+       "Node5":"GCG",
+       "Ornithorhynchus_anatinus":"GCA",
+       "Rhinopithecus_roxellana":"GCC",
+       "root":"GCT"
+      },
+     "15":{
+       "Callorhinchus_milii":"ATG",
+       "Cavia_porcellus":"GTA",
+       "Erpetoichthys_calabaricus":"GTT",
+       "Macaca_mulatta":"GTT",
+       "Node112":"GTA",
+       "Peromyscus_maniculatus_bairdii":"GTA",
+       "Phascolarctos_cinereus":"GTT",
+       "Rhinolophus_ferrumequinum":"GTA",
+       "root":"GTG"
+      },
+     "16":{
+       "Callorhinchus_milii":"CAA",
+       "Erpetoichthys_calabaricus":"CAA",
+       "Macaca_mulatta":"ACA",
+       "Node2":"CAG",
+       "Ursus_americanus":"CAA",
+       "root":"CTG"
+      },
+     "17":{
+       "Callorhinchus_milii":"AAA",
+       "Erpetoichthys_calabaricus":"CAA",
+       "Macaca_mulatta":"ACA",
+       "Mesocricetus_auratus":"AAA",
+       "Node118":"AAA",
+       "Ornithorhynchus_anatinus":"AAA",
+       "root":"AAG"
+      },
+     "18":{
+       "Anolis_carolinensis":"CTG",
+       "Balaenoptera_musculus":"GTC",
+       "Callorhinchus_milii":"GTA",
+       "Erpetoichthys_calabaricus":"ATT",
+       "Macaca_mulatta":"GGG",
+       "Node112":"CTT",
+       "Node4":"CTG",
+       "Node62":"GTT",
+       "Node76":"GTC",
+       "Octodon_degus":"ATC",
+       "Sus_scrofa":"CTT",
+       "root":"CTC"
+      },
+     "19":{
+       "Callorhinchus_milii":"ATG",
+       "Cavia_porcellus":"CTC",
+       "Erpetoichthys_calabaricus":"GAT",
+       "Macaca_mulatta":"CTT",
+       "Microcebus_murinus":"ATC",
+       "Myotis_lucifugus":"ATC",
+       "Node112":"CTT",
+       "Node27":"ATC",
+       "Node39":"ATC",
+       "Node5":"ATC",
+       "Node50":"ATC",
+       "Node53":"ATC",
+       "Octodon_degus":"ATC",
+       "Podarcis_muralis":"ATG",
+       "Strigops_habroptila":"ATT",
+       "Sus_scrofa":"ATT",
+       "Ursus_americanus":"ATC",
+       "root":"ATT"
+      },
+     "2":null,
+     "20":{
+       "Canis_lupus_dingo":"GGT",
+       "Erpetoichthys_calabaricus":"GGC",
+       "Macaca_mulatta":"GTT",
+       "Node18":"GGC",
+       "Node32":"GGT",
+       "Node34":"GGG",
+       "Node4":"GGC",
+       "Ornithorhynchus_anatinus":"GGG",
+       "Peromyscus_maniculatus_bairdii":"GGA",
+       "Rhinolophus_ferrumequinum":"GGT",
+       "root":"GGA"
+      },
+     "21":{
+       "Callorhinchus_milii":"GTC",
+       "Macaca_mulatta":"GAC",
+       "Node112":"ACA",
+       "Node118":"ACC",
+       "Node2":"ACC",
+       "Node6":"ACG",
+       "Node62":"ACT",
+       "Ornithorhynchus_anatinus":"ACG",
+       "Prolemur_simus":"ACT",
+       "Rattus_norvegicus":"ACT",
+       "Rhinopithecus_roxellana":"ACC",
+       "root":"ACA"
+      },
+     "22":{
+       "Cebus_imitator":"AAC",
+       "Erpetoichthys_calabaricus":"GAC",
+       "Jaculus_jaculus":"AAT",
+       "Macaca_mulatta":"GTC",
+       "Node62":"AAT",
+       "root":"AAC"
+      },
+     "23":{
+       "Macaca_mulatta":"TGT",
+       "Myotis_lucifugus":"AAA",
+       "Node104":"AGG",
+       "Node118":"AAG",
+       "Node15":"AAG",
+       "Node62":"AGG",
+       "Podarcis_muralis":"CAG",
+       "Rhinopithecus_roxellana":"AAG",
+       "root":"AGG"
+      },
+     "24":{
+       "Anolis_carolinensis":"AAG",
+       "Macaca_mulatta":"ATC",
+       "Mustela_putorius_furo":"AAA",
+       "Node15":"AAG",
+       "Node85":"AAA",
+       "root":"AAA"
+      },
+     "25":{
+       "Callorhinchus_milii":"TAT",
+       "Macaca_mulatta":"AGC",
+       "Node5":"TAT",
+       "Node95":"TAT",
+       "Strigops_habroptila":"TAC",
+       "root":"TAC"
+      },
+     "26":{
+       "Macaca_mulatta":"AAG",
+       "Monodelphis_domestica":"TTT",
+       "Naja_naja":"ATG",
+       "Nannospalax_galili":"TTT",
+       "Node112":"TAC",
+       "Node2":"TTC",
+       "root":"TTG"
+      },
+     "27":{
+       "Callorhinchus_milii":"ACC",
+       "Erpetoichthys_calabaricus":"ACT",
+       "Macaca_mulatta":"GAG",
+       "Node102":"ACG",
+       "Node18":"ACC",
+       "Node2":"ACA",
+       "Node4":"ACC",
+       "Octodon_degus":"ACT",
+       "root":"CCA"
+      },
+     "28":{
+       "Macaca_mulatta":"GGA",
+       "Node101":"AAT",
+       "Node118":"AGT",
+       "root":"AAC"
+      },
+     "29":{
+       "Macaca_mulatta":"GGC",
+       "Node101":"TGT",
+       "root":"TGC"
+      },
+     "3":null,
+     "30":{
+       "Erpetoichthys_calabaricus":"AAG",
+       "Jaculus_jaculus":"AAA",
+       "Macaca_mulatta":"AGC",
+       "Mesocricetus_auratus":"AAA",
+       "Node19":"AAG",
+       "Node4":"AAG",
+       "Ornithorhynchus_anatinus":"AAG",
+       "root":"AAA"
+      },
+     "31":{
+       "Anolis_carolinensis":"CTT",
+       "Erpetoichthys_calabaricus":"CAA",
+       "Macaca_mulatta":"TTT",
+       "Node2":"CAG",
+       "Podarcis_muralis":"ATG",
+       "root":"CTG"
+      },
+     "32":{
+       "Macaca_mulatta":"TAC",
+       "root":"TGG"
+      },
+     "33":{
+       "Erpetoichthys_calabaricus":"TAT",
+       "Macaca_mulatta":"CCC",
+       "Nomascus_leucogenys":"TAT",
+       "root":"TAC"
+      },
+     "34":{
+       "Anolis_carolinensis":"CAA",
+       "Callorhinchus_milii":"CAA",
+       "Erpetoichthys_calabaricus":"CAC",
+       "Macaca_mulatta":"ACT",
+       "Node62":"CAA",
+       "Ornithorhynchus_anatinus":"CAA",
+       "Podarcis_muralis":"CAT",
+       "root":"CAG"
+      },
+     "35":{
+       "Callorhinchus_milii":"CGA",
+       "Loxodonta_africana":"CGG",
+       "Macaca_mulatta":"GCC",
+       "Node112":"AGA",
+       "Node118":"AAG",
+       "Node25":"AGA",
+       "Sus_scrofa":"CGG",
+       "root":"AGG"
+      },
+     "36":{
+       "Macaca_mulatta":"CAG",
+       "Microcebus_murinus":"AAG",
+       "Node23":"AAG",
+       "Node4":"AAG",
+       "Node50":"AAG",
+       "Node53":"AAG",
+       "Node85":"AAG",
+       "Node96":"AAG",
+       "Sarcophilus_harrisii":"AAG",
+       "root":"AAA"
+      },
+     "37":{
+       "Callorhinchus_milii":"GTC",
+       "Macaca_mulatta":"CTC",
+       "Node112":"GTC",
+       "Node118":"ATA",
+       "root":"ATC"
+      },
+     "38":{
+       "Aquila_chrysaetos_chrysaetos":"TGT",
+       "Callorhinchus_milii":"TGC",
+       "Erpetoichthys_calabaricus":"TGC",
+       "Macaca_mulatta":"CCT",
+       "Mus_caroli":"TGT",
+       "Node104":"TGC",
+       "Node25":"TGC",
+       "Node4":"TGC",
+       "Node53":"TGC",
+       "Node59":"TGC",
+       "Node77":"TGC",
+       "Node84":"TGC",
+       "Octodon_degus":"TGT",
+       "Ornithorhynchus_anatinus":"TGC",
+       "Podarcis_muralis":"TGC",
+       "Sus_scrofa":"TGC",
+       "root":"TGT"
+      },
+     "39":{
+       "Callorhinchus_milii":"GGT",
+       "Erpetoichthys_calabaricus":"GGG",
+       "Ficedula_albicollis":"GGC",
+       "Macaca_mulatta":"GGT",
+       "Node18":"GGC",
+       "Node4":"GGG",
+       "Ornithorhynchus_anatinus":"GGC",
+       "Podarcis_muralis":"GGC",
+       "Sciurus_vulgaris":"GGT",
+       "root":"GGA"
+      },
+     "4":null,
+     "40":{
+       "Erpetoichthys_calabaricus":"AAG",
+       "Macaca_mulatta":"GGA",
+       "Node4":"AAG",
+       "Node84":"AAG",
+       "Node96":"AAG",
+       "Octodon_degus":"AAG",
+       "root":"AAA"
+      },
+     "41":{
+       "Anolis_carolinensis":"TCG",
+       "Erpetoichthys_calabaricus":"CCC",
+       "Ictidomys_tridecemlineatus":"TCC",
+       "Macaca_mulatta":"ATC",
+       "Mesocricetus_auratus":"TCT",
+       "Nannospalax_galili":"CCA",
+       "Node101":"TCC",
+       "Node12":"GCA",
+       "Node25":"TCC",
+       "Node45":"TCC",
+       "Node77":"CCC",
+       "Node85":"TCG",
+       "Node9":"TCC",
+       "Ornithorhynchus_anatinus":"TCC",
+       "Peromyscus_maniculatus_bairdii":"TCC",
+       "Prolemur_simus":"TCC",
+       "Rhinolophus_ferrumequinum":"TCG",
+       "root":"TCA"
+      },
+     "42":{
+       "Callorhinchus_milii":"ACG",
+       "Erpetoichthys_calabaricus":"ACG",
+       "Macaca_mulatta":"AGA",
+       "Monodelphis_domestica":"ACC",
+       "Node77":"ACG",
+       "Octodon_degus":"ACA",
+       "root":"ACA"
+      },
+     "43":{
+       "Callorhinchus_milii":"GTT",
+       "Chrysemys_picta_bellii":"ATG",
+       "Erpetoichthys_calabaricus":"ATG",
+       "Gallus_gallus":"GTG",
+       "Node102":"ATC",
+       "Node15":"GTC",
+       "Node4":"GTA",
+       "Ornithorhynchus_anatinus":"ATC",
+       "Podarcis_muralis":"ATG",
+       "Sarcophilus_harrisii":"GTT",
+       "root":"GTG"
+      },
+     "44":{
+       "Callorhinchus_milii":"GTC",
+       "Erpetoichthys_calabaricus":"ATT",
+       "Node118":"GTT",
+       "Node2":"ATC",
+       "root":"ATT"
+      },
+     "45":{
+       "Erpetoichthys_calabaricus":"ACC",
+       "Monodelphis_domestica":"AGT",
+       "Node118":"GCT",
+       "Node2":"AGC",
+       "Node5":"AGT",
+       "Node90":"AGT",
+       "Phascolarctos_cinereus":"AGT",
+       "Podarcis_muralis":"ACC",
+       "root":"GCC"
+      },
+     "46":{
+       "Chelonoidis_abingdonii":"TAT",
+       "Macaca_mulatta":"TAT",
+       "Node112":"TAC",
+       "Node12":"TAC",
+       "Node18":"TAC",
+       "Node44":"TAT",
+       "Node85":"TAT",
+       "Node96":"TAT",
+       "Nomascus_leucogenys":"TAT",
+       "Octodon_degus":"TAT",
+       "Podarcis_muralis":"TAC",
+       "Rhinopithecus_roxellana":"TAT",
+       "Strigops_habroptila":"TAC",
+       "root":"TAT"
+      },
+     "47":{
+       "Node112":"GAG",
+       "Node18":"GAG",
+       "Node4":"GAG",
+       "root":"GAA"
+      },
+     "48":{
+       "Anolis_carolinensis":"TGC",
+       "Callorhinchus_milii":"TGC",
+       "Monodelphis_domestica":"TGC",
+       "Nannospalax_galili":"TGT",
+       "Node112":"TGC",
+       "Node18":"TGC",
+       "Node4":"TGC",
+       "root":"TGT"
+      },
+     "49":{
+       "Callorhinchus_milii":"TGC",
+       "Canis_lupus_dingo":"TGC",
+       "Loxodonta_africana":"TGC",
+       "Node112":"TGC",
+       "Node50":"TGC",
+       "Ornithorhynchus_anatinus":"TGC",
+       "Pongo_abelii":"TGC",
+       "Rattus_norvegicus":"TGC",
+       "Sus_scrofa":"TGG",
+       "root":"TGT"
+      },
+     "5":null,
+     "50":{
+       "Callorhinchus_milii":"CCA",
+       "Canis_lupus_dingo":"CCC",
+       "Cavia_porcellus":"CCA",
+       "Moschus_moschiferus":"CCC",
+       "Node118":"CCT",
+       "Node2":"CCT",
+       "Node25":"CCC",
+       "Rattus_norvegicus":"CCC",
+       "Sus_scrofa":"GGG",
+       "root":"CCA"
+      },
+     "51":{
+       "Microcebus_murinus":"GGG",
+       "Mustela_putorius_furo":"GGA",
+       "Node39":"GGC",
+       "Node44":"GGG",
+       "Octodon_degus":"GGG",
+       "Peromyscus_maniculatus_bairdii":"GGC",
+       "Rhinolophus_ferrumequinum":"GGG",
+       "Sarcophilus_harrisii":"GGC",
+       "Sus_scrofa":"GGT",
+       "root":"GGA"
+      },
+     "52":{
+       "Canis_lupus_dingo":"TAT",
+       "Microcebus_murinus":"TAC",
+       "Node44":"TAC",
+       "Nomascus_leucogenys":"TAC",
+       "Ornithorhynchus_anatinus":"TAC",
+       "Sus_scrofa":"CCC",
+       "root":"TAT"
+      },
+     "53":{
+       "Callorhinchus_milii":"TCC",
+       "Microcebus_murinus":"GAG",
+       "Monodelphis_domestica":"GAA",
+       "Node101":"GAG",
+       "Node23":"GAG",
+       "Node44":"GAG",
+       "Node79":"GAG",
+       "Node95":"GAG",
+       "Peromyscus_maniculatus_bairdii":"GAG",
+       "Sus_scrofa":"CAT",
+       "Ursus_americanus":"GAA",
+       "root":"GAA"
+      },
+     "54":{
+       "Callorhinchus_milii":"AAA",
+       "Node2":"AAG",
+       "Node4":"AAA",
+       "Rhinopithecus_roxellana":"AAA",
+       "Sus_scrofa":"GGC",
+       "root":"GAA"
+      },
+     "55":{
+       "Callorhinchus_milii":"GTA",
+       "Chrysemys_picta_bellii":"GTA",
+       "Erpetoichthys_calabaricus":"ATT",
+       "Node101":"GTC",
+       "Node112":"GTG",
+       "Node18":"GTC",
+       "Node44":"GTG",
+       "Sus_scrofa":"CAT",
+       "root":"GTT"
+      },
+     "56":{
+       "Callorhinchus_milii":"CAC",
+       "Capra_hircus":"CCA",
+       "Cavia_porcellus":"CCG",
+       "Jaculus_jaculus":"CCT",
+       "Mesocricetus_auratus":"CCC",
+       "Myotis_lucifugus":"CCG",
+       "Node18":"CCA",
+       "Node23":"CCG",
+       "Node39":"CCC",
+       "Node59":"CCC",
+       "Node62":"CCT",
+       "Ornithorhynchus_anatinus":"CCA",
+       "Podarcis_muralis":"CCA",
+       "Sus_scrofa":"CGC",
+       "root":"CCT"
+      },
+     "57":{
+       "Callorhinchus_milii":"GCT",
+       "Erpetoichthys_calabaricus":"GGG",
+       "Node66":"GGG",
+       "Ornithorhynchus_anatinus":"GGG",
+       "Podarcis_muralis":"GGG",
+       "Sus_scrofa":"GCT",
+       "root":"GGA"
+      },
+     "58":{
+       "Callorhinchus_milii":"CAG",
+       "Jaculus_jaculus":"GAA",
+       "Node18":"GAG",
+       "Sus_scrofa":"CTG",
+       "root":"GAA"
+      },
+     "59":{
+       "Cavia_porcellus":"AAA",
+       "Erpetoichthys_calabaricus":"AAG",
+       "Node18":"AAG",
+       "Node82":"AAA",
+       "Peromyscus_maniculatus_bairdii":"AAG",
+       "Sus_scrofa":"TCC",
+       "root":"AAA"
+      },
+     "6":null,
+     "60":{
+       "Mus_musculus":"GGT",
+       "Octodon_degus":"GGT",
+       "Sus_scrofa":"TCT",
+       "root":"GGC"
+      },
+     "61":{
+       "Callorhinchus_milii":"TGT",
+       "Cavia_porcellus":"TGC",
+       "Microcebus_murinus":"TGC",
+       "Monodelphis_domestica":"TGT",
+       "Myotis_lucifugus":"TGC",
+       "Naja_naja":"TGT",
+       "Nannospalax_galili":"TGC",
+       "Node19":"TGT",
+       "Node39":"TGC",
+       "Node89":"TGC",
+       "Podarcis_muralis":"TGT",
+       "Sus_scrofa":"GCC",
+       "root":"TGC"
+      },
+     "62":{
+       "Callorhinchus_milii":"CCT",
+       "Erpetoichthys_calabaricus":"CCT",
+       "Node101":"CCT",
+       "Node32":"CCT",
+       "Node39":"CCG",
+       "Node43":"CCT",
+       "Node45":"CCC",
+       "Node96":"CCT",
+       "Rattus_norvegicus":"CCT",
+       "Sus_scrofa":"CCT",
+       "root":"CCA"
+      },
+     "63":{
+       "Erpetoichthys_calabaricus":"GCA",
+       "Mus_caroli":"GCG",
+       "Node18":"GCA",
+       "Rhinolophus_ferrumequinum":"GCG",
+       "root":"GCT"
+      },
+     "7":null,
+     "8":null,
+     "9":null
+    }
+  },
+ "tested":{
+   "0":{
+     "Anolis_carolinensis":"test",
+     "Aquila_chrysaetos_chrysaetos":"test",
+     "Balaenoptera_musculus":"test",
+     "Bison_bison_bison":"test",
+     "Bos_grunniens":"test",
+     "Callithrix_jacchus":"test",
+     "Callorhinchus_milii":"test",
+     "Canis_lupus_dingo":"test",
+     "Capra_hircus":"test",
+     "Catagonus_wagneri":"test",
+     "Cavia_porcellus":"test",
+     "Cebus_imitator":"test",
+     "Chelonoidis_abingdonii":"test",
+     "Chinchilla_lanigera":"test",
+     "Chrysemys_picta_bellii":"test",
+     "Coturnix_japonica":"test",
+     "Delphinapterus_leucas":"test",
+     "Equus_asinus":"test",
+     "Equus_caballus":"test",
+     "Erpetoichthys_calabaricus":"test",
+     "Ficedula_albicollis":"test",
+     "Gallus_gallus":"test",
+     "Gopherus_evgoodei":"test",
+     "Homo_sapiens":"test",
+     "Ictidomys_tridecemlineatus":"test",
+     "Jaculus_jaculus":"test",
+     "Loxodonta_africana":"test",
+     "Macaca_mulatta":"test",
+     "Marmota_marmota_marmota":"test",
+     "Mesocricetus_auratus":"test",
+     "Microcebus_murinus":"test",
+     "Monodelphis_domestica":"test",
+     "Monodon_monoceros":"test",
+     "Moschus_moschiferus":"test",
+     "Mus_caroli":"test",
+     "Mus_musculus":"test",
+     "Mustela_putorius_furo":"test",
+     "Myotis_lucifugus":"test",
+     "Naja_naja":"test",
+     "Nannospalax_galili":"test",
+     "Node101":"test",
+     "Node102":"test",
+     "Node104":"test",
+     "Node109":"test",
+     "Node112":"test",
+     "Node117":"test",
+     "Node118":"test",
+     "Node12":"test",
+     "Node15":"test",
+     "Node17":"test",
+     "Node18":"test",
+     "Node19":"test",
+     "Node2":"test",
+     "Node20":"test",
+     "Node23":"test",
+     "Node25":"test",
+     "Node27":"test",
+     "Node3":"test",
+     "Node32":"test",
+     "Node33":"test",
+     "Node34":"test",
+     "Node39":"test",
+     "Node4":"test",
+     "Node43":"test",
+     "Node44":"test",
+     "Node45":"test",
+     "Node5":"test",
+     "Node50":"test",
+     "Node53":"test",
+     "Node59":"test",
+     "Node6":"test",
+     "Node62":"test",
+     "Node66":"test",
+     "Node71":"test",
+     "Node76":"test",
+     "Node77":"test",
+     "Node79":"test",
+     "Node82":"test",
+     "Node84":"test",
+     "Node85":"test",
+     "Node86":"test",
+     "Node89":"test",
+     "Node9":"test",
+     "Node90":"test",
+     "Node95":"test",
+     "Node96":"test",
+     "Nomascus_leucogenys":"test",
+     "Octodon_degus":"test",
+     "Ornithorhynchus_anatinus":"test",
+     "Panthera_leo":"test",
+     "Panthera_pardus":"test",
+     "Peromyscus_maniculatus_bairdii":"test",
+     "Phascolarctos_cinereus":"test",
+     "Phocoena_sinus":"test",
+     "Podarcis_muralis":"test",
+     "Pongo_abelii":"test",
+     "Prolemur_simus":"test",
+     "Pseudonaja_textilis":"test",
+     "Rattus_norvegicus":"test",
+     "Rhinolophus_ferrumequinum":"test",
+     "Rhinopithecus_roxellana":"test",
+     "Sarcophilus_harrisii":"test",
+     "Sciurus_vulgaris":"test",
+     "Strigops_habroptila":"test",
+     "Sus_scrofa":"test",
+     "Taeniopygia_guttata":"test",
+     "Ursus_americanus":"test",
+     "Vombatus_ursinus":"test"
+    }
+  },
+ "timers":{
+   "FEL analysis":{
+     "order":2,
+     "timer":9
+    },
+   "Model fitting":{
+     "order":1,
+     "timer":6
+    },
+   "Total time":{
+     "order":0,
+     "timer":15
+    }
+  }
+}

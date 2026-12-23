@@ -1,0 +1,12 @@
+subset,n,n_amyloid,n_granular,buried_amyloid,exposed_amyloid,buried_granular,exposed_granular,odds_ratio,odds_ratio_haldane_95ci,p_fisher,p_mannwhitney,interpretable
+all variants,44,34,10,25,9,1,9,23.02,,0.0005271,0.0001664,True
+drop the 611-633 amyloidogenic peptide,33,23,10,17,6,1,9,22.69,,0.001478,0.0009873,True
+within FAS1-4 only,37,32,5,25,7,0,5,inf,37.4 (1.8-756.8),0.001817,0.0013,True
+outside FAS1-4 only,7,2,5,0,2,1,4,0.0,0.6 (0.0-21.0),1.0,not assessed,False
+
+model,logL,pseudo_r2
+FAS1-4 indicator only,-18.841,0.201
+accessibility only,-13.383,0.432
+accessibility + FAS1-4 indicator,-11.205,0.525
+"likelihood ratio, accessibility added to FAS1-4 indicator",15.27,9.308e-05
+"likelihood ratio, FAS1-4 indicator added to accessibility",4.36,0.03688

@@ -1,0 +1,881 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond",
+   "contact":"spond@temple.edu",
+   "info":"Fit an MG94xREV model with several selectable options frequency estimator and 
+\nreport the fit results including dN/dS ratios, and synonymous and non-synonymous branch lengths. v0.2 adds LRT test for dN/dS != 1. 
+\nv0.3 adds LRT test support for dN/dS != 1 for local models. v0.4 adds the lineage option",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "version":"0.4"
+  },
+ "branch attributes":{
+   "0":{
+     "Node11":{
+       "Nucleotide GTR":0.03281358390277122,
+       "Standard MG94":0.03755378440044155,
+       "dN":0.00764679325139811,
+       "dS":0.1330842315262237,
+       "nonsynonymous":0.005823632788035669,
+       "synonymous":0.03173015161240594
+      },
+     "Node17":{
+       "Nucleotide GTR":0.05209471165886274,
+       "Standard MG94":0.07791637247305018,
+       "dN":0.01586552196303645,
+       "dS":0.2761223860507906,
+       "nonsynonymous":0.01208283928512726,
+       "synonymous":0.06583353318792293
+      },
+     "Node18":{
+       "Nucleotide GTR":0.03589520945692346,
+       "Standard MG94":0.05116801011553896,
+       "dN":0.01041895512491607,
+       "dS":0.1813307344032277,
+       "nonsynonymous":0.007934851471424271,
+       "synonymous":0.04323315864411476
+      },
+     "Node19":{
+       "Nucleotide GTR":0.0105175720620212,
+       "Standard MG94":0.01211564213648644,
+       "dN":0.002467016627079257,
+       "dS":0.04293577728379545,
+       "nonsynonymous":0.001878826646118766,
+       "synonymous":0.01023681549036767
+      },
+     "Node2":{
+       "Nucleotide GTR":0.04423925550754998,
+       "Standard MG94":0.05794367136398321,
+       "dN":0.01179863180825328,
+       "dS":0.2053425266826923,
+       "nonsynonymous":0.008985583471861429,
+       "synonymous":0.04895808789212173
+      },
+     "Node20":{
+       "Nucleotide GTR":0.01392562171736899,
+       "Standard MG94":0.00595706369623555,
+       "dN":0.001212991851494654,
+       "dS":0.02111082163418266,
+       "nonsynonymous":0.0009237884281352579,
+       "synonymous":0.005033275268100291
+      },
+     "Node22":{
+       "Nucleotide GTR":0.04165550562746509,
+       "Standard MG94":0.05060328322768006,
+       "dN":0.01030396405746691,
+       "dS":0.1793294382597687,
+       "nonsynonymous":0.007847276754976212,
+       "synonymous":0.04275600647270394
+      },
+     "Node23":{
+       "Nucleotide GTR":0.002574010433352031,
+       "Standard MG94":0,
+       "dN":1.313062401033943e-10,
+       "dS":4.194251359145416e-10,
+       "nonsynonymous":1e-10,
+       "synonymous":1e-10
+      },
+     "Node24":{
+       "Nucleotide GTR":0.01021585274258896,
+       "Standard MG94":0.009635624654342751,
+       "dN":0.001962029413444866,
+       "dS":0.03414701668211259,
+       "nonsynonymous":0.001494239277508752,
+       "synonymous":0.008141385376833992
+      },
+     "Node25":{
+       "Nucleotide GTR":0.01395464899912605,
+       "Standard MG94":0.01474762968134655,
+       "dN":0.003002948355854996,
+       "dS":0.05226309396802767,
+       "nonsynonymous":0.002286980689943135,
+       "synonymous":0.0124606489914034
+      },
+     "Node3":{
+       "Nucleotide GTR":0.02068969322102961,
+       "Standard MG94":0.01484371097284337,
+       "dN":0.003022512662971669,
+       "dS":0.05260358974087853,
+       "nonsynonymous":0.002301880444213204,
+       "synonymous":0.01254183052863016
+      },
+     "Node30":{
+       "Nucleotide GTR":0.01408225572124776,
+       "Standard MG94":0.01754663472425777,
+       "dN":0.003572888595286921,
+       "dS":0.06218229228907582,
+       "nonsynonymous":0.002721034881871209,
+       "synonymous":0.01482559984238654
+      },
+     "Node31":{
+       "Nucleotide GTR":0.006421556078876193,
+       "Standard MG94":0.004629173501769403,
+       "dN":0.000942603608611678,
+       "dS":0.01640500439357303,
+       "nonsynonymous":0.0007178665750153572,
+       "synonymous":0.003911306926754043
+      },
+     "Node33":{
+       "Nucleotide GTR":0.01041925326082944,
+       "Standard MG94":0.0114208992922667,
+       "dN":0.002325551393216592,
+       "dS":0.04047372668070794,
+       "nonsynonymous":0.00177108977561568,
+       "synonymous":0.009649809516651026
+      },
+     "Node37":{
+       "Nucleotide GTR":0.00836429569156249,
+       "Standard MG94":0.01513012954763241,
+       "dN":0.003080833912340779,
+       "dS":0.05361860850740761,
+       "nonsynonymous":0.002346296649660246,
+       "synonymous":0.01278383289797216
+      },
+     "Node39":{
+       "Nucleotide GTR":0.02422266983053669,
+       "Standard MG94":0.02804945310833168,
+       "dN":0.005711498112868646,
+       "dS":0.09940249621311852,
+       "nonsynonymous":0.004349753757606074,
+       "synonymous":0.02369969935072558
+      },
+     "Node4":{
+       "Nucleotide GTR":0.09336498291295194,
+       "Standard MG94":0.1348465186883351,
+       "dN":0.02745777730641613,
+       "dS":0.4778731518044451,
+       "nonsynonymous":0.02091125089317544,
+       "synonymous":0.1139352677951596
+      },
+     "Node40":{
+       "Nucleotide GTR":0.02909280356553992,
+       "Standard MG94":0.03641733545552086,
+       "dN":0.007415386743070925,
+       "dS":0.1290568495481298,
+       "nonsynonymous":0.005647398583061885,
+       "synonymous":0.03076993687245899
+      },
+     "Node44":{
+       "Nucleotide GTR":0.01333617983157337,
+       "Standard MG94":0.01776107269971708,
+       "dN":0.003616552979310135,
+       "dS":0.06294222404108603,
+       "nonsynonymous":0.002754288734840292,
+       "synonymous":0.01500678396487677
+      },
+     "Node45":{
+       "Nucleotide GTR":0.01051353653304947,
+       "Standard MG94":0.00410867230429535,
+       "dN":0.000836617884197112,
+       "dS":0.01456043658289191,
+       "nonsynonymous":0.000637150133564357,
+       "synonymous":0.003471522170730993
+      },
+     "Node47":{
+       "Nucleotide GTR":0.008912057054381386,
+       "Standard MG94":0.008650852821201802,
+       "dN":0.00176150776887419,
+       "dS":0.03065715261822102,
+       "nonsynonymous":0.001341526318541395,
+       "synonymous":0.007309326502660407
+      },
+     "Node5":{
+       "Nucleotide GTR":0.02865837852943675,
+       "Standard MG94":0.03894098041292416,
+       "dN":0.007929257489715808,
+       "dS":0.1380002185098234,
+       "nonsynonymous":0.006038751458782222,
+       "synonymous":0.03290222895414192
+      },
+     "Node51":{
+       "Nucleotide GTR":0.02153084914747325,
+       "Standard MG94":0.01904737826259493,
+       "dN":0.003878473657997702,
+       "dS":0.06750067241257676,
+       "nonsynonymous":0.002953761873726398,
+       "synonymous":0.01609361638886853
+      },
+     "Node52":{
+       "Nucleotide GTR":0.06050144715237376,
+       "Standard MG94":0.1006451297166565,
+       "dN":0.02049360699568712,
+       "dS":0.3566692401056875,
+       "nonsynonymous":0.01560748901160361,
+       "synonymous":0.08503764070505286
+      },
+     "Node55":{
+       "Nucleotide GTR":0.0598829911152487,
+       "Standard MG94":0.08986396143962688,
+       "dN":0.01829831919342752,
+       "dS":0.3184626114526639,
+       "nonsynonymous":0.01393560517688946,
+       "synonymous":0.07592835626273746
+      },
+     "Node58":{
+       "Nucleotide GTR":0.1490026366746867,
+       "Standard MG94":0.1965386524895923,
+       "dN":0.04001968018644268,
+       "dS":0.6964995925009722,
+       "nonsynonymous":0.03047812514845451,
+       "synonymous":0.1660605273411379
+      },
+     "Node6":{
+       "Nucleotide GTR":0.03536334510001253,
+       "Standard MG94":0.05226004334729439,
+       "dN":0.01064131759730621,
+       "dS":0.1852007146400945,
+       "nonsynonymous":0.008104197933721151,
+       "synonymous":0.04415584541357326
+      },
+     "Node62":{
+       "Nucleotide GTR":0.02415918138344571,
+       "Standard MG94":0.01738479594545051,
+       "dN":0.003539934588084841,
+       "dS":0.06160876315339573,
+       "nonsynonymous":0.002695937820851009,
+       "synonymous":0.01468885812459952
+      },
+     "Node63":{
+       "Nucleotide GTR":0.007921487982971123,
+       "Standard MG94":0,
+       "dN":1.313062401033943e-10,
+       "dS":4.194251359145416e-10,
+       "nonsynonymous":1e-10,
+       "synonymous":1e-10
+      },
+     "Node65":{
+       "Nucleotide GTR":0.07268664329539379,
+       "Standard MG94":0.07357791440249645,
+       "dN":0.0149821145401884,
+       "dS":0.2607476277528866,
+       "nonsynonymous":0.01141005524824338,
+       "synonymous":0.06216785915425303
+      },
+     "Node67":{
+       "Nucleotide GTR":0.01210393062948283,
+       "Standard MG94":0.007545015686516274,
+       "dN":0.001536334512072957,
+       "dS":0.02673825369465328,
+       "nonsynonymous":0.001170039223469656,
+       "synonymous":0.00637497646304661
+      },
+     "Node7":{
+       "Nucleotide GTR":0.01525317883199621,
+       "Standard MG94":0.01107907091139495,
+       "dN":0.002255947463873168,
+       "dS":0.03926234497554919,
+       "nonsynonymous":0.001718080924483688,
+       "synonymous":0.009360989986911263
+      },
+     "Node70":{
+       "Nucleotide GTR":0.05440025282544844,
+       "Standard MG94":0.06261167060063828,
+       "dN":0.01274914120777909,
+       "dS":0.2218851228842067,
+       "nonsynonymous":0.009709470926697812,
+       "synonymous":0.05290219967394041
+      },
+     "Node72":{
+       "Nucleotide GTR":0.06561350239045796,
+       "Standard MG94":0.07948626944955657,
+       "dN":0.01618518821763627,
+       "dS":0.2816858342099921,
+       "nonsynonymous":0.01232629020897376,
+       "synonymous":0.06715997924058274
+      },
+     "Node73":{
+       "Nucleotide GTR":0.01711361397984137,
+       "Standard MG94":0.02166749514378594,
+       "dN":0.004411988253259908,
+       "dS":0.07678592148159175,
+       "nonsynonymous":0.003360075080807875,
+       "synonymous":0.01830742006297805
+      },
+     "Node77":{
+       "Nucleotide GTR":0.1512897440914625,
+       "Standard MG94":0.1615848571987731,
+       "dN":0.03290230306432644,
+       "dS":0.5726292806410327,
+       "nonsynonymous":0.02505768426421945,
+       "synonymous":0.1365271729345536
+      },
+     "Node78":{
+       "Nucleotide GTR":0.002433517483710849,
+       "Standard MG94":0.001586603845708009,
+       "dN":0.0003230681480894804,
+       "dS":0.00562265446515474,
+       "nonsynonymous":0.0002460417325445366,
+       "synonymous":0.001340562113163471
+      },
+     "Node8":{
+       "Nucleotide GTR":0.008348534787509014,
+       "Standard MG94":0.008828256757138246,
+       "dN":0.001797631191366711,
+       "dS":0.03128584202624647,
+       "nonsynonymous":0.00136903713787799,
+       "synonymous":0.007459219619260253
+      },
+     "drosophila_albomicans":{
+       "Nucleotide GTR":1e-06,
+       "Standard MG94":0,
+       "dN":1.313062401033943e-10,
+       "dS":4.194251359145416e-10,
+       "nonsynonymous":1e-10,
+       "original name":"drosophila_albomicans",
+       "synonymous":1e-10
+      },
+     "drosophila_ananassae":{
+       "Nucleotide GTR":0.04526268902440096,
+       "Standard MG94":0.05427781782595675,
+       "dN":0.01105218176219976,
+       "dS":0.192351364572538,
+       "nonsynonymous":0.008417103218778445,
+       "original name":"drosophila_ananassae",
+       "synonymous":0.04586071460717838
+      },
+     "drosophila_arizonae":{
+       "Nucleotide GTR":0.01389652372042593,
+       "Standard MG94":0.01693978910040848,
+       "dN":0.003449321208000205,
+       "dS":0.06003173450124107,
+       "nonsynonymous":0.002626928625238306,
+       "original name":"drosophila_arizonae",
+       "synonymous":0.01431286047517014
+      },
+     "drosophila_biarmipes":{
+       "Nucleotide GTR":0.03991300357935772,
+       "Standard MG94":0.04415949313229767,
+       "dN":0.008991863788440017,
+       "dS":0.1564937409618371,
+       "nonsynonymous":0.00684800949395822,
+       "original name":"drosophila_biarmipes",
+       "synonymous":0.03731148363833942
+      },
+     "drosophila_bipectinata":{
+       "Nucleotide GTR":0.04453700160051524,
+       "Standard MG94":0.04837454752711368,
+       "dN":0.009850143453596106,
+       "dS":0.1714311775992143,
+       "nonsynonymous":0.007501656772625444,
+       "original name":"drosophila_bipectinata",
+       "synonymous":0.0408728907544882
+      },
+     "drosophila_busckii":{
+       "Nucleotide GTR":0.2769043422011559,
+       "Standard MG94":0.4065162160459341,
+       "dN":0.08277582424974964,
+       "dS":1.440624402551166,
+       "nonsynonymous":0.06304028215610284,
+       "original name":"drosophila_busckii",
+       "synonymous":0.3434759338898314
+      },
+     "drosophila_elegans":{
+       "Nucleotide GTR":0.004605019893403995,
+       "Standard MG94":0.00443158282353206,
+       "dN":0.0009023697123743996,
+       "dS":0.01570477660056122,
+       "nonsynonymous":0.0006872253075435316,
+       "original name":"drosophila_elegans",
+       "synonymous":0.003744357515988524
+      },
+     "drosophila_erecta":{
+       "Nucleotide GTR":0.02723505455371683,
+       "Standard MG94":0.02725032995218188,
+       "dN":0.005548778705090122,
+       "dS":0.09657053951876862,
+       "nonsynonymous":0.004225830166731494,
+       "original name":"drosophila_erecta",
+       "synonymous":0.02302449978545039
+      },
+     "drosophila_eugracilis":{
+       "Nucleotide GTR":0.1192028428162025,
+       "Standard MG94":0.1410417442991934,
+       "dN":0.02871926426833846,
+       "dS":0.4998279788003346,
+       "nonsynonymous":0.02187197215130377,
+       "original name":"drosophila_eugracilis",
+       "synonymous":0.1191697721478894
+      },
+     "drosophila_ficusphila":{
+       "Nucleotide GTR":0.1035578492181145,
+       "Standard MG94":0.131590947884494,
+       "dN":0.0267948700322303,
+       "dS":0.4663359619971962,
+       "nonsynonymous":0.02040639501301024,
+       "original name":"drosophila_ficusphila",
+       "synonymous":0.1111845528714838
+      },
+     "drosophila_grimshawi":{
+       "Nucleotide GTR":0.1024947753826578,
+       "Standard MG94":0.1414718817643374,
+       "dN":0.02880684990899091,
+       "dS":0.5013523128964387,
+       "nonsynonymous":0.02193867548587757,
+       "original name":"drosophila_grimshawi",
+       "synonymous":0.1195332062784596
+      },
+     "drosophila_guanche":{
+       "Nucleotide GTR":0.01965937072462977,
+       "Standard MG94":0.01745915421476628,
+       "dN":0.003555075600397379,
+       "dS":0.06187227622637891,
+       "nonsynonymous":0.002707468889215022,
+       "original name":"drosophila_guanche",
+       "synonymous":0.01475168532555127
+      },
+     "drosophila_gunungcola":{
+       "Nucleotide GTR":0.01625047625920922,
+       "Standard MG94":0.01842212799380353,
+       "dN":0.003751158671980673,
+       "dS":0.06528489169001687,
+       "nonsynonymous":0.002856801526741534,
+       "original name":"drosophila_gunungcola",
+       "synonymous":0.01556532646706199
+      },
+     "drosophila_hydei":{
+       "Nucleotide GTR":0.07917890762466739,
+       "Standard MG94":0.08880991667189773,
+       "dN":0.01808369202481523,
+       "dS":0.3147272558780652,
+       "nonsynonymous":0.01377214975508827,
+       "original name":"drosophila_hydei",
+       "synonymous":0.07503776691680951
+      },
+     "drosophila_innubila":{
+       "Nucleotide GTR":0.03866344563967841,
+       "Standard MG94":0.04807332384291424,
+       "dN":0.009788807551708415,
+       "dS":0.1703636920403232,
+       "nonsynonymous":0.007454944672850602,
+       "original name":"drosophila_innubila",
+       "synonymous":0.04061837917006362
+      },
+     "drosophila_kikkawai":{
+       "Nucleotide GTR":0.05236612759593776,
+       "Standard MG94":0.05819456667697626,
+       "dN":0.01184971972434038,
+       "dS":0.2062316570448198,
+       "nonsynonymous":0.009024490926714201,
+       "original name":"drosophila_kikkawai",
+       "synonymous":0.04917007575026208
+      },
+     "drosophila_mauritiana":{
+       "Nucleotide GTR":0.008376439023625894,
+       "Standard MG94":0.008001566522037132,
+       "dN":0.001629298507678682,
+       "dS":0.02835619228774044,
+       "nonsynonymous":0.001240838597157093,
+       "original name":"drosophila_mauritiana",
+       "synonymous":0.006760727924880032
+      },
+     "drosophila_melanogaster":{
+       "Nucleotide GTR":0.01329575737895172,
+       "Standard MG94":0.01648492521653821,
+       "dN":0.003356700713607563,
+       "dS":0.05841977417819059,
+       "nonsynonymous":0.002556390854664942,
+       "original name":"drosophila_melanogaster",
+       "synonymous":0.01392853436187327
+      },
+     "drosophila_miranda":{
+       "Nucleotide GTR":1e-06,
+       "Standard MG94":0,
+       "dN":1.313062401033943e-10,
+       "dS":4.194251359145416e-10,
+       "nonsynonymous":1e-10,
+       "original name":"drosophila_miranda",
+       "synonymous":1e-10
+      },
+     "drosophila_mojavensis":{
+       "Nucleotide GTR":0.002312225255029457,
+       "Standard MG94":0,
+       "dN":1.313062401033943e-10,
+       "dS":4.194251359145416e-10,
+       "nonsynonymous":1e-10,
+       "original name":"drosophila_mojavensis",
+       "synonymous":1e-10
+      },
+     "drosophila_montana":{
+       "Nucleotide GTR":0.02760574524701794,
+       "Standard MG94":0.02874250632638294,
+       "dN":0.005852619300926385,
+       "dS":0.1018585590681327,
+       "nonsynonymous":0.004457228610245686,
+       "original name":"drosophila_montana",
+       "synonymous":0.02428527771613729
+      },
+     "drosophila_nasuta":{
+       "Nucleotide GTR":0.002292042801442811,
+       "Standard MG94":0.001990775196955332,
+       "dN":0.000405366505244935,
+       "dS":0.007054969065252215,
+       "nonsynonymous":0.00030871838606127,
+       "original name":"drosophila_nasuta",
+       "synonymous":0.00168205681089406
+      },
+     "drosophila_navojoa":{
+       "Nucleotide GTR":0.02321009582178827,
+       "Standard MG94":0.02278424687200962,
+       "dN":0.004639383966240784,
+       "dS":0.08074349987026919,
+       "nonsynonymous":0.003533254750564482,
+       "original name":"drosophila_navojoa",
+       "synonymous":0.01925099212144519
+      },
+     "drosophila_novamexicana":{
+       "Nucleotide GTR":0.01639259284876289,
+       "Standard MG94":0.01588699677919124,
+       "dN":0.003234949065604008,
+       "dS":0.05630081738428983,
+       "nonsynonymous":0.002463667425902011,
+       "original name":"drosophila_novamexicana",
+       "synonymous":0.01342332935328921
+      },
+     "drosophila_obscura":{
+       "Nucleotide GTR":0.0314364122631916,
+       "Standard MG94":0.04030742122094946,
+       "dN":0.008207495502636808,
+       "dS":0.1428426525751363,
+       "nonsynonymous":0.006250651527432352,
+       "original name":"drosophila_obscura",
+       "synonymous":0.03405676969351704
+      },
+     "drosophila_persimilis":{
+       "Nucleotide GTR":0.002289013353865916,
+       "Standard MG94":0.002342089396984072,
+       "dN":0.000476901960240743,
+       "dS":0.008299966901862398,
+       "nonsynonymous":0.0003631982454643563,
+       "original name":"drosophila_persimilis",
+       "synonymous":0.001978891151519714
+      },
+     "drosophila_pseudoobscura":{
+       "Nucleotide GTR":1e-06,
+       "Standard MG94":0,
+       "dN":1.313062401033943e-10,
+       "dS":4.194251359145416e-10,
+       "nonsynonymous":1e-10,
+       "original name":"drosophila_pseudoobscura",
+       "synonymous":1e-10
+      },
+     "drosophila_rhopaloa":{
+       "Nucleotide GTR":0.04343397766454516,
+       "Standard MG94":0.05179568674338245,
+       "dN":0.01054676417208621,
+       "dS":0.1835551137300296,
+       "nonsynonymous":0.008032188084725739,
+       "original name":"drosophila_rhopaloa",
+       "synonymous":0.04376349865865673
+      },
+     "drosophila_santomea":{
+       "Nucleotide GTR":0.009202032756834209,
+       "Standard MG94":0.008023354673889522,
+       "dN":0.001633735064345483,
+       "dS":0.02843340579609777,
+       "nonsynonymous":0.001244217383011678,
+       "original name":"drosophila_santomea",
+       "synonymous":0.006779137290877844
+      },
+     "drosophila_sechellia":{
+       "Nucleotide GTR":0.0087433694642406,
+       "Standard MG94":0.007673981975247881,
+       "dN":0.001562594942601474,
+       "dS":0.02719528831054231,
+       "nonsynonymous":0.00119003860088526,
+       "original name":"drosophila_sechellia",
+       "synonymous":0.006483943374362614
+      },
+     "drosophila_serrata":{
+       "Nucleotide GTR":0.06131003919340499,
+       "Standard MG94":0.07611129663707188,
+       "dN":0.01549796801498058,
+       "dS":0.2697255039705145,
+       "nonsynonymous":0.01180291812695043,
+       "original name":"drosophila_serrata",
+       "synonymous":0.06430837851012139
+      },
+     "drosophila_simulans":{
+       "Nucleotide GTR":0.01204080158447845,
+       "Standard MG94":0.01365674568605154,
+       "dN":0.002780819893798274,
+       "dS":0.04839718642992128,
+       "nonsynonymous":0.002117812444868253,
+       "original name":"drosophila_simulans",
+       "synonymous":0.0115389332411833
+      },
+     "drosophila_subobscura":{
+       "Nucleotide GTR":0.01706617751783251,
+       "Standard MG94":0.01978534962650275,
+       "dN":0.00402874118856352,
+       "dS":0.07011591754491231,
+       "nonsynonymous":0.00306820238352052,
+       "original name":"drosophila_subobscura",
+       "synonymous":0.01671714724298224
+      },
+     "drosophila_subpulchrella":{
+       "Nucleotide GTR":0.0111730046392507,
+       "Standard MG94":0.01411889287239298,
+       "dN":0.002874923432019223,
+       "dS":0.05003495753949636,
+       "nonsynonymous":0.002189479669629887,
+       "original name":"drosophila_subpulchrella",
+       "synonymous":0.01192941320276309
+      },
+     "drosophila_sulfurigaster":{
+       "Nucleotide GTR":0.002157142677169285,
+       "Standard MG94":0.002406222005230919,
+       "dN":0.0004899607984847739,
+       "dS":0.008527241969357427,
+       "nonsynonymous":0.0003731435749732569,
+       "original name":"drosophila_sulfurigaster",
+       "synonymous":0.002033078430257662
+      },
+     "drosophila_suzukii":{
+       "Nucleotide GTR":0.0236953305473778,
+       "Standard MG94":0.0236865678046645,
+       "dN":0.00482311675718525,
+       "dS":0.08394117195124799,
+       "nonsynonymous":0.003673181680769619,
+       "original name":"drosophila_suzukii",
+       "synonymous":0.02001338612389485
+      },
+     "drosophila_takahashii":{
+       "Nucleotide GTR":0.06140085171214852,
+       "Standard MG94":0.0848162734173134,
+       "dN":0.01727049663651533,
+       "dS":0.3005744627039108,
+       "nonsynonymous":0.01315283768914261,
+       "original name":"drosophila_takahashii",
+       "synonymous":0.07166343572817087
+      },
+     "drosophila_teissieri":{
+       "Nucleotide GTR":0.0070104769022679,
+       "Standard MG94":0.008800597694178782,
+       "dN":0.001791999185448927,
+       "dS":0.03118782300639366,
+       "nonsynonymous":0.001364747923661401,
+       "original name":"drosophila_teissieri",
+       "synonymous":0.00743584977051738
+      },
+     "drosophila_tropicalis":{
+       "Nucleotide GTR":0.03695144791958016,
+       "Standard MG94":0.03949912681836954,
+       "dN":0.008042908623272454,
+       "dS":0.1399781945416333,
+       "nonsynonymous":0.006125305710482028,
+       "original name":"drosophila_tropicalis",
+       "synonymous":0.03337382110788755
+      },
+     "drosophila_virilis":{
+       "Nucleotide GTR":0.0187836121713055,
+       "Standard MG94":0.01616559425047309,
+       "dN":0.003291677762785048,
+       "dS":0.0572881194887952,
+       "nonsynonymous":0.00250687077795624,
+       "original name":"drosophila_virilis",
+       "synonymous":0.01365872347251685
+      },
+     "drosophila_willistoni":{
+       "Nucleotide GTR":0.003416172437945434,
+       "Standard MG94":0,
+       "dN":1.313062401033943e-10,
+       "dS":4.194251359145416e-10,
+       "nonsynonymous":1e-10,
+       "original name":"drosophila_willistoni",
+       "synonymous":1e-10
+      },
+     "drosophila_yakuba":{
+       "Nucleotide GTR":0.006933833323697476,
+       "Standard MG94":0.008460389768900239,
+       "dN":0.001722725217229059,
+       "dS":0.02998218392054181,
+       "nonsynonymous":0.001311990363803377,
+       "original name":"drosophila_yakuba",
+       "synonymous":0.007148399405096865
+      }
+    },
+   "attributes":{
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "Standard MG94":{
+       "attribute type":"branch length",
+       "display order":1
+      },
+     "dN":{
+       "attribute type":"branch length",
+       "display order":2
+      },
+     "dS":{
+       "attribute type":"branch length",
+       "display order":2
+      },
+     "nonsynonymous":{
+       "attribute type":"branch length",
+       "display order":3
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      },
+     "synonymous":{
+       "attribute type":"branch length",
+       "display order":2
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145] 
+      ],
+     "name":"fitter.filter.default"
+    }
+  },
+ "fits":{
+   "Nucleotide GTR":{
+     "AIC-c":11781.10585208443,
+     "Equilibrium frequencies":      [
+[0.2252663622526636],
+      [0.2924548814959774],
+      [0.2477168949771689],
+      [0.23456186127419] 
+      ],
+     "Log Likelihood":-5801.115364586952,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.477073491987095,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.2302911734431038,
+       "Substitution rate from nucleotide C to nucleotide G":0.4580021704077966,
+       "Substitution rate from nucleotide C to nucleotide T":1.360927091464851,
+       "Substitution rate from nucleotide G to nucleotide T":0.4324493541556404
+      },
+     "display order":0,
+     "estimated parameters":89
+    },
+   "Standard MG94":{
+     "AIC-c":10190.89438675806,
+     "Confidence Intervals":{
+       "non-synonymous/synonymous rate ratio":{
+         "LB":0.04834202580170906,
+         "UB":0.06319867205908897
+        }
+      },
+     "Log Likelihood":-4998.936258985394,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.6655581630940027,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.4565212305763781,
+       "Substitution rate from nucleotide C to nucleotide G":0.2418294010570947,
+       "Substitution rate from nucleotide C to nucleotide T":0.6855403934834193,
+       "Substitution rate from nucleotide G to nucleotide T":0.437994861532876,
+       "non-synonymous/synonymous rate ratio":0.05545907277486254
+      },
+     "display order":1,
+     "estimated parameters":95
+    }
+  },
+ "input":{
+   "file name":"/data/Downloads/mfas_run/mfasdros_FAS1-3.fasta",
+   "number of sequences":42,
+   "number of sites":146,
+   "partition count":1,
+   "trees":{
+     "0":"(drosophila_innubila:0.0651922935,(((((((drosophila_subobscura:0.0176729286,drosophila_guanche:0.0115903804)Node8:0.0175956923,(drosophila_miranda:0.0057695997,drosophila_pseudoobscura:0.0023356935,drosophila_persimilis:0.0023379463)Node11:0.046087554)Node7:0.0074492618,drosophila_obscura:0.0281803888)Node6:0.086575191,((((drosophila_eugracilis:0.0911884048,((((drosophila_santomea:0.006711905,drosophila_yakuba:0.0050245271)Node25:0.0062350851,drosophila_teissieri:0.008789296)Node24:0.007914548800000001,drosophila_erecta:0.02372752)Node23:0.0068740284,((drosophila_mauritiana:0.0065306737,(drosophila_simulans:0.007101373,drosophila_sechellia:0.0052179314)Node33:0.0028040356)Node31:0.0042006987,drosophila_melanogaster:0.0174190576)Node30:0.0117691753)Node22:0.0360332241)Node20:0.008104138699999999,(drosophila_ficusphila:0.09888339559999999,((drosophila_gunungcola:0.0116094476,drosophila_elegans:0.009484819300000001)Node40:0.0223813733,drosophila_rhopaloa:0.0379053321)Node39:0.018872448)Node37:0.0098903872)Node19:0.0058916215,((drosophila_biarmipes:0.0342642086,(drosophila_subpulchrella:0.017204552,drosophila_suzukii:0.0242793435)Node47:0.0106909211)Node45:0.0129165563,drosophila_takahashii:0.0490452358)Node44:0.0103395432)Node18:0.0507843416,((drosophila_ananassae:0.036320853,drosophila_bipectinata:0.0454791896)Node52:0.1130068733,(drosophila_serrata:0.0445472469,drosophila_kikkawai:0.046683748)Node55:0.08167192769999999)Node51:0.0181979673)Node17:0.0716280237)Node5:0.0663100876,(drosophila_willistoni:0.009356561500000001,drosophila_tropicalis:0.0602574492)Node58:0.2445374886)Node4:0.1092435109,drosophila_grimshawi:0.1180012787)Node3:0.0241886899,((drosophila_busckii:0.6784541096,(drosophila_montana:0.0265208936,(drosophila_virilis:0.0206270648,drosophila_novamexicana:0.0369885425)Node67:0.0110701313)Node65:0.0868172603)Node63:0.018958317,(drosophila_hydei:0.0652818389,((drosophila_mojavensis:0.0075610403,drosophila_arizonae:0.0074582449)Node73:0.0134290254,drosophila_navojoa:0.0256018736)Node72:0.0624963299)Node70:0.0533064811)Node62:0.0182308386)Node2:0.0783654122,((drosophila_albomicans:0.0015091085,drosophila_nasuta:0.0033873361)Node78:0.0018167469,drosophila_sulfurigaster:0.0073558807)Node77:0.1730401395)"
+    }
+  },
+ "tested":{
+   "0":{
+     "Node11":"test",
+     "Node17":"test",
+     "Node18":"test",
+     "Node19":"test",
+     "Node2":"test",
+     "Node20":"test",
+     "Node22":"test",
+     "Node23":"test",
+     "Node24":"test",
+     "Node25":"test",
+     "Node3":"test",
+     "Node30":"test",
+     "Node31":"test",
+     "Node33":"test",
+     "Node37":"test",
+     "Node39":"test",
+     "Node4":"test",
+     "Node40":"test",
+     "Node44":"test",
+     "Node45":"test",
+     "Node47":"test",
+     "Node5":"test",
+     "Node51":"test",
+     "Node52":"test",
+     "Node55":"test",
+     "Node58":"test",
+     "Node6":"test",
+     "Node62":"test",
+     "Node63":"test",
+     "Node65":"test",
+     "Node67":"test",
+     "Node7":"test",
+     "Node70":"test",
+     "Node72":"test",
+     "Node73":"test",
+     "Node77":"test",
+     "Node78":"test",
+     "Node8":"test",
+     "drosophila_albomicans":"test",
+     "drosophila_ananassae":"test",
+     "drosophila_arizonae":"test",
+     "drosophila_biarmipes":"test",
+     "drosophila_bipectinata":"test",
+     "drosophila_busckii":"test",
+     "drosophila_elegans":"test",
+     "drosophila_erecta":"test",
+     "drosophila_eugracilis":"test",
+     "drosophila_ficusphila":"test",
+     "drosophila_grimshawi":"test",
+     "drosophila_guanche":"test",
+     "drosophila_gunungcola":"test",
+     "drosophila_hydei":"test",
+     "drosophila_innubila":"test",
+     "drosophila_kikkawai":"test",
+     "drosophila_mauritiana":"test",
+     "drosophila_melanogaster":"test",
+     "drosophila_miranda":"test",
+     "drosophila_mojavensis":"test",
+     "drosophila_montana":"test",
+     "drosophila_nasuta":"test",
+     "drosophila_navojoa":"test",
+     "drosophila_novamexicana":"test",
+     "drosophila_obscura":"test",
+     "drosophila_persimilis":"test",
+     "drosophila_pseudoobscura":"test",
+     "drosophila_rhopaloa":"test",
+     "drosophila_santomea":"test",
+     "drosophila_sechellia":"test",
+     "drosophila_serrata":"test",
+     "drosophila_simulans":"test",
+     "drosophila_subobscura":"test",
+     "drosophila_subpulchrella":"test",
+     "drosophila_sulfurigaster":"test",
+     "drosophila_suzukii":"test",
+     "drosophila_takahashii":"test",
+     "drosophila_teissieri":"test",
+     "drosophila_tropicalis":"test",
+     "drosophila_virilis":"test",
+     "drosophila_willistoni":"test",
+     "drosophila_yakuba":"test"
+    }
+  },
+ "timers":{
+   "Overall":{
+     "order":0,
+     "timer":8
+    },
+   "Standard MG94":{
+     "order":null,
+     "timer":8
+    }
+  }
+}

@@ -1,0 +1,190 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: fas1_dros_codon.fasta
+Type of analysis: tree reconstruction
+Random seed number: 28033
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 41 sequences with 2253 nucleotide sites
+Number of constant sites: 1210 (= 53.7062% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1210 (= 53.7062% of all sites)
+Number of parsimony informative sites: 913
+Number of distinct site patterns: 1042
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 1.3612
+  A-G: 2.9116
+  A-T: 1.4245
+  C-G: 1.0832
+  C-T: 5.4894
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2644
+  pi(C) = 0.2623
+  pi(G) = 0.2476
+  pi(T) = 0.2257
+
+Rate matrix Q:
+
+  A   -0.8521    0.2174     0.439    0.1957
+  C    0.2191    -1.137    0.1633    0.7543
+  G    0.4687     0.173   -0.7791    0.1374
+  T    0.2293    0.8767    0.1508    -1.257
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.3764
+
+ Category  Relative_rate  Proportion
+  1         0.01346        0.25
+  2         0.1639         0.25
+  3         0.7044         0.25
+  4         3.118          0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19953.5045 (s.e. 440.7088)
+Unconstrained log-likelihood (without tree): -11480.0164
+Number of free parameters (#branches + #model parameters): 88
+Akaike information criterion (AIC) score: 40083.0090
+Corrected Akaike information criterion (AICc) score: 40090.2475
+Bayesian information criterion (BIC) score: 40586.3706
+
+Total tree length (sum of branch lengths): 2.1909
+Sum of internal branch lengths: 1.3033 (59.4866% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'drosophila_innubila' is drawn at root
+
++------------drosophila_innubila
+|
+|                                          +--drosophila_subobscura
+|                                       +--|
+|                                       |  +--drosophila_guanche
+|                                    +--|
+|                                    |  +--drosophila_obscura
+|                           +--------|
+|                           |        |     +--drosophila_pseudoobscura
+|                           |        |  +--|
+|                           |        |  |  +--drosophila_persimilis
+|                           |        +--|
+|                           |           +--drosophila_miranda
+|                    +------|
+|                    |      |                          +----drosophila_eugracilis
+|                    |      |                       +--|
+|                    |      |                       |  |           +--drosophila_santomea
+|                    |      |                       |  |        +--|
+|                    |      |                       |  |        |  +--drosophila_yakuba
+|                    |      |                       |  |     +--|
+|                    |      |                       |  |     |  +--drosophila_teissieri
+|                    |      |                       |  |  +--|
+|                    |      |                       |  |  |  |     +--drosophila_mauritiana
+|                    |      |                       |  |  |  |  +--|
+|                    |      |                       |  |  |  |  |  |  +--drosophila_simulans
+|                    |      |                       |  |  |  |  |  +--|
+|                    |      |                       |  |  |  |  |     +--drosophila_sechellia
+|                    |      |                       |  |  |  +--|
+|                    |      |                       |  |  |     +--drosophila_melanogaster
+|                    |      |                       |  +--|
+|                    |      |                       |     +--drosophila_erecta
+|                    |      |                    +--|
+|                    |      |                    |  |     +--drosophila_biarmipes
+|                    |      |                    |  |  +--|
+|                    |      |                    |  |  |  |  +--drosophila_subpulchrella
+|                    |      |                    |  |  |  +--|
+|                    |      |                    |  |  |     +--drosophila_suzukii
+|                    |      |                    |  +--|
+|                    |      |                    |     +----drosophila_takahashii
+|                    |      |                 +--|
+|                    |      |                 |  +----drosophila_ficusphila
+|                    |      |             +---|
+|                    |      |             |   |     +--drosophila_gunungcola
+|                    |      |             |   |  +--|
+|                    |      |             |   |  |  +--drosophila_elegans
+|                    |      |             |   +--|
+|                    |      |             |      +-----drosophila_rhopaloa
+|                    |      |         +---|
+|                    |      |         |   |   +---drosophila_serrata
+|                    |      |         |   +---|
+|                    |      |         |       +--drosophila_kikkawai
+|                    |      +---------|
+|                    |                |       +--drosophila_ananassae
+|                    |                +-------|
+|                    |                        +--drosophila_bipectinata
+|              +-----|
+|              |     |                   +--drosophila_willistoni
+|              |     +-------------------|
+|              |                         +--drosophila_tropicalis
+|           +--|
+|           |  +---------------drosophila_busckii
+|        +--|
+|        |  |        +--drosophila_hydei
+|        |  |  +-----|
+|        |  |  |     |  +--drosophila_mojavensis
+|        |  |  |     +--|
+|        |  |  |        +--drosophila_navojoa
+|        |  +--|
+|        |     |   +--drosophila_montana
+|        |     +---|
+|        |         |  +--drosophila_virilis
+|        |         +--|
+|        |            +--drosophila_novamexicana
++--------|
+|        +------drosophila_grimshawi
+|
+|                 +--drosophila_albomicans
+|              +--|
+|              |  +--drosophila_sulfurigaster
++--------------|
+               +--drosophila_nasuta
+
+Tree in newick format:
+
+(drosophila_innubila:0.1095750864,((((((((drosophila_subobscura:0.0058307586,drosophila_guanche:0.0099170726):0.0294620169,drosophila_obscura:0.0202095777):0.0178069250,((drosophila_pseudoobscura:0.0005123016,drosophila_persimilis:0.0019816646):0.0011207756,drosophila_miranda:0.0044533975):0.0191254355):0.0795085889,((((((drosophila_eugracilis:0.0452978604,((((drosophila_santomea:0.0048146566,drosophila_yakuba:0.0022545412):0.0037166763,drosophila_teissieri:0.0078911699):0.0122511122,((drosophila_mauritiana:0.0024666313,(drosophila_simulans:0.0010877608,drosophila_sechellia:0.0029704823):0.0016382124):0.0092766386,drosophila_melanogaster:0.0073621008):0.0138951221):0.0023745868,drosophila_erecta:0.0079375498):0.0277544383):0.0101548460,((drosophila_biarmipes:0.0134723056,(drosophila_subpulchrella:0.0061090036,drosophila_suzukii:0.0108890642):0.0120414076):0.0054697253,drosophila_takahashii:0.0426714070):0.0131699319):0.0060679994,drosophila_ficusphila:0.0430620155):0.0055279006,((drosophila_gunungcola:0.0119533337,drosophila_elegans:0.0074760500):0.0266283827,drosophila_rhopaloa:0.0527349495):0.0184719072):0.0365541346,(drosophila_serrata:0.0381312891,drosophila_kikkawai:0.0293186677):0.0379029591):0.0374464747,(drosophila_ananassae:0.0280294348,drosophila_bipectinata:0.0163541684):0.0725036090):0.0918040869):0.0668059214,(drosophila_willistoni:0.0190297855,drosophila_tropicalis:0.0282624414):0.1744155436):0.0573520446,drosophila_busckii:0.1397094414):0.0331427005,((drosophila_hydei:0.0308134588,(drosophila_mojavensis:0.0109836729,drosophila_navojoa:0.0131316873):0.0282122648):0.0560753853,(drosophila_montana:0.0108414705,(drosophila_virilis:0.0150024215,drosophila_novamexicana:0.0067880050):0.0061755961):0.0409976815):0.0198776384):0.0191800077,drosophila_grimshawi:0.0626050288):0.0804624618,((drosophila_albomicans:0.0066035656,drosophila_sulfurigaster:0.0045313534):0.0020300144,drosophila_nasuta:0.0045597861):0.1269203038);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t fas1dros_tree.treefile -m "GTR{1.36118,2.91163,1.42454,1.08318,5.48937}+F{0.264393,0.2623,0.247619,0.225688}+G4{0.376376}" --length 2253
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s fas1_dros_codon.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s fas1_dros_codon.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Nov  3 00:32:11 2026
+Total CPU time used: 61.9347 seconds (0h:1m:1s)
+Total wall-clock time used: 7.99772 seconds (0h:0m:7s)
+

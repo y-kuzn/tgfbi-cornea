@@ -1,0 +1,100 @@
+page,exon,c_notation,p_notation,fas1,effect,phenotype,reference,variant,zygosity
+3,4,c.[337G>A],p.Val113Ile,1,Likely pathogenic,GCD1,Zenteno et al. (2006),V113I,single
+3,4,c.[367G>C],p.Asp123His,1,Likely pathogenic,GCD atypical,Ha et al. (2003),D123H,single
+3,4,c.[370C>T],p.Arg124Cys,1,Pathogenic,LCD1,Munier et al. (1997),R124C,single
+3,4,c.[370C>T],p.Arg124Cys,1,Pathogenic,GCD2,Edelstein et al. (2010),R124C,single
+3,4,c.[370C>T],p.Arg124Cys,1,Pathogenic,RBCD,Ma et al. (2010),R124C,single
+3,4,c.[370C>T],p.Arg124Cys,1,Pathogenic,TBCD,Chang (2009),R124C,single
+3,4,c.[370C>A],p.Arg124Ser,1,Pathogenic,GCD1,Stewart et al. (1999),R124S,single
+3,4,c.[371G>A],p.Arg124His,1,Pathogenic,GCD2,Munier et al. (1997),R124H,single
+3,4,c.[371G>A],p.Arg124His,1,Pathogenic,GCD2 resembling SVGD,Mashima et al. (1997),R124H,single
+3,4,c.[371G>A];[371G>A],p.Arg124His; Arg124His,1,Pathogenic,GCD severe type 1,Mashima et al. (1998),R124H,homozygous
+3,4,c.[371G>A];[371G>A],p.Arg124His; Arg124His,1,Pathogenic,GCD severe type 2,Watanabe et al. (2001),R124H,homozygous
+3,4,c.[371G>T],p.Arg124Leu,1,Pathogenic,SVGD,Okada et al. (1998),R124L,single
+3,4,c.[371G>T],p.Arg124Leu,1,Pathogenic,RBCD with lattice-like lines,Paliwal et al. (2011),R124L,single
+3,4,c.[393G>T],p.Glu131Asp,1,Pathogenic,Schnyder-like,Foja et al. (2016),E131D,single
+3,4,c.[535C>T],p.Arg179*,1,VUS,"Unknown, described as p.Ala179",Song et al. (2015),,non-missense
+3,11,c.[1486C>T],p.Arg496Trp,3,Likely pathogenic,"LCD deep, late onset",Kawasaki et al. (2011),R496W,single
+3,11,c.[1501C>A],p.Pro501Thr,3,Likely pathogenic,LCD3A,Yamamoto et al. (1998),P501T,single
+3,11,c.[1504A>G],p.Met502Val,4,VUS,Unclassified,Zenteno et al. (2009),M502V,single
+3,11,c.[1514T>A],p.Val505Asp,4,Pathogenic,LCD1,Tian et al. (2005),V505D,single
+3,11,c.[1526T>C],p.Leu509Pro,4,Pathogenic,RBCD-like,"Gruenauer-Kloevekorn, Clausen, et al. (2009)",L509P,single
+3,11,c.[1526T>C],p.Leu509Pro,4,Pathogenic,LCD1,Niel-Butschi et al. (2011),L509P,single
+3,11,c.[1526T>G],p.Leu509Arg,4,Pathogenic,LCD1 atypical,Niel-Butschi et al. (2011),L509R,single
+3,11,c.[1526T>G],p.Leu509Arg,4,Pathogenic,EBMD,Boutboul et al. (2006),L509R,single
+3,,c.[1548C>G],p.Ser516Arg,4,Pathogenic,GCD1,Paliwal et al. (2010),S516R,single
+3,12,c.[1553T>C],p.Leu518Pro,4,Pathogenic,LCD1,Endo et al. (1999),L518P,single
+3,12,c.[1553T>G],p.Leu518Arg,4,Pathogenic,LCD1/3A,Munier et al. (2002),L518R,single
+3,12,c.[1565T>A],p.Ile522Asn,4,Pathogenic,LCD1,C. Zhang et al. (2009),I522N,single
+3,12,c.[1580T>G],p.Leu527Arg,4,Pathogenic,"LCD deep, late onset",Fujiki et al. (1998),L527R,single
+3,12,c.[1580T>G];[1580T>G],p.Leu527Arg; Leu527Arg,4,Pathogenic,LCD3A,Funayama et al. (2006),L527R,homozygous
+4,12,c.[1580T>G];[1580T>G],p.Leu527Arg; Leu527Arg,4,Pathogenic,LCD1,Yamada et al. (2005),L527R,homozygous
+4,12,c.[1612A>C],p.Thr538Pro,4,Pathogenic,LCD1,Yu et al. (2006),T538P,single
+4,12,c.[1613C>G],p.Thr538Arg,4,Pathogenic,LCD1/3A,Munier et al. (2002),T538R,single
+4,12,c.[1616T>A],p.Val539Asp,4,Pathogenic,LCD1,Chakravarthi et al. (2005),V539D,single
+4,12,c.[1619T>C],p.Phe540Ser,4,Pathogenic,LCD3A,Stix et al. (2005),F540S,single
+4,12,c.[1625C>G],p.Pro542Arg,4,Pathogenic,LCD1,Cho et al. (2012),P542R,single
+4,12,c.[1631A>G],p.Asn544Ser,4,Likely pathogenic,LCD1/3A,Fujiki et al. (2001),N544S,single
+4,12,c.[1636G>A],p.Ala546Thr,4,Pathogenic,LCD3A,"Dighiero, Drunat, Ellies et al. (2000)",A546T,single
+4,12,c.[1637C>A],p.Ala546Asp,4,Pathogenic,PCA,Eifrig et al. (2004),A546D,single
+4,12,c.[1637C>A],p.Ala546Asp,4,Pathogenic,GCD1 atypical,Yu et al. (2008),A546D,single
+4,12,c.[1637C>A],p.Ala546Asp,4,Pathogenic,LCD atypical,Correa-Gomez et al. (2007),A546D,single
+4,12,c.[1640T>G],p.Phe547Cys,4,Pathogenic,GCD1 atypical,Foja et al. (2016),F547C,single
+4,12,c.[1640T>C],p.Phe547Ser,4,Pathogenic,PCA,Takács et al. (2007),F547S,single
+4,12,c.[1643G>C],p.Arg548Pro,4,Pathogenic,LCD1,Chae et al. (2016),R548P,single
+4,12,c.[1649T>C],p.Leu550Pro,4,Pathogenic,GCD2,Zenteno et al. (2009),L550P,single
+4,12,c.[1663C>T],p.Arg555Trp,4,Pathogenic,GCD1,Munier et al. (1997),R555W,single
+4,12,c.[1663C>T],p.Arg555Trp,4,Pathogenic,TBCD,Yu et al. (2015),R555W,single
+4,12,c.[1663C>T];[1663C>T],p.Arg555Trp; Arg555Trp,4,Pathogenic,GCD1 severe,Okada et al. (1998),R555W,homozygous
+4,12,c.[1664G>A],p.Arg555Gln,4,Pathogenic,TBCD,Munier et al. (1997),R555Q,single
+4,12,c.[1664G>A],p.Arg555Gln,4,Pathogenic,TBCD,El-Ashry et al. (2005),R555Q,single
+4,12,c.[1673C>T],p.Leu558Pro,4,Pathogenic,LCD deep,Livshits et al. (2008),L558P,single
+4,12,c.[1673T>G],p.Leu558Arg,4,Pathogenic,LCD1,Dudakova et al. (2016),L558R,single
+4,12,c.[1675T>G],p.Leu559Val,4,Pathogenic,EMBD,Paliwal et al. (2010),L559V,single
+4,12,c.[1694T>C],p.Leu565Pro,4,Pathogenic,LCD1 late onset,Oldak et al. (2014),L565P,single
+4,13,c.[1706T>G],p.Leu569Arg,4,Pathogenic,LCD1,Warren et al. (2003),L569R,single
+4,13,c.[1706T>A],p.Leu569Gln,4,Pathogenic,LCD1,Song et al. (2015),L569Q,single
+4,13,c.[1715A>G],p.His572Arg,4,Pathogenic,LCD1,Atchaneeyasakul et al. (2006),H572R,single
+4,13,c.[1781G>T],p.Gly594Val,4,Pathogenic,LCD deep,Chakravarthi et al. (2005),G594V,single
+4,14,c.[1838T>G],p.Val613Gly,4,Pathogenic,LCD late onset,Niel-Butschi et al. (2011),V613G,single
+4,14,c.[1856T>A],p.Met619Lys,4,Pathogenic,GCD2 atypical,Aldave et al. (2008),M619K,single
+5,14,c.[1858G>C],p.Ala620Pro,4,Pathogenic,LCD3A,Jung et al. (2014),A620P,single
+5,14,c.[1859C>A],p.Ala620Asp,4,Pathogenic,LCD1,Lakshminarayanan et al. (2011),A620D,single
+5,14,c.[1861A>C],p.Thr621Pro,4,Pathogenic,LCD1,Song et al. (2015),T621P,single
+5,14,c.[1864A>C],p.Asn622His,4,Pathogenic,LCD1/3A,H. S. Stewart et al. (1999),N622H,single
+5,14,c.[1866T>A],p.Asn622Lys,4,Pathogenic,LCD3A,Munier et al. (2002),N622K,single
+5,14,c.[1866T>G],p.Asn622Lys,4,Pathogenic,LCD3A,Munier et al. (2002),N622K,single
+5,14,c.[1867G>C],p.Gly623Arg,4,Pathogenic,CD map-like,"Gruenauer-Kloevekorn, Clausen, et al. (2009)",G623R,single
+5,14,c.[1868G>A],p.Gly623Asp,4,Pathogenic,LCD1/3A,Munier et al. (2002),G623D,single
+5,14,c.[1868G>A],p.Gly623Asp,4,Pathogenic,LCD atypical,Aldave et al. (2005),G623D,single
+5,14,c.[1868G>A],p.Gly623Asp,4,Pathogenic,SND-like,Auw-Haedrich et al. (2009),G623D,single
+5,14,c.[1868G>A],p.G623D,4,Pathogenic,EBMD,Evans et al. (2016),G623D,single
+5,14,c.[1870G>A];[1870G>A],p.Val624Met; Val624Met,4,Likely pathogenic,LCD atypical,Afshari et al. (2008),V624M,homozygous
+5,14,c.[1874T>A],p.Val625Asp,4,Pathogenic,LCD atypical,Tian et al. (2007),V625D,single
+5,14,c.[1877A>G],p.His626Arg,4,Pathogenic,LCD late onset,H. S. Stewart et al. (1999),H626R,single
+5,14,c.[1877A>G],p.His626Arg,4,Pathogenic,LCD1/3A,Munier et al. (2002),H626R,single
+5,14,c.[1877A>C],p.His626Pro,4,Pathogenic,LCD1/3A,Munier et al. (2002),H626P,single
+5,14,c.[1892T>A],p.Val631Asp,4,Pathogenic,LCD1 with deep deposits,Munier et al. (2002),V631D,single
+5,16,c.[1998G>C],p.Arg666Ser,0,Pathogenic,EBMD,Boutboul et al. (2006),R666S,single
+5,4,c.[310_311delTC],p.Ser104Lysfs*27,0,Pathogenic,GCD2,Pang et al. (2002),,non-missense
+5,12,c.[1618_1620delTTT],p.Phe540del,4,Pathogenic,LCD1/3A,Rozzo et al. (1998),,non-missense
+5,13,c.[1714_1716delCAC],p.His572del,4,Pathogenic,LCD late onset,Aldave et al. (2006),,non-missense
+5,14,c.[1838_1849del12],p.Val613_Pro616del,4,Pathogenic,LCD1,Yang et al. (2010),,non-missense
+5,14,c.[1870_1875delGTGGTC],p.Val624_Val625del,4,Pathogenic,LCD atypical,Chakravarthi et al. (2005),,non-missense
+5,14,c.[1879delG],p.Val627Serfs*44,4,Pathogenic,LCD3A,Munier et al. (2002),,non-missense
+5,4,c.[371_378delGCACGGAGinsTC],,1,Pathogenic,GCD1,"Dighiero, Drunat, D'Hermeis, et al. (2000)",,non-missense
+5,12,c.[1556delinsGAGG],p.Val519delinsGlyGly,4,Pathogenic,RBCD,This report,,non-missense
+6,14,c.[1868_1869delGCinsAT],p.Gly623Asp,4,Pathogenic,RBCD,Afshari et al. (2001),G623D,single
+6,14,c.[1886_1894dupCCAATGTTC],p.Thr629insAsnValPro,4,Pathogenic,LCD1/3A,Schmitt-Bernard et al. (2000),,non-missense
+6,"4,12",c.[337G>A];[1673T>C],p.Val113Ile; Leu558Pro,"0,4","Likely pathogenic, pathogenic",LCD atypical,Ann et al. (2017) Mutations in trans,,compound
+6,"4,12",c.[370C>T];[1637C>A],p.Arg124Cys; Ala546Asp,"1,4",Pathogenic,LCD atypical,Cao et al. (2017) Mutations in cis,,compound
+6,"4,12",c.[371G>A;1631A>G],p.Arg124His; Asn544Ser,"1,4","Pathogenic, likely pathogenic",LCD1/GCD2,Yamada et al. (2009) Mutations in trans,,compound
+6,"11,11",c.[1541G>C;1545T>A],p.Arg514Pro; Phe515Leu,"4,4",Pathogenic,LCD1,Zhong et al. (2010) Mutations in cis,,compound
+6,"12,12",c.[1637C>A;1652C>A],p.Ala546Asp; Pro551Gln,"4,4",Pathogenic,LCD1,Klintworth et al. (2004) Mutations in cis,,compound
+6,4,c.[371G>T;373_378del],p.Arg124Leu; Thr125_Glu126del,"1,1",Pathogenic,CDG atypical,"Dighiero, Drunat, D'Hermies et al. (2000) Mutations in cis",,compound
+6,"4, 4",c.[371G>A]?[310_311delTC],p.Arg124His; p.Ser104Lysfs*27,"1,0",Pathogenic,,Pang et al. (2002) Phase unknown,,compound
+6,4;?,c.[371G>A;535C>T],p.Arg124His; Arg179*,"1,1",Pathogenic,GCD2,Song et al. (2015) Mutation in trans,,compound
+6,"11,12",c.[1504A>G;1664G>A],p.Met502Val; Arg555Gln,"4,4","VUS, pathogenic",,Niel-Butschi et al. (2011) Mutations in cis,,compound
+6,"11,14",c.[1649T>C]?[1877A>G],p.Leu550Pro? His626Arg,"4,4","Pathogenic, pathogenic",GCD atypical,Zenteno et al. (2009),,non-missense
+6,,c.[1209T>G],p.His403Gln,,Unknown,Keratoconus with nonpenetrance,Piret et al. 2016,H403Q,single
+6,12,c.[1603G>T],p.Gly535*,4,Unknown,Keratoconus,Guan et al. (2012),,non-missense

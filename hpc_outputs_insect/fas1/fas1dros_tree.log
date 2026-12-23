@@ -1,0 +1,138 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    workstation (AVX2, FMA3, 15 GB RAM)
+Command: iqtree2 -s fas1_dros_codon.fasta -m GTR+G -T 8 -pre fas1dros_tree
+Seed:    28033 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Nov  3 00:32:03 2026
+Kernel:  AVX+FMA - 8 threads (32 CPU cores detected)
+
+Reading alignment file fas1_dros_codon.fasta ... Fasta format detected
+Reading fasta file: done in 0.0036931 secs using 10.13% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00223708 secs using 480.8% CPU
+Alignment has 41 sequences with 2253 columns, 1042 distinct patterns
+913 parsimony-informative, 130 singleton sites, 1210 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.29018e-05 secs using 94.22% CPU
+   1  drosophila_innubila        10.12%    failed      0.16%
+   2  drosophila_subobscura       8.26%    passed     94.98%
+   3  drosophila_guanche          8.26%    passed     95.87%
+   4  drosophila_eugracilis      10.25%    passed     72.36%
+   5  drosophila_grimshawi        8.79%    passed     58.62%
+   6  drosophila_ficusphila      11.19%    passed     23.25%
+   7  drosophila_santomea         8.66%    passed     93.66%
+   8  drosophila_pseudoobscura    8.26%    passed     62.79%
+   9  drosophila_teissieri        8.66%    passed     93.09%
+  10  drosophila_busckii          8.39%    passed     15.78%
+  11  drosophila_ananassae        8.66%    failed      3.82%
+  12  drosophila_mauritiana       9.45%    passed     91.21%
+  13  drosophila_albomicans       9.32%    passed     83.25%
+  14  drosophila_gunungcola       7.06%    passed     93.34%
+  15  drosophila_rhopaloa        11.32%    passed     94.49%
+  16  drosophila_hydei            8.79%    passed     88.95%
+  17  drosophila_biarmipes       10.52%    passed      9.13%
+  18  drosophila_willistoni      10.52%    failed      0.00%
+  19  drosophila_miranda          8.26%    passed     63.84%
+  20  drosophila_mojavensis       7.99%    passed     91.41%
+  21  drosophila_erecta          11.19%    passed     62.03%
+  22  drosophila_yakuba           8.66%    passed     81.07%
+  23  drosophila_subpulchrella    8.92%    passed     97.18%
+  24  drosophila_obscura          7.99%    passed     86.99%
+  25  drosophila_navojoa          7.99%    passed     99.77%
+  26  drosophila_simulans         8.66%    passed     98.35%
+  27  drosophila_sechellia       11.85%    passed     79.50%
+  28  drosophila_persimilis       8.66%    passed     53.10%
+  29  drosophila_montana          8.12%    passed     28.70%
+  30  drosophila_takahashii      12.25%    passed     58.44%
+  31  drosophila_virilis          9.19%    passed     55.04%
+  32  drosophila_sulfurigaster    9.32%    passed     75.30%
+  33  drosophila_tropicalis       9.32%    failed      0.00%
+  34  drosophila_novamexicana    10.52%    passed     45.34%
+  35  drosophila_serrata          9.72%    passed     78.32%
+  36  drosophila_nasuta           9.72%    passed     68.75%
+  37  drosophila_elegans         11.19%    passed     73.69%
+  38  drosophila_kikkawai        10.52%    passed     30.12%
+  39  drosophila_suzukii         10.12%    passed     80.69%
+  40  drosophila_bipectinata     11.85%    failed      0.67%
+  41  drosophila_melanogaster    11.85%    passed     77.46%
+****  TOTAL                       9.52%  5 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.000337839 secs using 657.1% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.006 seconds
+
+NOTE: 5 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -20870.375
+2. Current log-likelihood: -19966.454
+3. Current log-likelihood: -19958.105
+Optimal log-likelihood: -19958.060
+Rate parameters:  A-C: 1.35884  A-G: 2.92554  A-T: 1.45308  C-G: 1.08566  C-T: 5.47038  G-T: 1.00000
+Base frequencies:  A: 0.264  C: 0.262  G: 0.248  T: 0.226
+Gamma shape alpha: 0.377
+Parameters optimization took 3 rounds (0.077 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0018959 secs using 668% CPU
+Computing ML distances took 0.002550 sec (of wall-clock time) 0.016818 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000116825 secs using 1195% CPU
+Constructing RapidNJ tree: done in 0.00162792 secs using 658.8% CPU
+Computing RapidNJ tree took 0.002583 sec (of wall-clock time) 0.020550 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -19984.259
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.408 second
+Computing log-likelihood of 98 initial trees ... 0.372 seconds
+Current best score: -19958.060
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -19953.510
+Iteration 10 / LogL: -19953.515 / Time: 0h:0m:1s
+Iteration 20 / LogL: -19953.554 / Time: 0h:0m:1s
+Finish initializing candidate tree set (3)
+Current best tree score: -19953.510 / CPU time: 1.704
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -19953.530 / Time: 0h:0m:2s (0h:0m:6s left)
+Iteration 40 / LogL: -19953.626 / Time: 0h:0m:3s (0h:0m:5s left)
+Iteration 50 / LogL: -19953.748 / Time: 0h:0m:3s (0h:0m:4s left)
+Iteration 60 / LogL: -19953.545 / Time: 0h:0m:4s (0h:0m:3s left)
+Iteration 70 / LogL: -19953.833 / Time: 0h:0m:5s (0h:0m:2s left)
+Iteration 80 / LogL: -19953.767 / Time: 0h:0m:6s (0h:0m:1s left)
+Iteration 90 / LogL: -19953.522 / Time: 0h:0m:7s (0h:0m:0s left)
+Iteration 100 / LogL: -19953.742 / Time: 0h:0m:7s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:7s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -19953.510
+Optimal log-likelihood: -19953.505
+Rate parameters:  A-C: 1.36118  A-G: 2.91163  A-T: 1.42454  C-G: 1.08318  C-T: 5.48937  G-T: 1.00000
+Base frequencies:  A: 0.264  C: 0.262  G: 0.248  T: 0.226
+Gamma shape alpha: 0.376
+Parameters optimization took 1 rounds (0.013 sec)
+BEST SCORE FOUND : -19953.505
+Total tree length: 2.191
+
+Total number of iterations: 102
+CPU time used for tree search: 60.475 sec (0h:1m:0s)
+Wall-clock time used for tree search: 7.750 sec (0h:0m:7s)
+Total CPU time used: 61.935 sec (0h:1m:1s)
+Total wall-clock time used: 7.943 sec (0h:0m:7s)
+
+Analysis results written to: 
+  IQ-TREE report:                fas1dros_tree.iqtree
+  Maximum-likelihood tree:       fas1dros_tree.treefile
+  Likelihood distances:          fas1dros_tree.mldist
+  Screen log file:               fas1dros_tree.log
+
+Date and Time: Tue Nov  3 00:32:11 2026

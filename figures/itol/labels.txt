@@ -1,0 +1,27 @@
+LABELS
+SEPARATOR TAB
+DATA
+Arthropoda_P10674_D1	fasciclin-1 Drosophila D1
+Arthropoda_P10675_D1	fasciclin-1 locust D1
+Arthropoda_P10674_D2	fasciclin-1 Drosophila D2
+Arthropoda_P10675_D2	fasciclin-1 locust D2
+Arthropoda_P10674_D4	fasciclin-1 Drosophila D4
+Arthropoda_P10675_D4	fasciclin-1 locust D4
+Arthropoda_P10674_D3	fasciclin-1 Drosophila D3
+Arthropoda_P10675_D3	fasciclin-1 locust D3
+Chordata_Q15582_D1	TGFBI human D1
+Chordata_P82198_D1	TGFBI mouse D1
+Chordata_Q15063_D1	periostin human D1
+Chordata_Q62009_D1	periostin mouse D1
+Chordata_Q15582_D3	TGFBI human D3
+Chordata_P82198_D3	TGFBI mouse D3
+Chordata_Q15063_D3	periostin human D3
+Chordata_Q62009_D3	periostin mouse D3
+Chordata_Q15063_D4	periostin human D4
+Chordata_Q62009_D4	periostin mouse D4
+Chordata_Q15582_D2	TGFBI human D2
+Chordata_P82198_D2	TGFBI mouse D2
+Chordata_Q15063_D2	periostin human D2
+Chordata_Q62009_D2	periostin mouse D2
+Chordata_Q15582_D4	TGFBI human D4
+Chordata_P82198_D4	TGFBI mouse D4

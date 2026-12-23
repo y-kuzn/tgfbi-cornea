@@ -1,0 +1,69 @@
+acc,group,desc,len,n_FAS1,kept
+P0CAX7,Bacteria,Mycobacterium bovis (strain ATCC BAA-935 / AF2,220,1,1
+C1AFY9,Bacteria,Mycobacterium bovis (strain BCG / Tokyo 172 / ,220,1,1
+P9WNF3,Bacteria,Mycobacterium tuberculosis (strain ATCC 25618 ,220,1,1
+P9WNF2,Bacteria,Mycobacterium tuberculosis (strain CDC 1551 / ,220,1,1
+P9WNF4,Bacteria,Mycobacterium tuberculosis (strain CDC 1551 / ,193,1,1
+P9WNF5,Bacteria,Mycobacterium tuberculosis (strain ATCC 25618 ,193,1,1
+P0A669,Bacteria,M. bovis MPB70,193,1,1
+Q49614,Bacteria,Mycobacterium kansasii Immunogenic protein MPT,121,1,0
+A0A0E3QV37,Archaea,Methanosarcina barkeri MS Secreted and surface,163,1,0
+A0A1G8XQR6,Archaea,Methanoculleus thermophilus Uncaracterized sur,141,1,1
+A0A1L9C6K2,Archaea,Methanohalophilus portucalensis FDF-1 Uncaract,135,1,1
+A0A1L9C6N3,Archaea,Methanohalophilus portucalensis FDF-1 Uncaract,175,1,1
+A0A2H4ZYI0,Archaea,Haloarcula taiwanensis FAS1 domain-containing ,173,1,1
+A0A343TGQ9,Archaea,Halalkaliarchaeum desulfuricum Surface protein,161,1,1
+A0A498H0W0,Archaea,Methanoculleus taiwanensis FAS1 domain-contain,156,1,1
+A0A498H1J4,Archaea,Methanoculleus taiwanensis Fasciclin,141,1,1
+D4B388,Fungi,Arthroderma benhamiae (strain ATCC MYA-4681 / ,421,2,2
+F2SL84,Fungi,Trichophyton rubrum (strain ATCC MYA-4607 / CB,198,1,1
+I1RF63,Fungi,Gibberella zeae (strain ATCC MYA-4620 / CBS 12,407,2,2
+Q9Y801,Fungi,Schizosaccharomyces pombe (strain 972 / ATCC 2,189,1,1
+F2SL85,Fungi,Trichophyton rubrum (strain ATCC MYA-4607 / CB,423,1,0
+A0A2G5I8H1,Fungi,Cercospora beticola Fasciclin-like arabinogala,374,2,2
+O94439,Fungi,Schizosaccharomyces pombe (strain 972 / ATCC 2,728,3,3
+Q07895,Fungi,yeast YLR001C,862,3,3
+Q9FM65,Viridiplantae,Arabidopsis thaliana Fasciclin-like arabinogal,424,2,2
+Q9SNC3,Viridiplantae,Arabidopsis thaliana Fasciclin-like arabinogal,420,2,2
+Q8LEJ6,Viridiplantae,Arabidopsis thaliana Fasciclin-like arabinogal,246,1,1
+Q8LEE9,Viridiplantae,Arabidopsis thaliana Fasciclin-like arabinogal,249,1,1
+Q9SU13,Viridiplantae,Arabidopsis thaliana Fasciclin-like arabinogal,403,2,2
+O22126,Viridiplantae,Arabidopsis thaliana Fasciclin-like arabinogal,420,2,2
+P10674,Arthropoda,Drosophila melanogaster Fasciclin-1,652,4,4
+P10675,Arthropoda,Schistocerca americana Fasciclin-1,662,4,4
+Q86B96,Arthropoda,"Drosophila melanogaster Midline fasciclin, iso",839,4,4
+Q86B94,Arthropoda,"Drosophila melanogaster Midline fasciclin, iso",905,4,4
+Q86B95,Arthropoda,"Drosophila melanogaster Midline fasciclin, iso",840,4,4
+Q86B97,Arthropoda,"Drosophila melanogaster Midline fasciclin, iso",815,4,4
+Q9VGE9,Arthropoda,"Drosophila melanogaster Midline fasciclin, iso",816,4,4
+Q15582,Chordata,Homo sapiens TGFBI,683,4,4
+Q9NY15,Chordata,Homo sapiens Stabilin-1,2570,7,7
+Q15063,Chordata,Homo sapiens POSTN,836,4,4
+P82198,Chordata,Mus musculus Transforming growth factor-beta-i,683,4,4
+Q62009,Chordata,Mus musculus Periostin,838,4,4
+Q8CFM6,Chordata,Rattus norvegicus Stabilin-2,1431,4,4
+Q8R4U0,Chordata,Mus musculus Stabilin-2,2559,7,7
+A0A0V1HIC9,Nematoda,Trichinella zimbabwensis Endoplasmic reticulum,1498,3,3
+A0AA36GFR4,Nematoda,Mesorhabditis spiculigera FAS1 domain-containi,751,2,2
+A0AAE9E1A8,Nematoda,Caenorhabditis briggsae Glutathione peroxidase,864,3,3
+A0AAN5C9U9,Nematoda,Pristionchus mayeri FAS1 domain-containing pro,573,2,2
+A0A016S2N0,Nematoda,Ancylostoma ceylanicum FAS1 domain-containing ,761,4,4
+A0A0V1HHS1,Nematoda,Trichinella zimbabwensis Endoplasmic reticulum,1488,3,3
+A0A0V1LIB0,Nematoda,Trichinella nativa DnaJ-like protein subfamily,1436,3,3
+A0A7D9DU61,Cnidaria,Paramuricea clavata Stabilin-2 isoform X10,669,2,2
+A0A913YFF6,Cnidaria,Exaiptasia diaphana Stabilin-2,1704,6,6
+A0AAU9WIT8,Cnidaria,Pocillopora meandrina Stabilin-2,2495,7,7
+A0ABN8MFI7,Cnidaria,Porites evermanni Stabilin-2,2428,7,7
+A0ABN8RIR2,Cnidaria,Porites lobata Stabilin-2,2561,7,7
+A0A2B4S9A7,Cnidaria,Stylophora pistillata Stabilin-2,2216,6,6
+A0A3M6TIB3,Cnidaria,Pocillopora damicornis Stabilin-2,2365,5,4
+A0A9W9ZHX6,Cnidaria,Desmophyllum pertusum Multiple epidermal growt,426,1,1
+A0A7M7PX41,Echinodermata,Strongylocentrotus purpuratus Uncharacterized ,2069,6,6
+A0A914AV51,Echinodermata,Patiria miniata Stabilin-2,2638,7,7
+A0A7M7PVD8,Echinodermata,Strongylocentrotus purpuratus Uncharacterized ,2070,6,6
+A0A2G8LPY9,Echinodermata,Apostichopus japonicus Putative transforming g,665,4,4
+A0A7M6UX49,Echinodermata,Strongylocentrotus purpuratus FAS1 domain-cont,348,2,2
+A0A7M7MXJ2,Echinodermata,Strongylocentrotus purpuratus FAS1 domain-cont,326,2,2
+A0A7M7SSH9,Echinodermata,Strongylocentrotus purpuratus FAS1 domain-cont,340,2,2
+A0A7M7TH07,Echinodermata,Strongylocentrotus purpuratus FAS1 domain-cont,307,2,2
+Q9RXB6,Bacteria,Deinococcus,623,3,3

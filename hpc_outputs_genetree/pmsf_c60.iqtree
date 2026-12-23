@@ -1,0 +1,230 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: fas1_genetree_aln.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 691802
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used site-specific frequency model please also cite: 
+
+Huai-Chun Wang, Edward Susko, Bui Quang Minh, and Andrew J. Roger (2018)
+Modeling site heterogeneity with posterior mean site frequency profiles
+accelerates accurate phylogenomic estimation. Syst. Biol., 67:216–235.
+https://doi.org/10.1093/sysbio/syx068
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 28 sequences with 739 amino-acid sites
+Number of constant sites: 174 (= 23.5453% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 174 (= 23.5453% of all sites)
+Number of parsimony informative sites: 507
+Number of distinct site patterns: 660
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+SSF+F+G4
+
+State frequencies: (site specific frequencies)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.4329
+
+ Category  Relative_rate  Proportion
+  1         0.2148         0.2500
+  2         0.5770         0.2500
+  3         1.0462         0.2500
+  4         2.1620         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16378.2518 (s.e. 410.8747)
+Unconstrained log-likelihood (without tree): -4736.9368
+Number of free parameters (#branches + #model parameters): 73
+Akaike information criterion (AIC) score: 32902.5035
+Corrected Akaike information criterion (AICc) score: 32918.7501
+Bayesian information criterion (BIC) score: 33238.6903
+
+Total tree length (sum of branch lengths): 18.2152
+Sum of internal branch lengths: 6.4947 (35.6554% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'OUT_Branchiostoma_floridae_XP_035690623.1' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++**OUT_Branchiostoma_floridae_XP_035690623.1
+|
++**OUT_Branchiostoma_floridae_XP_035690622.1
+|
+|        +--OUT_Branchiostoma_belcheri_KAI8507265.1
+|     +--| (79/93)
+|     |  +**OUT_Branchiostoma_belcheri_XP_019619080.1
+|  +--| (73.2/79)
+|  |  |                                +--OUT_Branchiostoma_belcheri_XP_019641983.1
+|  |  |                             +--| (99/100)
+|  |  |                             |  +--OUT_Branchiostoma_lanceolatum_CAH1274153.1
+|  |  |                 +-----------| (100/100)
+|  |  |                 |           +--OUT_Branchiostoma_lanceolatum_XP_066292870.1
+|  |  |              +--| (70.3/51)
+|  |  |              |  |                      +--TGFBI_homo_sapiens
+|  |  |              |  |                   +--| (67.4/83)
+|  |  |              |  |                   |  +--TGFBI_mus_musculus
+|  |  |              |  |                +--| (99.2/99)
+|  |  |              |  |                |  +--TGFBI_monodelphis_domestica
+|  |  |              |  |             +--| (99.7/100)
+|  |  |              |  |             |  +--TGFBI_gallus_gallus
+|  |  |              |  |          +--| (81.1/87)
+|  |  |              |  |          |  +--TGFBI_callorhinchus_milii
+|  |  |              |  |       +--| (96.3/98)
+|  |  |              |  |       |  +--TGFBI_danio_rerio
+|  |  |              |  +-------| (100/97)
+|  |  |              |          |                +--POSTN_homo_sapiens
+|  |  |              |          |             +--| (63.5/83)
+|  |  |              |          |             |  +--POSTN_mus_musculus
+|  |  |              |          |          +--| (100/100)
+|  |  |              |          |          |  +--POSTN_monodelphis_domestica
+|  |  |              |          |       +--| (99.9/100)
+|  |  |              |          |       |  +--POSTN_gallus_gallus
+|  |  |              |          |    +--| (89.3/91)
+|  |  |              |          |    |  +--POSTN_latimeria_chalumnae
+|  |  |              |          +----| (100/100)
+|  |  |              |               +--POSTN_callorhinchus_milii
+|  |  |           +--| (87.8/53)
+|  |  |           |  +-----------------OUT_Ciona_intestinalis_XP_018671353.2
+|  |  |        +--| (75/81)
+|  |  |        |  |     +-----OUT_Saccoglossus_kowalevskii_XP_006811438.2
+|  |  |        |  |  +--| (83/93)
+|  |  |        |  |  |  |     +--OUT_Ptychodera_flava_XP_070556902.1
+|  |  |        |  |  |  +-----| (100/100)
+|  |  |        |  |  |        +--OUT_Ptychodera_flava_XP_070556654.1
+|  |  |        |  +--| (41.5/49)
+|  |  |        |     +---------------------------------------------FAS1_Drosophila
+|  |  +--------| (100/100)
+|  |           +----------------------MFAS_Drosophila
++--| (99.6/100)
+   |     +**OUT_Branchiostoma_lanceolatum_XP_066293859.1
+   |  +--| (73.6/95)
+   |  |  +**OUT_Branchiostoma_lanceolatum_XP_066293849.1
+   +--| (99.6/96)
+      +**OUT_Branchiostoma_lanceolatum_CAH1231686.1
+
+Tree in newick format:
+
+(OUT_Branchiostoma_floridae_XP_035690623.1:0.0000010000,OUT_Branchiostoma_floridae_XP_035690622.1:0.0000010000,(((OUT_Branchiostoma_belcheri_KAI8507265.1:0.0068581918,OUT_Branchiostoma_belcheri_XP_019619080.1:0.0000023224)79/93:0.0253306284,((((((OUT_Branchiostoma_belcheri_XP_019641983.1:0.3063005865,OUT_Branchiostoma_lanceolatum_CAH1274153.1:0.0237446014)99/100:0.2675215160,OUT_Branchiostoma_lanceolatum_XP_066292870.1:0.3149433163)100/100:1.2305345070,((((((TGFBI_homo_sapiens:0.0491781946,TGFBI_mus_musculus:0.0613016184)67.4/83:0.0330046437,TGFBI_monodelphis_domestica:0.0725189296)99.2/99:0.0797548615,TGFBI_gallus_gallus:0.1282949878)99.7/100:0.1276210549,TGFBI_callorhinchus_milii:0.2865286287)81.1/87:0.0441858802,TGFBI_danio_rerio:0.2926328153)96.3/98:0.2073208257,(((((POSTN_homo_sapiens:0.0260545671,POSTN_mus_musculus:0.0476384470)63.5/83:0.0197470794,POSTN_monodelphis_domestica:0.0438467735)100/100:0.1047972239,POSTN_gallus_gallus:0.1134852322)99.9/100:0.1315475490,POSTN_latimeria_chalumnae:0.2202585778)89.3/91:0.0776700943,POSTN_callorhinchus_milii:0.2452848866)100/100:0.5638386681)100/97:0.8822949569)70.3/51:0.1047738505,OUT_Ciona_intestinalis_XP_018671353.2:1.8473576025)87.8/53:0.2140533540,((OUT_Saccoglossus_kowalevskii_XP_006811438.2:0.6326637698,(OUT_Ptychodera_flava_XP_070556902.1:0.0161842887,OUT_Ptychodera_flava_XP_070556654.1:0.0145431882)100/100:0.6599225317)83/93:0.3397139026,FAS1_Drosophila:4.6172606460)41.5/49:0.1799961000)75/81:0.1407734728,MFAS_Drosophila:2.3517500601)100/100:0.9507038525)73.2/79:0.0405330439,((OUT_Branchiostoma_lanceolatum_XP_066293859.1:0.0000010000,OUT_Branchiostoma_lanceolatum_XP_066293849.1:0.0000010000)73.6/95:0.0018702537,OUT_Branchiostoma_lanceolatum_CAH1231686.1:0.0000010000)99.6/96:0.0340772193)99.6/100:0.0349903794);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16378.254756
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--OUT_Branchiostoma_floridae_XP_035690623.1
+|
++--OUT_Branchiostoma_floridae_XP_035690622.1
+|
+|        +--OUT_Branchiostoma_belcheri_KAI8507265.1
+|     +--| (93)
+|     |  +--OUT_Branchiostoma_belcheri_XP_019619080.1
+|  +--| (79)
+|  |  |                                +--OUT_Branchiostoma_belcheri_XP_019641983.1
+|  |  |                             +--| (100)
+|  |  |                             |  +--OUT_Branchiostoma_lanceolatum_CAH1274153.1
+|  |  |                 +-----------| (100)
+|  |  |                 |           +--OUT_Branchiostoma_lanceolatum_XP_066292870.1
+|  |  |              +--| (51)
+|  |  |              |  |                      +--TGFBI_homo_sapiens
+|  |  |              |  |                   +--| (83)
+|  |  |              |  |                   |  +--TGFBI_mus_musculus
+|  |  |              |  |                +--| (99)
+|  |  |              |  |                |  +--TGFBI_monodelphis_domestica
+|  |  |              |  |             +--| (100)
+|  |  |              |  |             |  +--TGFBI_gallus_gallus
+|  |  |              |  |          +--| (87)
+|  |  |              |  |          |  +--TGFBI_callorhinchus_milii
+|  |  |              |  |       +--| (98)
+|  |  |              |  |       |  +--TGFBI_danio_rerio
+|  |  |              |  +-------| (97)
+|  |  |              |          |                +--POSTN_homo_sapiens
+|  |  |              |          |             +--| (83)
+|  |  |              |          |             |  +--POSTN_mus_musculus
+|  |  |              |          |          +--| (100)
+|  |  |              |          |          |  +--POSTN_monodelphis_domestica
+|  |  |              |          |       +--| (100)
+|  |  |              |          |       |  +--POSTN_gallus_gallus
+|  |  |              |          |    +--| (91)
+|  |  |              |          |    |  +--POSTN_latimeria_chalumnae
+|  |  |              |          +----| (100)
+|  |  |              |               +--POSTN_callorhinchus_milii
+|  |  |           +--| (53)
+|  |  |           |  +-----------------OUT_Ciona_intestinalis_XP_018671353.2
+|  |  |        +--| (81)
+|  |  |        |  |     +-----OUT_Saccoglossus_kowalevskii_XP_006811438.2
+|  |  |        |  |  +--| (93)
+|  |  |        |  |  |  |     +--OUT_Ptychodera_flava_XP_070556902.1
+|  |  |        |  |  |  +-----| (100)
+|  |  |        |  |  |        +--OUT_Ptychodera_flava_XP_070556654.1
+|  |  |        |  +--| (49)
+|  |  |        |     +---------------------------------------------FAS1_Drosophila
+|  |  +--------| (100)
+|  |           +----------------------MFAS_Drosophila
++--| (100)
+   |     +--OUT_Branchiostoma_lanceolatum_XP_066293859.1
+   |  +--| (95)
+   |  |  +--OUT_Branchiostoma_lanceolatum_XP_066293849.1
+   +--| (96)
+      +--OUT_Branchiostoma_lanceolatum_CAH1231686.1
+
+
+Consensus tree in newick format: 
+
+(OUT_Branchiostoma_floridae_XP_035690623.1:0.0000023221,OUT_Branchiostoma_floridae_XP_035690622.1:0.0000023221,(((OUT_Branchiostoma_belcheri_KAI8507265.1:0.0068579335,OUT_Branchiostoma_belcheri_XP_019619080.1:0.0000023242)93:0.0254264102,((((((OUT_Branchiostoma_belcheri_XP_019641983.1:0.3063246840,OUT_Branchiostoma_lanceolatum_CAH1274153.1:0.0237396872)100:0.2677175938,OUT_Branchiostoma_lanceolatum_XP_066292870.1:0.3148030616)100:1.2297062025,((((((TGFBI_homo_sapiens:0.0491769580,TGFBI_mus_musculus:0.0612999125)83:0.0330037829,TGFBI_monodelphis_domestica:0.0725177156)99:0.0797611726,TGFBI_gallus_gallus:0.1282842427)100:0.1276389575,TGFBI_callorhinchus_milii:0.2865226680)87:0.0441502925,TGFBI_danio_rerio:0.2926467466)98:0.2073049935,(((((POSTN_homo_sapiens:0.0260549435,POSTN_mus_musculus:0.0476375797)83:0.0197489501,POSTN_monodelphis_domestica:0.0438438040)100:0.1047870544,POSTN_gallus_gallus:0.1134902392)100:0.1315402625,POSTN_latimeria_chalumnae:0.2202633485)91:0.0776936725,POSTN_callorhinchus_milii:0.2452514978)100:0.5638936133)97:0.8832388480)51:0.1048739893,OUT_Ciona_intestinalis_XP_018671353.2:1.8473608310)53:0.2134824750,((OUT_Saccoglossus_kowalevskii_XP_006811438.2:0.6325918728,(OUT_Ptychodera_flava_XP_070556902.1:0.0161875023,OUT_Ptychodera_flava_XP_070556654.1:0.0145407845)100:0.6598674658)93:0.3245860480,FAS1_Drosophila:4.6155236589)49:0.1976447591)81:0.1400839508,MFAS_Drosophila:2.3520626955)100:0.9504078752)79:0.0404543302,((OUT_Branchiostoma_lanceolatum_XP_066293859.1:0.0000023221,OUT_Branchiostoma_lanceolatum_XP_066293849.1:0.0000023221)95:0.0018699828,OUT_Branchiostoma_lanceolatum_CAH1231686.1:0.0000023221)96:0.0340776447)100:0.0349910310);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t pmsf_c60.treefile -m "LG+SSF{1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1}+F{0.073791,0.0405725,0.0618938,0.0635648,0.0117652,0.0322846,0.0531381,0.0617602,0.0276727,0.0665725,0.116501,0.0511329,0.0185827,0.0334208,0.0405056,0.0620275,0.0746599,0.00314312,0.0197858,0.0872255}+G4{1.43295}" --length 739
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s fas1_genetree_aln.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s fas1_genetree_aln.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Nov  6 13:38:54 2026
+Total CPU time used: 548.403907 seconds (0h:9m:8s)
+Total wall-clock time used: 35.00213003 seconds (0h:0m:35s)
+

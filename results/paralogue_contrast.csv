@@ -1,0 +1,6 @@
+segment,tgfbi,postn,identity,kd_tgfbi,kd_postn
+fibril core 571-588,YHIGDEILVSGGIGALVR,YHLTPGVFIGKGFGVTNI,0.222,0.72,0.57
+amyloid peptide 611-633,EPVAEPDIMATNGVVHVITNVLQ,LKSKESDIMTTNGVIHVVDKLLY,0.478,0.44,0.06
+ATNGV 620-624,ATNGV,TTNGV,0.8,0.28,-0.22
+tail after D4 (TGFBI_human),,,,48,
+tail after D4 (POSTN_human),,,,205,

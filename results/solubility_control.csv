@@ -1,0 +1,4 @@
+camsol_measure,median_amyloid,median_granular,p_mannwhitney,spearman_rho_vs_rsa,p_spearman,logL_solubility,logL_accessibility,logL_both,pseudo_r2_solubility,pseudo_r2_accessibility,pseudo_r2_both,lr_accessibility_over_solubility,p_lr_accessibility,lr_solubility_over_accessibility,p_lr_solubility
+whole protein,0.038,-0.0173,0.0009995,-0.53,0.000213,-19.824,-13.383,-13.13,0.159,0.432,0.443,13.39,0.0002531,0.51,0.4768
+substituted position,0.5774,-0.3591,0.0004888,-0.472,0.001218,-18.184,-13.383,-13.239,0.229,0.432,0.439,9.89,0.001662,0.29,0.592
+seven-residue window,0.5556,-0.407,0.0004402,-0.479,0.0009951,-17.843,-13.383,-13.195,0.243,0.432,0.44,9.3,0.002297,0.38,0.5398

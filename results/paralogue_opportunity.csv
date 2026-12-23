@@ -1,0 +1,6 @@
+protein,window,motif,possible_missense,gnomad_missense,dystrophy_variants,missense_per_possible
+TGFBI,224-228,ATNGV,28,6,0,0.214
+TGFBI,359-363,ATNGV,28,9,0,0.321
+TGFBI,486-490,GRYGT,27,10,0,0.37
+TGFBI,620-624,ATNGV,30,6,8,0.2
+periostin,616-620,TTNGV,30,9,0,0.3

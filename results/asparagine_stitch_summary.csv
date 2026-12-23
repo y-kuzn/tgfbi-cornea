@@ -1,0 +1,12 @@
+protein,entry,chain,domain,asn,n_accepted,n_donated,min_separation,max_separation,interdomain
+TGFBIp,5NV6,A,FAS1-1,226,1,2,-92,-120,0
+TGFBIp,5NV6,A,FAS1-2,361,1,2,-90,-118,0
+TGFBIp,5NV6,A,FAS1-4,622,1,2,-89,-117,0
+TGFBIp,5NV6,B,FAS1-1,226,1,2,-92,-120,0
+TGFBIp,5NV6,B,FAS1-2,361,1,2,-90,-118,0
+TGFBIp,5NV6,B,FAS1-4,622,1,2,-89,-117,0
+periostin,5YJG,A,FAS1-1,220,1,2,-92,-119,0
+periostin,5YJG,A,FAS1-2,355,1,2,-90,-118,0
+periostin,5YJG,A,FAS1-4,618,1,2,-91,-119,0
+periostin,5YJH,A,FAS1-2,355,1,2,-90,-118,0
+periostin,5YJH,A,FAS1-4,618,1,3,-91,-119,0

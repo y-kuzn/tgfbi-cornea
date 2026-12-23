@@ -1,0 +1,5 @@
+protein,pdb,chain,window,sequence,rsa_in_isolated_D4,rsa_in_protein,lost_on_assembly
+TGFBI,5NV6,A,615-624,EPDIMATNGV,0.238,0.148,0.09
+TGFBI,5NV6,B,615-624,EPDIMATNGV,0.262,0.168,0.094
+periostin,5YJG,A,611-620,ESDIMTTNGV,0.221,0.154,0.068
+periostin,5YJH,A,611-620,ESDIMTTNGV,0.211,0.144,0.067

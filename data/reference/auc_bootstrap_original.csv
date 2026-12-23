@@ -1,0 +1,13 @@
+quantity,value
+AUC AlphaMissense,0.868
+AUC burial,0.896
+difference burial minus AlphaMissense,0.028
+bootstrap mean difference,0.028
+95pct CI lower,-0.138
+95pct CI upper,0.19
+two-sided bootstrap p,0.72
+resamples,20000
+LR accessibility added to AlphaMissense,8.65
+p accessibility added,0.003265
+LR AlphaMissense added to accessibility,2.6
+p AlphaMissense added,0.1069

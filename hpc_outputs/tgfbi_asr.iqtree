@@ -1,0 +1,344 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: tgfbi_linsi.fasta
+User tree file name: tgfbi_ml.treefile
+Type of analysis: tree reconstruction
+Random seed number: 778867
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 126 sequences with 1094 amino-acid sites
+Number of constant sites: 419 (= 38.2998% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 419 (= 38.2998% of all sites)
+Number of parsimony informative sites: 487
+Number of distinct site patterns: 881
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+I+R4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Invar+FreeRate with 4 categories
+Proportion of invariable sites: 0.0967
+Site proportion and rates:  (0.3278,0.1813) (0.2818,0.7768) (0.2067,1.8516) (0.0870,3.8964)
+
+ Category  Relative_rate  Proportion
+  0         0              0.0967
+  1         0.1813         0.3278
+  2         0.7768         0.2818
+  3         1.8516         0.2067
+  4         3.8964         0.0870
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -31476.2032 (s.e. 1112.5182)
+Unconstrained log-likelihood (without tree): -7230.8606
+Number of free parameters (#branches + #model parameters): 256
+Akaike information criterion (AIC) score: 63464.4063
+Corrected Akaike information criterion (AICc) score: 63621.6154
+Bayesian information criterion (BIC) score: 64743.7909
+
+Total tree length (sum of branch lengths): 11.3075
+Sum of internal branch lengths: 3.5513 (31.4064% of tree length)
+
+WARNING: 8 near-zero internal branches (<0.0009) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens_Q15582' is drawn at root
+
++**Homo_sapiens_Q15582
+| (Node1)
+|                                            +--Sus_scrofa_O11780
+|                                         +--| (Node16)
+|                                         |  +--Catagonus_wagneri_A0A8C3VVA3
+|                                      +--| (Node15)
+|                                      |  |     +--Physeter_macrocephalus_A0A2Y9F537
+|                                      |  |  +--| (Node18)
+|                                      |  |  |  |        +--Delphinapterus_leucas_A0A2Y9PP27
+|                                      |  |  |  |     +--| (Node21)
+|                                      |  |  |  |     |  +**Monodon_monoceros_A0A4U1EVK4
+|                                      |  |  |  |  +**| (Node20)
+|                                      |  |  |  |  |  +--Neophocaena_asiaeorientalis_asiaeorien_A0A341C0D8
+|                                      |  |  |  +--| (Node19)
+|                                      |  |  |     +--Phocoena_sinus_A0A8C9CIS1
+|                                      |  +--| (Node17)
+|                                      |     +--Balaenoptera_musculus_A0A8B8X4R8
+|                                   +--| (Node14)
+|                                   |  |        +--Capra_hircus_A0A452DR78
+|                                   |  |     +**| (Node24)
+|                                   |  |     |  +--Odocoileus_virginianus_A0ABM4I103
+|                                   |  |  +--| (Node23)
+|                                   |  |  |  +--Moschus_moschiferus_A0A8C6D1V7
+|                                   |  +--| (Node22)
+|                                   |     |        +**Bison_bison_bison_A0A6P3HK78
+|                                   |     |     +**| (Node27)
+|                                   |     |     |  +**Bos_indicus_A0A6P5C4Y6
+|                                   |     |  +**| (Node26)
+|                                   |     |  |  +**Bos_taurus_P55906
+|                                   |     +--| (Node25)
+|                                   |        +**Bos_grunniens_A0A8B9WEV7
+|                                +**| (Node13)
+|                                |  +**Camelus_ferus_A0A8B8ST61
+|                             +--| (Node12)
+|                             |  +**Vicugna_pacos_A0ABM5CWW0
+|                          +--| (Node11)
+|                          |  |                 +--Ursus_americanus_A0A452RS38
+|                          |  |              +--| (Node33)
+|                          |  |              |  +**Ursus_maritimus_A0A8M1F4J6
+|                          |  |           +--| (Node32)
+|                          |  |           |  |  +--Neogale_vison_A0A8C7BNR8
+|                          |  |           |  +--| (Node34)
+|                          |  |           |     +--Mustela_putorius_furo_M3YEV6
+|                          |  |        +--| (Node31)
+|                          |  |        |  |     +--Leptonychotes_weddellii_A0A2U3YLY3
+|                          |  |        |  |  +--| (Node36)
+|                          |  |        |  |  |  +**Neomonachus_schauinslandi_A0A2Y9I0M6
+|                          |  |        |  +--| (Node35)
+|                          |  |        |     +--Zalophus_californianus_A0A6J2E277
+|                          |  |     +--| (Node30)
+|                          |  |     |  +--Canis_lupus_dingo_A0A8C0K3U8
+|                          |  |  +--| (Node29)
+|                          |  |  |  |        +--Panthera_leo_A0A8C8W9R2
+|                          |  |  |  |     +--| (Node39)
+|                          |  |  |  |     |  +**Panthera_pardus_A0A9V1EAN4
+|                          |  |  |  |  +**| (Node38)
+|                          |  |  |  |  |  +--Felis_catus_A0ABI7XX41
+|                          |  |  |  +--| (Node37)
+|                          |  |  |     +**Lynx_canadensis_A0A667GF12
+|                          |  +--| (Node28)
+|                          |     |  +**Equus_asinus_A0A8C4MWT4
+|                          |     +--| (Node40)
+|                          |        +--Equus_caballus_F6UMQ4
+|                       +--| (Node10)
+|                       |  |     +--Rhinolophus_ferrumequinum_A0A671E7U8
+|                       |  |  +--| (Node42)
+|                       |  |  |  +--Pteropus_vampyrus_A0A6P6CKG0
+|                       |  +--| (Node41)
+|                       |     +--Myotis_lucifugus_G1PTH1
+|                    +--| (Node9)
+|                    |  |  +--Loxodonta_africana_G3STD5
+|                    |  +--| (Node43)
+|                    |     |  +--Chrysochloris_asiatica_A0A9B0TKS7
+|                    |     +--| (Node44)
+|                    |        +--Orycteropus_afer_afer_A0A8B7A1Z0
+|                 +--| (Node8)
+|                 |  |              +--Vombatus_ursinus_A0A4X2KJI5
+|                 |  |           +--| (Node49)
+|                 |  |           |  +--Phascolarctos_cinereus_A0A6P5KS29
+|                 |  |        +--| (Node48)
+|                 |  |        |  +--Monodelphis_domestica_F7D796
+|                 |  |     +--| (Node47)
+|                 |  |     |  +---Sarcophilus_harrisii_G3VMG6
+|                 |  |  +--| (Node46)
+|                 |  |  |  |                       +--Aquila_chrysaetos_chrysaetos_A0A663FGZ5
+|                 |  |  |  |                    +--| (Node57)
+|                 |  |  |  |                    |  +--Athene_cunicularia_A0A663MTA1
+|                 |  |  |  |                 +--| (Node56)
+|                 |  |  |  |                 |  +--Strigops_habroptila_A0A672U2J5
+|                 |  |  |  |              +--| (Node55)
+|                 |  |  |  |              |  |  +**Coturnix_japonica_A0A8C2SZM0
+|                 |  |  |  |              |  +--| (Node58)
+|                 |  |  |  |              |     |  +--Gallus_gallus_A0A8V0YG54
+|                 |  |  |  |              |     +--| (Node59)
+|                 |  |  |  |              |        +--Meleagris_gallopavo_A0A803YNW6
+|                 |  |  |  |           +--| (Node54)
+|                 |  |  |  |           |  |  +-----Ficedula_albicollis_A0A803W8W8
+|                 |  |  |  |           |  +--| (Node60)
+|                 |  |  |  |           |     |  +--Catharus_ustulatus_A0A8C3Y3B2
+|                 |  |  |  |           |     +**| (Node61)
+|                 |  |  |  |           |        |           +--Taeniopygia_guttata_A0A674GMF2
+|                 |  |  |  |           |        |        +--| (Node65)
+|                 |  |  |  |           |        |        |  +--Zonotrichia_albicollis_A0A8D2MQ75
+|                 |  |  |  |           |        |     +--| (Node64)
+|                 |  |  |  |           |        |     |  +--Geospiza_fortis_A0A6I9HF92
+|                 |  |  |  |           |        |  +--| (Node63)
+|                 |  |  |  |           |        |  |  +--Corvus_moneduloides_A0A8C3EHE9
+|                 |  |  |  |           |        +--| (Node62)
+|                 |  |  |  |           |           +--Cyanistes_caeruleus_A0A8C0UR02
+|                 |  |  |  |        +--| (Node53)
+|                 |  |  |  |        |  +--Alligator_sinensis_A0A1U7RQR3
+|                 |  |  |  |     +--| (Node52)
+|                 |  |  |  |     |  |            +-----Podarcis_muralis_A0A670J4K4
+|                 |  |  |  |     |  |         +--| (Node69)
+|                 |  |  |  |     |  |         |  |  +----Anolis_carolinensis_H9G4P1
+|                 |  |  |  |     |  |         |  +--| (Node70)
+|                 |  |  |  |     |  |         |     +--Varanus_komodoensis_A0A8D2LG80
+|                 |  |  |  |     |  |      +--| (Node68)
+|                 |  |  |  |     |  |      |  |      +--Pseudonaja_textilis_A0A670ZD87
+|                 |  |  |  |     |  |      |  |   +--| (Node72)
+|                 |  |  |  |     |  |      |  |   |  +--Laticauda_laticaudata_A0A8C5RYK6
+|                 |  |  |  |     |  |      |  +---| (Node71)
+|                 |  |  |  |     |  |      |      +--Naja_naja_A0A8C6VJB1
+|                 |  |  |  |     |  |  +---| (Node67)
+|                 |  |  |  |     |  |  |   +--Gekko_japonicus_A0ABM1KCR1
+|                 |  |  |  |     |  +--| (Node66)
+|                 |  |  |  |     |     |        +--Terrapene_triunguis_A0A674K7E8
+|                 |  |  |  |     |     |     +--| (Node75)
+|                 |  |  |  |     |     |     |  +--Chrysemys_picta_bellii_A0A8C3FNL0
+|                 |  |  |  |     |     |  +--| (Node74)
+|                 |  |  |  |     |     |  |  |  +--Chelonoidis_abingdonii_A0A8C0GC54
+|                 |  |  |  |     |     |  |  +--| (Node76)
+|                 |  |  |  |     |     |  |     +--Gopherus_evgoodei_A0A8C4W0P5
+|                 |  |  |  |     |     +--| (Node73)
+|                 |  |  |  |     |        +----Pelodiscus_sinensis_K7F7K2
+|                 |  |  |  |  +--| (Node51)
+|                 |  |  |  |  |  |       +--Xenopus_laevis_A0A8J0Q2K9
+|                 |  |  |  |  |  |  +----| (Node78)
+|                 |  |  |  |  |  |  |    +----Leptobrachium_leishanense_A0A8C5PY00
+|                 |  |  |  |  |  +--| (Node77)
+|                 |  |  |  |  |     |                            +--Danio_rerio_Q7T1R2
+|                 |  |  |  |  |     |                         +--| (Node85)
+|                 |  |  |  |  |     |                         |  +----Sinocyclocheilus_rhinocerous_A0A673ML98
+|                 |  |  |  |  |     |                      +--| (Node84)
+|                 |  |  |  |  |     |                      |  |  +---------Electrophorus_electricus_A0AAY5ES76
+|                 |  |  |  |  |     |                      |  +--| (Node86)
+|                 |  |  |  |  |     |                      |     +---Pygocentrus_nattereri_A0A3B4D561
+|                 |  |  |  |  |     |                   +--| (Node83)
+|                 |  |  |  |  |     |                   |  |  +--Clupea_harengus_A0A6P3WF98
+|                 |  |  |  |  |     |                   |  +--| (Node87)
+|                 |  |  |  |  |     |                   |     +----Denticeps_clupeoides_A0AAY4DCZ6
+|                 |  |  |  |  |     |                +--| (Node82)
+|                 |  |  |  |  |     |                |  |                          +---Austrofundulus_limnaeus_A0A2I4CYD0
+|                 |  |  |  |  |     |                |  |                       +--| (Node96)
+|                 |  |  |  |  |     |                |  |                       |  +---Nothobranchius_furzeri_A0A8C6KHC0
+|                 |  |  |  |  |     |                |  |                    +--| (Node95)
+|                 |  |  |  |  |     |                |  |                    |  |  +-----------Gouania_willdenowi_A0A8C5H7K4
+|                 |  |  |  |  |     |                |  |                    |  +--| (Node97)
+|                 |  |  |  |  |     |                |  |                    |     +----------Salarias_fasciatus_A0A672GD76
+|                 |  |  |  |  |     |                |  |                 +--| (Node94)
+|                 |  |  |  |  |     |                |  |                 |  |     +-----Oreochromis_niloticus_A0A669CAV3
+|                 |  |  |  |  |     |                |  |                 |  +-----| (Node98)
+|                 |  |  |  |  |     |                |  |                 |        |  +**Pundamilia_nyererei_A0A3B4F1U4
+|                 |  |  |  |  |     |                |  |                 |        +--| (Node99)
+|                 |  |  |  |  |     |                |  |                 |           +--Astatotilapia_calliptera_A0AAX7TM56
+|                 |  |  |  |  |     |                |  |              +--| (Node93)
+|                 |  |  |  |  |     |                |  |              |  |  +--Stegastes_partitus_A0A3B4ZHT1
+|                 |  |  |  |  |     |                |  |              |  +--| (Node100)
+|                 |  |  |  |  |     |                |  |              |     +-----Amphiprion_ocellaris_A0AAQ5XIL5
+|                 |  |  |  |  |     |                |  |           +--| (Node92)
+|                 |  |  |  |  |     |                |  |           |  +----Anabas_testudineus_A0AAQ6IDW0
+|                 |  |  |  |  |     |                |  |        +--| (Node91)
+|                 |  |  |  |  |     |                |  |        |  |     +--Lates_calcarifer_A0A4W6BMH1
+|                 |  |  |  |  |     |                |  |        |  |  +--| (Node102)
+|                 |  |  |  |  |     |                |  |        |  |  |  +---------Echeneis_naucrates_A0A665UKP6
+|                 |  |  |  |  |     |                |  |        |  +--| (Node101)
+|                 |  |  |  |  |     |                |  |        |     |  +---------Takifugu_rubripes_A0A674P739
+|                 |  |  |  |  |     |                |  |        |     +--| (Node103)
+|                 |  |  |  |  |     |                |  |        |        +------Sander_lucioperca_A0A8C9ZTA6
+|                 |  |  |  |  |     |                |  |     +--| (Node90)
+|                 |  |  |  |  |     |                |  |     |  +-------Sphaeramia_orbicularis_A0A672YWC6
+|                 |  |  |  |  |     |                |  |  +--| (Node89)
+|                 |  |  |  |  |     |                |  |  |  +----------Gadus_morhua_A0A8C5AL72
+|                 |  |  |  |  |     |                |  +--| (Node88)
+|                 |  |  |  |  |     |                |     |        +--Oncorhynchus_mykiss_A0A8C7TE63
+|                 |  |  |  |  |     |                |     |   +----| (Node105)
+|                 |  |  |  |  |     |                |     |   |    +--Oncorhynchus_tshawytscha_A0A8C8GIQ3
+|                 |  |  |  |  |     |                |     +---| (Node104)
+|                 |  |  |  |  |     |                |         +--Esox_lucius_A0A3P9AIQ1
+|                 |  |  |  |  |     |          +-----| (Node81)
+|                 |  |  |  |  |     |          |     +-------------------Scleropages_formosus_A0A8C9TU37
+|                 |  |  |  |  |     |     +----| (Node80)
+|                 |  |  |  |  |     |     |    +---------Erpetoichthys_calabaricus_A0A8C4SIQ7
+|                 |  |  |  |  |     +-----| (Node79)
+|                 |  |  |  |  |           +-------------------Callorhinchus_milii_A0A4W3HCF1
+|                 |  |  |  +--| (Node50)
+|                 |  |  |     +---Ornithorhynchus_anatinus_A0A6I8NVP8
+|                 |  +--| (Node45)
+|                 |     +--Erinaceus_europaeus_A0A1S3WNT9
+|              +--| (Node7)
+|              |  |                    +--Mus_musculus_P82198
+|              |  |                 +--| (Node112)
+|              |  |                 |  +--Mus_caroli_A0A6P5QNK4
+|              |  |              +--| (Node111)
+|              |  |              |  +--Rattus_norvegicus_D4A8G5
+|              |  |           +--| (Node110)
+|              |  |           |  +--Cricetulus_griseus_A0A8C2M6Q6
+|              |  |        +--| (Node109)
+|              |  |        |  |  +--Mesocricetus_auratus_A0A1U7QGF1
+|              |  |        |  +--| (Node113)
+|              |  |        |     +--Peromyscus_maniculatus_bairdii_A0A6I9LGH1
+|              |  |     +--| (Node108)
+|              |  |     |  +--Nannospalax_galili_A0A8C6QLW0
+|              |  |  +--| (Node107)
+|              |  |  |  +--Jaculus_jaculus_A0A8C5KLE2
+|              |  +--| (Node106)
+|              |     |     +--Octodon_degus_A0A6P3EUI6
+|              |     |  +--| (Node115)
+|              |     |  |  +--Cavia_porcellus_H0V5Z2
+|              |     +--| (Node114)
+|              |        +--Chinchilla_lanigera_A0A8C2VUV6
+|           +--| (Node6)
+|           |  |     +--Marmota_marmota_marmota_A0A8C5YZA7
+|           |  |  +--| (Node117)
+|           |  |  |  |  +--Urocitellus_parryii_A0A8D2HL34
+|           |  |  |  +--| (Node118)
+|           |  |  |     +--Ictidomys_tridecemlineatus_I3M6R2
+|           |  +--| (Node116)
+|           |     +--Sciurus_vulgaris_A0A8D2B4M0
+|        +--| (Node5)
+|        |  +--Oryctolagus_cuniculus_Q95215
+|     +--| (Node4)
+|     |  |     +--Microcebus_murinus_A0A8C5UXB1
+|     |  |  +--| (Node120)
+|     |  |  |  +--Prolemur_simus_A0A8C8Y8R3
+|     |  +--| (Node119)
+|     |     +--Carlito_syrichta_A0A1U7TH82
+|  +--| (Node3)
+|  |  |     +**Rhinopithecus_roxellana_A0A2K6QJF0
+|  |  |  +**| (Node122)
+|  |  |  |  +**Piliocolobus_tephrosceles_A0A8C9IJS2
+|  |  +--| (Node121)
+|  |     +-----Macaca_mulatta_A0A5F8AMW0
++--| (Node2)
+|  |  +--Cebus_imitator_A0A2K5SJU9
+|  +--| (Node123)
+|     +--Callithrix_jacchus_U3D692
+|
+|  +--Nomascus_leucogenys_G1RAG7
++--| (Node124)
+   +--Pongo_abelii_H2PGM2
+
+Tree in newick format:
+
+(Homo_sapiens_Q15582:0.0000009675,(((((((((((((((Sus_scrofa_O11780:0.0177357880,Catagonus_wagneri_A0A8C3VVA3:0.0563123605)Node16:0.0127499032,((Physeter_macrocephalus_A0A2Y9F537:0.0128438518,(((Delphinapterus_leucas_A0A2Y9PP27:0.0034998281,Monodon_monoceros_A0A4U1EVK4:0.0000009675)Node21:0.0035062832,Neophocaena_asiaeorientalis_asiaeorien_A0A341C0D8:0.0035205429)Node20:0.0000022315,Phocoena_sinus_A0A8C9CIS1:0.0845826384)Node19:0.0099048958)Node18:0.0037598821,Balaenoptera_musculus_A0A8B8X4R8:0.0070110076)Node17:0.0239771567)Node15:0.0092609012,(((Capra_hircus_A0A452DR78:0.0087768812,Odocoileus_virginianus_A0ABM4I103:0.0590934672)Node24:0.0000020252,Moschus_moschiferus_A0A8C6D1V7:0.0017445840)Node23:0.0017982791,(((Bison_bison_bison_A0A6P3HK78:0.0000009410,Bos_indicus_A0A6P5C4Y6:0.0000009410)Node27:0.0000009410,Bos_taurus_P55906:0.0000009410)Node26:0.0000025918,Bos_grunniens_A0A8B9WEV7:0.0000023200)Node25:0.0017423405)Node22:0.0102816649)Node14:0.0099560146,Camelus_ferus_A0A8B8ST61:0.0000009675)Node13:0.0000021313,Vicugna_pacos_A0ABM5CWW0:0.0000009675)Node12:0.0312663113,((((((Ursus_americanus_A0A452RS38:0.0077655962,Ursus_maritimus_A0A8M1F4J6:0.0000019894)Node33:0.0382850940,(Neogale_vison_A0A8C7BNR8:0.0068429970,Mustela_putorius_furo_M3YEV6:0.0083637719)Node34:0.0103558900)Node32:0.0026576113,((Leptonychotes_weddellii_A0A2U3YLY3:0.0052470648,Neomonachus_schauinslandi_A0A2Y9I0M6:0.0000009675)Node36:0.0035816341,Zalophus_californianus_A0A6J2E277:0.0087840018)Node35:0.0051421904)Node31:0.0075616451,Canis_lupus_dingo_A0A8C0K3U8:0.0258046159)Node30:0.0045960311,(((Panthera_leo_A0A8C8W9R2:0.0018332374,Panthera_pardus_A0A9V1EAN4:0.0000009675)Node39:0.0073609068,Felis_catus_A0ABI7XX41:0.0040458002)Node38:0.0000023014,Lynx_canadensis_A0A667GF12:0.0000023929)Node37:0.0146559766)Node29:0.0152618057,(Equus_asinus_A0A8C4MWT4:0.0000026972,Equus_caballus_F6UMQ4:0.0338354122)Node40:0.0378815444)Node28:0.0141641606)Node11:0.0098546031,((Rhinolophus_ferrumequinum_A0A671E7U8:0.0263133636,Pteropus_vampyrus_A0A6P6CKG0:0.0547350828)Node42:0.0037277581,Myotis_lucifugus_G1PTH1:0.0417827000)Node41:0.0112589252)Node10:0.0133948168,(Loxodonta_africana_G3STD5:0.0343829031,(Chrysochloris_asiatica_A0A9B0TKS7:0.0235169336,Orycteropus_afer_afer_A0A8B7A1Z0:0.0174848360)Node44:0.0088094938)Node43:0.0207897266)Node9:0.0024053931,(((((Vombatus_ursinus_A0A4X2KJI5:0.0070519370,Phascolarctos_cinereus_A0A6P5KS29:0.0088974794)Node49:0.0198707743,Monodelphis_domestica_F7D796:0.0726469563)Node48:0.0090581219,Sarcophilus_harrisii_G3VMG6:0.0996268764)Node47:0.0608522911,((((((((Aquila_chrysaetos_chrysaetos_A0A663FGZ5:0.0040748640,Athene_cunicularia_A0A663MTA1:0.0693926065)Node57:0.0034901907,Strigops_habroptila_A0A672U2J5:0.0316882161)Node56:0.0081711439,(Coturnix_japonica_A0A8C2SZM0:0.0000024285,(Gallus_gallus_A0A8V0YG54:0.0521735580,Meleagris_gallopavo_A0A803YNW6:0.0729572029)Node59:0.0233129812)Node58:0.0432957349)Node55:0.0031328257,(Ficedula_albicollis_A0A803W8W8:0.1665981403,(Catharus_ustulatus_A0A8C3Y3B2:0.0017298528,((((Taeniopygia_guttata_A0A674GMF2:0.0427838453,Zonotrichia_albicollis_A0A8D2MQ75:0.0222682699)Node65:0.0285521070,Geospiza_fortis_A0A6I9HF92:0.0458076496)Node64:0.0135808069,Corvus_moneduloides_A0A8C3EHE9:0.0047224672)Node63:0.0045942461,Cyanistes_caeruleus_A0A8C0UR02:0.0052409024)Node62:0.0020065547)Node61:0.0000021571)Node60:0.0210660628)Node54:0.0910600403,Alligator_sinensis_A0A1U7RQR3:0.0827505514)Node53:0.0494134338,((((Podarcis_muralis_A0A670J4K4:0.1564840063,(Anolis_carolinensis_H9G4P1:0.1234313228,Varanus_komodoensis_A0A8D2LG80:0.0791217995)Node70:0.0084230153)Node69:0.0076176176,((Pseudonaja_textilis_A0A670ZD87:0.0135725045,Laticauda_laticaudata_A0A8C5RYK6:0.0252228826)Node72:0.0134891280,Naja_naja_A0A8C6VJB1:0.0106030997)Node71:0.1120599812)Node68:0.0373084101,Gekko_japonicus_A0ABM1KCR1:0.0373753972)Node67:0.1078268715,(((Terrapene_triunguis_A0A674K7E8:0.0036791941,Chrysemys_picta_bellii_A0A8C3FNL0:0.0143869425)Node75:0.0215373347,(Chelonoidis_abingdonii_A0A8C0GC54:0.0222690435,Gopherus_evgoodei_A0A8C4W0P5:0.0222409018)Node76:0.0070114160)Node74:0.0335381781,Pelodiscus_sinensis_K7F7K2:0.1302809994)Node73:0.0524929409)Node66:0.0211386907)Node52:0.0590508185,((Xenopus_laevis_A0A8J0Q2K9:0.0971079328,Leptobrachium_leishanense_A0A8C5PY00:0.1243558807)Node78:0.1475273511,(((((((Danio_rerio_Q7T1R2:0.0619133803,Sinocyclocheilus_rhinocerous_A0A673ML98:0.1478450349)Node85:0.0663992308,(Electrophorus_electricus_A0AAY5ES76:0.2696868216,Pygocentrus_nattereri_A0A3B4D561:0.1119980747)Node86:0.0523387781)Node84:0.0562937825,(Clupea_harengus_A0A6P3WF98:0.0977203580,Denticeps_clupeoides_A0AAY4DCZ6:0.1379714436)Node87:0.0365563618)Node83:0.0402801432,(((((((((Austrofundulus_limnaeus_A0A2I4CYD0:0.1028443291,Nothobranchius_furzeri_A0A8C6KHC0:0.1155457343)Node96:0.0452074382,(Gouania_willdenowi_A0A8C5H7K4:0.3189700804,Salarias_fasciatus_A0A672GD76:0.2851162591)Node97:0.0781668166)Node95:0.0218169362,(Oreochromis_niloticus_A0A669CAV3:0.1602848217,(Pundamilia_nyererei_A0A3B4F1U4:0.0000009675,Astatotilapia_calliptera_A0AAX7TM56:0.0034619800)Node99:0.0158151362)Node98:0.1599291867)Node94:0.0027360129,(Stegastes_partitus_A0A3B4ZHT1:0.0140060241,Amphiprion_ocellaris_A0AAQ5XIL5:0.1499039104)Node100:0.0465305058)Node93:0.0107528593,Anabas_testudineus_A0AAQ6IDW0:0.1329560519)Node92:0.0037031708,((Lates_calcarifer_A0A4W6BMH1:0.0554767370,Echeneis_naucrates_A0A665UKP6:0.2711269574)Node102:0.0122943725,(Takifugu_rubripes_A0A674P739:0.2608088628,Sander_lucioperca_A0A8C9ZTA6:0.1962081126)Node103:0.0296641653)Node101:0.0124222250)Node91:0.0276358647,Sphaeramia_orbicularis_A0A672YWC6:0.2153039546)Node90:0.0823744613,Gadus_morhua_A0A8C5AL72:0.2770038041)Node89:0.0531759321,((Oncorhynchus_mykiss_A0A8C7TE63:0.0112707791,Oncorhynchus_tshawytscha_A0A8C8GIQ3:0.0386138914)Node105:0.1255429132,Esox_lucius_A0A3P9AIQ1:0.0654675790)Node104:0.1209143327)Node88:0.0247483633)Node82:0.0755139022,Scleropages_formosus_A0A8C9TU37:0.5093953073)Node81:0.1485132423,Erpetoichthys_calabaricus_A0A8C4SIQ7:0.2541755142)Node80:0.1421054442,Callorhinchus_milii_A0A4W3HCF1:0.5065869714)Node79:0.1627758700)Node77:0.0789208784)Node51:0.0641456724,Ornithorhynchus_anatinus_A0A6I8NVP8:0.1177657474)Node50:0.0421526389)Node46:0.0502639854,Erinaceus_europaeus_A0A1S3WNT9:0.0665573349)Node45:0.0101048470)Node8:0.0120540865,(((((((Mus_musculus_P82198:0.0035333531,Mus_caroli_A0A6P5QNK4:0.0016953162)Node112:0.0198018563,Rattus_norvegicus_D4A8G5:0.0272332775)Node111:0.0212111478,Cricetulus_griseus_A0A8C2M6Q6:0.0142775015)Node110:0.0018343950,(Mesocricetus_auratus_A0A1U7QGF1:0.0105502765,Peromyscus_maniculatus_bairdii_A0A6I9LGH1:0.0246000793)Node113:0.0038205302)Node109:0.0089143319,Nannospalax_galili_A0A8C6QLW0:0.0184769359)Node108:0.0102309240,Jaculus_jaculus_A0A8C5KLE2:0.0396845465)Node107:0.0121318000,((Octodon_degus_A0A6P3EUI6:0.0163757494,Cavia_porcellus_H0V5Z2:0.0302581535)Node115:0.0034068435,Chinchilla_lanigera_A0A8C2VUV6:0.0166119043)Node114:0.0240760524)Node106:0.0067752463)Node7:0.0092414869,((Marmota_marmota_marmota_A0A8C5YZA7:0.0021407268,(Urocitellus_parryii_A0A8D2HL34:0.0034652978,Ictidomys_tridecemlineatus_I3M6R2:0.0070233039)Node118:0.0066345018)Node117:0.0231431848,Sciurus_vulgaris_A0A8D2B4M0:0.0443882889)Node116:0.0177793206)Node6:0.0052727982,Oryctolagus_cuniculus_Q95215:0.0642526120)Node5:0.0100181370,((Microcebus_murinus_A0A8C5UXB1:0.0218010926,Prolemur_simus_A0A8C8Y8R3:0.0236948586)Node120:0.0174297796,Carlito_syrichta_A0A1U7TH82:0.0219493093)Node119:0.0038201126)Node4:0.0375916815,((Rhinopithecus_roxellana_A0A2K6QJF0:0.0000009675,Piliocolobus_tephrosceles_A0A8C9IJS2:0.0000009675)Node122:0.0000022571,Macaca_mulatta_A0A5F8AMW0:0.1640007153)Node121:0.0073339388)Node3:0.0051952174,(Cebus_imitator_A0A2K5SJU9:0.0187040503,Callithrix_jacchus_U3D692:0.0103561504)Node123:0.0215554395)Node2:0.0017681823,(Nomascus_leucogenys_G1RAG7:0.0052589611,Pongo_abelii_H2PGM2:0.0017421533)Node124:0.0017460961)Node1;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t tgfbi_asr_jtt.treefile -m "JTT+I{0.0966935}+R4{0.327844,0.181334,0.281789,0.776799,0.206674,1.85159,0.0869994,3.89637}" --length 1094
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s tgfbi_linsi.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s tgfbi_linsi.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov  2 22:23:00 2026
+Total CPU time used: 247.844 seconds (0h:4m:7s)
+Total wall-clock time used: 39.8794 seconds (0h:0m:39s)
+

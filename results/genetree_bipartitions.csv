@@ -1,0 +1,13 @@
+model,bipartition,recovered
+LG+I+G4,TGFBI + periostin form a clade,yes
+LG+I+G4,hemichordate sequences form a clade,yes
+LG+I+G4,all chordate sequences form a clade,no
+LG+I+G4,the two insect sequences form a clade,no
+LG+C20+F+G,TGFBI + periostin form a clade,yes
+LG+C20+F+G,hemichordate sequences form a clade,yes
+LG+C20+F+G,all chordate sequences form a clade,no
+LG+C20+F+G,the two insect sequences form a clade,no
+LG+C60+F+G,TGFBI + periostin form a clade,yes
+LG+C60+F+G,hemichordate sequences form a clade,yes
+LG+C60+F+G,all chordate sequences form a clade,no
+LG+C60+F+G,the two insect sequences form a clade,no

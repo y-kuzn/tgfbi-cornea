@@ -1,0 +1,8 @@
+descriptor,median_amyloid,median_granular,p_mannwhitney
+relative accessibility,0.041,0.442,0.0002
+change in hydrophobicity,-3.6,0.7,0.0015
+change in charge,0.0,-0.25,0.2941
+conservation,0.984,0.905,0.0319
+logit intercept,2.883,0.995,0.0038
+logit accessibility,-8.022,3.153,0.011
+logit hydrophobicity change,-0.124,0.156,0.4273

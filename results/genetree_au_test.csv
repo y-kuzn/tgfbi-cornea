@@ -1,0 +1,3 @@
+tree,logL,deltaL,bp_RELL,p_KH,p_SH,c_ELW,p_AU,description
+1,-16595.6808,0.0,0.72,0.754,1.0,0.666,1.0,unconstrained maximum likelihood
+2,-16596.73066,1.0499,0.28,0.246,0.246,0.334,0.222,constrained: hemichordates outside all chordate sequences

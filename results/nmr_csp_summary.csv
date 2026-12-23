@@ -1,0 +1,7 @@
+comparison,processing,n_residues,n_contacts,median_csp_ppm,cutoff_ppm,contacts_above_cutoff,other_above_cutoff,contact_median_csp_ppm,other_median_csp_ppm
+tandem_vs_18466,raw,112,14,0.1052,0.2195,11,2,0.3981,0.0989
+tandem_vs_18466,centered,112,14,0.0668,0.2318,10,3,0.4189,0.0540
+tandem_vs_11311,raw,112,14,0.0957,0.1935,11,5,0.4021,0.0926
+tandem_vs_11311,centered,112,14,0.0479,0.1607,12,7,0.4122,0.0413
+isolated_11311_vs_18466,raw,112,14,0.0243,0.0692,0,9,0.0175,0.0258
+isolated_r555w_vs_wt,raw,112,14,0.0339,0.1513,0,23,0.0111,0.0513

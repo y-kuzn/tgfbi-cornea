@@ -1,0 +1,13 @@
+gene,pair,relation,pct_identity,omega_i,omega_j,dlog_omega,z,p,p_holm,significant_holm
+tgfbi,D1-D2,adjacent,22.4,0.045,0.0811,-0.589,-6.23,4.64e-10,1.392e-09,True
+tgfbi,D1-D3,slot pair,20.3,0.045,0.1434,-1.159,-12.83,1.16e-37,6.9599999999999994e-37,True
+tgfbi,D1-D4,neither,26.9,0.045,0.1246,-1.019,-11.23,2.78e-29,1.3900000000000002e-28,True
+tgfbi,D2-D3,adjacent,28.5,0.0811,0.1434,-0.57,-7.62,2.63e-14,1.052e-13,True
+tgfbi,D2-D4,slot pair,33.6,0.0811,0.1246,-0.429,-5.71,1.14e-08,2.28e-08,True
+tgfbi,D3-D4,adjacent,26.0,0.1434,0.1246,0.141,2.02,0.0438,0.0438,True
+postn,D1-D2,adjacent,21.1,0.064,0.0877,-0.315,-3.49,0.000479,0.001916,True
+postn,D1-D3,slot pair,19.8,0.064,0.1008,-0.455,-5.05,4.5e-07,2.7e-06,True
+postn,D1-D4,neither,23.3,0.064,0.0934,-0.378,-4.28,1.85e-05,9.25e-05,True
+postn,D2-D3,adjacent,21.4,0.0877,0.1008,-0.14,-1.64,0.102,0.306,False
+postn,D2-D4,slot pair,29.9,0.0877,0.0934,-0.063,-0.76,0.449,0.718,False
+postn,D3-D4,adjacent,25.4,0.1008,0.0934,0.076,0.92,0.359,0.718,False

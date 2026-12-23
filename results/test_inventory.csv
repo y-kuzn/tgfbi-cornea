@@ -1,0 +1,176 @@
+test,p,role,source
+"BUSTED episodic selection, postn_EMI-CROPT",3.417e-06,exploratory,busted_postn_EMI-CROPT.json
+burial vs deposit at RSA threshold 0.2,3.585e-05,sensitivity,04_deposit_vs_burial.py
+burial vs deposit at RSA threshold 0.25,3.585e-05,sensitivity,04_deposit_vs_burial.py
+burial vs deposit at RSA threshold 0.3,3.585e-05,sensitivity,04_deposit_vs_burial.py
+"accessibility vs hydrophobicity change, Pearson",5.965e-05,exploratory,chemistry_correlation.csv
+"burial vs deposit on 7ASG, Mann-Whitney",0.000155,sensitivity,deposit_across_structures.csv
+"burial vs deposit, conflicting by majority report",0.0001926,sensitivity,deposit_sensitivity.csv
+relative accessibility,0.0002,exploratory,chemistry_vs_burial.csv
+burial vs deposit at RSA threshold 0.15,0.0002502,sensitivity,04_deposit_vs_burial.py
+"burial vs deposit on 7AS7, Mann-Whitney",0.000322,sensitivity,deposit_across_structures.csv
+G623R as amyloid,0.0004252,sensitivity,g623r_sensitivity.csv
+"burial vs deposit, conflicting excluded",0.0005271,primary,deposit_sensitivity.csv
+"burial vs deposit, GCD2 counted as amyloid",0.0006345,sensitivity,deposit_sensitivity.csv
+"burial vs deposit, within FAS1-4 only, Mann-Whitney",0.0013,sensitivity,04_deposit_vs_burial.py
+"burial vs deposit, GCD2 counted as granular",0.001334,sensitivity,deposit_sensitivity.csv
+"burial vs deposit, conflicting as first reported",0.001477,sensitivity,deposit_sensitivity.csv
+change in hydrophobicity,0.0015,exploratory,chemistry_vs_burial.csv
+"burial vs deposit, within FAS1-4 only, Fisher",0.001817,sensitivity,04_deposit_vs_burial.py
+G623R as granular,0.003085,sensitivity,g623r_sensitivity.csv
+"RSA by deposit class, one entry per position, exact rank permutation",0.003254,sensitivity,position_permutation.csv
+burial vs deposit at RSA threshold 0.075,0.003328,sensitivity,04_deposit_vs_burial.py
+"burial vs deposit, one entry per position, Mann-Whitney",0.005415,sensitivity,04_deposit_vs_burial.py
+"burial vs deposit on 7ASG, Fisher",0.0071,sensitivity,deposit_across_structures.csv
+"burial vs deposit on 7AS7, Fisher",0.0071,sensitivity,deposit_across_structures.csv
+"burial vs deposit, conflicting flipped",0.007822,sensitivity,deposit_sensitivity.csv
+logit accessibility,0.011,exploratory,chemistry_vs_burial.csv
+burial vs deposit at RSA threshold 0.05,0.01303,sensitivity,04_deposit_vs_burial.py
+"FAS1-3 variants in the interface, 375-501, dRSA>0.2",0.01575,sensitivity,09_interface.py
+"FAS1-3 variants in the interface, 375-501, dRSA>0.1",0.02362,sensitivity,09_interface.py
+"burial vs deposit, one entry per position, Fisher",0.02888,sensitivity,04_deposit_vs_burial.py
+conservation,0.0319,exploratory,chemistry_vs_burial.csv
+"FAS1-3 variants in the interface, 375-501 with linker",0.03937,exploratory,09_interface.py
+"FAS1-3 variants in the interface, 375-501, dRSA>0.02",0.03937,sensitivity,09_interface.py
+"FAS1-3 variants in the interface, 375-498 UniProt",0.08065,exploratory,09_interface.py
+"footprint overlaps the MS fragment 571-588, dRSA>0.05",0.09924,exploratory,09_interface.py
+"footprint overlaps the MS fragment 571-588, dRSA>0.1",0.1145,exploratory,09_interface.py
+"footprint overlaps the 9OEK range 569-609, dRSA>0.05",0.1374,exploratory,09_interface.py
+change in charge,0.2941,exploratory,chemistry_vs_burial.csv
+"BUSTED positive selection, FAS1-1 unmasked",0.311,exploratory,masking_check.csv
+"BUSTED positive selection, FAS1-2 unmasked",0.343,exploratory,masking_check.csv
+"BUSTED positive selection, FAS1-1 masked",0.377,exploratory,masking_check.csv
+"BUSTED episodic selection, postn_FAS1-1",0.402,exploratory,busted_postn_FAS1-1.json
+gnomAD missense homogeneity across the four motif windows,0.4069,exploratory,14_motif_windows.py
+"BUSTED positive selection, FAS1-4 masked",0.416,exploratory,masking_check.csv
+logit hydrophobicity change,0.4273,exploratory,chemistry_vs_burial.csv
+"BUSTED episodic selection, tgfbi_FAS1-4",0.4492,exploratory,busted_tgfbi_FAS1-4.json
+"BUSTED episodic selection, tgfbi_FAS1-1",0.4523,exploratory,busted_tgfbi_FAS1-1.json
+"BUSTED episodic selection, postn_FAS1-2",0.4832,exploratory,busted_postn_FAS1-2.json
+"BUSTED positive selection, FAS1-4 unmasked",0.484,exploratory,masking_check.csv
+"BUSTED positive selection, EMI unmasked",0.5,exploratory,masking_check.csv
+"BUSTED positive selection, EMI masked",0.5,exploratory,masking_check.csv
+"BUSTED positive selection, FAS1-2 masked",0.5,exploratory,masking_check.csv
+"BUSTED positive selection, FAS1-3 unmasked",0.5,exploratory,masking_check.csv
+"BUSTED positive selection, FAS1-3 masked",0.5,exploratory,masking_check.csv
+"BUSTED positive selection, core_611_633 unmasked",0.5,exploratory,masking_check.csv
+"BUSTED positive selection, core_611_633 masked",0.5,exploratory,masking_check.csv
+"BUSTED episodic selection, postn_FAS1-3",0.5,exploratory,busted_postn_FAS1-3.json
+"BUSTED episodic selection, postn_FAS1-4",0.5,exploratory,busted_postn_FAS1-4.json
+"BUSTED episodic selection, tgfbi_EMI-CROPT",0.5,exploratory,busted_tgfbi_EMI-CROPT.json
+"BUSTED episodic selection, tgfbi_FAS1-2",0.5,exploratory,busted_tgfbi_FAS1-2.json
+"BUSTED episodic selection, tgfbi_FAS1-3",0.5,exploratory,busted_tgfbi_FAS1-3.json
+"footprint overlaps the 9OEK range 569-609, dRSA>0.1",0.5038,exploratory,09_interface.py
+"shared omega profile, TGFBI vs periostin, four FAS1 domains",5.773e-09,exploratory,paralog_omega_ci.csv
+"shared omega profile, TGFBI vs periostin, including EMI/CROPT",1.817e-10,exploratory,paralog_omega_ci.csv
+"shared omega profile, TGFBI vs Fas1",2.281e-51,exploratory,four_protein_shape_tests.csv
+"shared omega profile, TGFBI vs Mfas",6.791e-39,exploratory,four_protein_shape_tests.csv
+"shared omega profile, POSTN vs Fas1",1.02e-21,exploratory,four_protein_shape_tests.csv
+"shared omega profile, POSTN vs Mfas",3.776e-13,exploratory,four_protein_shape_tests.csv
+"shared omega profile, Fas1 vs Mfas",0.00773,exploratory,four_protein_shape_tests.csv
+"shared omega profile, all four tandem",2.789e-62,exploratory,four_protein_shape_tests.csv
+"endpoint contrast, chordate vs arthropod, genes as units (Welch)",0.09696,exploratory,tandem_profiles.csv
+"beta across core / interface / surface, Kruskal-Wallis",0.001445,exploratory,constraint_vs_structure.csv
+"beta, core vs interface, Mann-Whitney",0.6662,exploratory,constraint_vs_structure.csv
+"beta, core vs surface, Mann-Whitney",0.0009,exploratory,constraint_vs_structure.csv
+"beta, interface vs surface, Mann-Whitney",0.04313,exploratory,constraint_vs_structure.csv
+"domain distribution, curated vs LOVD-only, chi-square",2.317e-10,exploratory,lovd_contrast.csv
+"burial vs deposit, drop position 113",8.622e-05,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 123",0.001164,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 124",0.006074,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 496",0.0003398,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 501",0.0003398,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 505",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 516",0.001164,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 518",0.0008228,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 522",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 527",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 538",0.0008228,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 539",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 540",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 542",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 544",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 546",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 547",0.0007761,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 548",0.0003398,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 555",0.002629,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 558",0.0008228,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 559",0.001164,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 565",0.0003398,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 569",0.0008228,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 572",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 594",0.0003398,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 613",0.0003398,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 620",0.0008228,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 621",0.0003398,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 622",0.0008228,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 624",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 625",0.0006568,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 626",0.0008228,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop position 631",0.0003398,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop region R124 (FAS1-1)",0.006074,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop region 548-561 (FAS1-4)",0.005983,sensitivity,hotspot_robustness.csv
+"burial vs deposit, drop region 615-632 (motif and integrin site)",0.001965,sensitivity,hotspot_robustness.csv
+tgfbi D1-D2 log-omega contrast (adjacent),4.64e-10,exploratory,descent_vs_position.csv
+tgfbi D1-D3 log-omega contrast (slot pair),1.16e-37,exploratory,descent_vs_position.csv
+tgfbi D1-D4 log-omega contrast (neither),2.78e-29,exploratory,descent_vs_position.csv
+tgfbi D2-D3 log-omega contrast (adjacent),2.63e-14,exploratory,descent_vs_position.csv
+tgfbi D2-D4 log-omega contrast (slot pair),1.14e-08,exploratory,descent_vs_position.csv
+tgfbi D3-D4 log-omega contrast (adjacent),0.0438,exploratory,descent_vs_position.csv
+postn D1-D2 log-omega contrast (adjacent),0.000479,exploratory,descent_vs_position.csv
+postn D1-D3 log-omega contrast (slot pair),4.5e-07,exploratory,descent_vs_position.csv
+postn D1-D4 log-omega contrast (neither),1.85e-05,exploratory,descent_vs_position.csv
+postn D2-D3 log-omega contrast (adjacent),0.102,exploratory,descent_vs_position.csv
+postn D2-D4 log-omega contrast (slot pair),0.449,exploratory,descent_vs_position.csv
+postn D3-D4 log-omega contrast (adjacent),0.359,exploratory,descent_vs_position.csv
+"constrained-site count, EMI-CROPT, TGFBI vs periostin",0.856,exploratory,fel_constrained_fraction.csv
+"per-site beta-alpha, EMI-CROPT, TGFBI vs periostin",0.816,exploratory,fel_constrained_fraction.csv
+"constrained-site count, FAS1-1, TGFBI vs periostin",0.000475,exploratory,fel_constrained_fraction.csv
+"per-site beta-alpha, FAS1-1, TGFBI vs periostin",0.04,exploratory,fel_constrained_fraction.csv
+"constrained-site count, FAS1-2, TGFBI vs periostin",0.497,exploratory,fel_constrained_fraction.csv
+"per-site beta-alpha, FAS1-2, TGFBI vs periostin",0.814,exploratory,fel_constrained_fraction.csv
+"constrained-site count, FAS1-3, TGFBI vs periostin",0.143,exploratory,fel_constrained_fraction.csv
+"per-site beta-alpha, FAS1-3, TGFBI vs periostin",0.284,exploratory,fel_constrained_fraction.csv
+"constrained-site count, FAS1-4, TGFBI vs periostin",0.0705,exploratory,fel_constrained_fraction.csv
+"per-site beta-alpha, FAS1-4, TGFBI vs periostin",0.447,exploratory,fel_constrained_fraction.csv
+"hemichordates outside all chordate sequences, AU test",0.222,exploratory,genetree_au_test.csv
+"likelihood ratio, accessibility added to conservation",4.14e-05,exploratory,burial_vs_conservation.csv
+"likelihood ratio, conservation added to accessibility",0.769,exploratory,burial_vs_conservation.csv
+"burial against deposit class, drop the 611-633 amyloidogenic peptide",0.001478,sensitivity,peptide_and_domain_tests.csv
+"burial against deposit class, within FAS1-4 only",0.001817,sensitivity,peptide_and_domain_tests.csv
+"likelihood ratio, accessibility added to FAS1-4 indicator",9.308e-05,sensitivity,peptide_and_domain_tests.csv
+"likelihood ratio, FAS1-4 indicator added to accessibility",0.03688,sensitivity,peptide_and_domain_tests.csv
+"burial against deposit class, isolated-domain accessibility",0.002489,sensitivity,isolated_domain_control_tests.csv
+"predicted solubility against deposit class, whole protein",0.0009995,sensitivity,solubility_control_tests.csv
+"likelihood ratio, accessibility added to solubility (whole protein)",0.0002531,sensitivity,solubility_control_tests.csv
+"likelihood ratio, solubility added to accessibility (whole protein)",0.4768,sensitivity,solubility_control_tests.csv
+"predicted solubility against deposit class, substituted position",0.0004888,sensitivity,solubility_control_tests.csv
+"likelihood ratio, accessibility added to solubility (substituted position)",0.001662,sensitivity,solubility_control_tests.csv
+"likelihood ratio, solubility added to accessibility (substituted position)",0.592,sensitivity,solubility_control_tests.csv
+"predicted solubility against deposit class, seven-residue window",0.0004402,sensitivity,solubility_control_tests.csv
+"likelihood ratio, accessibility added to solubility (seven-residue window)",0.002297,sensitivity,solubility_control_tests.csv
+"likelihood ratio, solubility added to accessibility (seven-residue window)",0.5398,sensitivity,solubility_control_tests.csv
+predicted stability against deposit class,0.01602,sensitivity,stability_control_tests.csv
+"likelihood ratio, accessibility added to stability",0.0001612,sensitivity,stability_control_tests.csv
+"likelihood ratio, stability added to accessibility",0.7647,sensitivity,stability_control_tests.csv
+"burial against deposit class, mCSM's independently computed RSA",0.000968,sensitivity,stability_control_tests.csv
+AlphaMissense score against deposit class,0.000489,exploratory,predictor_control_tests.csv
+"likelihood ratio, accessibility added to AlphaMissense",0.003265,exploratory,predictor_control_tests.csv
+"likelihood ratio, AlphaMissense added to accessibility",0.1069,exploratory,predictor_control_tests.csv
+"constrained-site count, EMI-CROPT, occupancy >= 0.5",1,sensitivity,fel_occupancy.csv
+"constrained-site count, FAS1-1, occupancy >= 0.5",0.2986,sensitivity,fel_occupancy.csv
+"constrained-site count, FAS1-2, occupancy >= 0.5",0.4882,sensitivity,fel_occupancy.csv
+"constrained-site count, FAS1-3, occupancy >= 0.5",0.2936,sensitivity,fel_occupancy.csv
+"constrained-site count, FAS1-4, occupancy >= 0.5",0.2037,sensitivity,fel_occupancy.csv
+"constrained-site count, EMI-CROPT, occupancy >= 0.8",1,sensitivity,fel_occupancy.csv
+"constrained-site count, FAS1-1, occupancy >= 0.8",0.2877,sensitivity,fel_occupancy.csv
+"constrained-site count, FAS1-2, occupancy >= 0.8",0.4882,sensitivity,fel_occupancy.csv
+"constrained-site count, FAS1-3, occupancy >= 0.8",0.2936,sensitivity,fel_occupancy.csv
+"constrained-site count, FAS1-4, occupancy >= 0.8",0.2037,sensitivity,fel_occupancy.csv
+"motif window conservation, FAS1-4 vs FAS1-2, signed-rank",0.002826,exploratory,motif_copy_conservation.csv
+"motif window conservation, FAS1-4 vs FAS1-1, signed-rank",0.0009637,exploratory,motif_copy_conservation.csv
+"motif window conservation, FAS1-4 vs FAS1-3, signed-rank",2.109e-10,exploratory,motif_copy_conservation.csv
+"Fisher p, positive phi against glycine",6.06e-22,exploratory,frustraevo_tests.csv
+"Mann-Whitney p, index by residue identity",7.94e-07,exploratory,frustraevo_tests.csv
+"Fisher p, minimal frustration against glycine",6.16e-15,exploratory,frustraevo_tests.csv
+"Mann-Whitney p, index by backbone region",0.000266,exploratory,frustraevo_tests.csv

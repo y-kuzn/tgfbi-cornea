@@ -1,0 +1,14 @@
+quantity,value,p
+"median AlphaMissense score, amyloid",0.9337,
+"median AlphaMissense score, granular",0.241,0.000489
+"AUC for deposit class, AlphaMissense",0.868,
+"AUC for deposit class, burial",0.896,
+"AlphaMissense score against RSA, Spearman",-0.643,2.533e-06
+"logL, AlphaMissense only",-16.41,0.304
+"logL, accessibility only",-13.383,0.432
+"logL, accessibility + AlphaMissense",-12.083,0.488
+"LR, accessibility added to AlphaMissense",8.65,0.003265
+"LR, AlphaMissense added to accessibility",2.6,0.1069
+"variants called ambiguous (amyloid, granular)","5, 2",
+"variants called benign (amyloid, granular)","3, 6",
+"variants called pathogenic (amyloid, granular)","26, 2",

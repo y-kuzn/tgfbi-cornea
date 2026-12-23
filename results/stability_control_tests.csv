@@ -1,0 +1,5 @@
+test,p
+predicted stability against deposit class,0.01602
+"likelihood ratio, accessibility added to stability",0.0001612
+"likelihood ratio, stability added to accessibility",0.7647
+"burial against deposit class, mCSM's independently computed RSA",0.000968

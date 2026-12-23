@@ -1,0 +1,12 @@
+quantity,value,p
+"this study's RSA against mCSM's own RSA, Spearman",0.956,4.796e-24
+"predicted ddG against RSA, Spearman",0.409,0.005838
+"median predicted ddG, amyloid",-1.323,
+"median predicted ddG, granular",-0.587,0.01602
+"logL, stability only",-20.457,0.133
+"logL, accessibility only",-13.383,0.432
+"logL, accessibility + stability",-13.338,0.434
+"LR, accessibility added to stability",14.24,0.0001612
+"LR, stability added to accessibility",0.09,0.7647
+"sensitivity analysis using mCSM RSA, odds ratio",20.05,0.000968
+"sensitivity analysis using mCSM RSA, Mann-Whitney",,0.0002041

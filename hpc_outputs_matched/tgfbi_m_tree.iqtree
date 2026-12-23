@@ -1,0 +1,232 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: tgfbi_codon_m.fasta
+Type of analysis: tree reconstruction
+Random seed number: 864595
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 62 sequences with 2703 nucleotide sites
+Number of constant sites: 1102 (= 40.7695% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1102 (= 40.7695% of all sites)
+Number of parsimony informative sites: 1249
+Number of distinct site patterns: 1548
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 1.1106
+  A-G: 3.4783
+  A-T: 0.9823
+  C-G: 0.9241
+  C-T: 4.2712
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2514
+  pi(C) = 0.28
+  pi(G) = 0.2562
+  pi(T) = 0.2124
+
+Rate matrix Q:
+
+  A   -0.9671    0.2132    0.6109     0.143
+  C    0.1914   -0.9756    0.1623     0.622
+  G    0.5993    0.1774   -0.9223    0.1456
+  T    0.1693    0.8198    0.1756    -1.165
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5609
+
+ Category  Relative_rate  Proportion
+  1         0.04515        0.25
+  2         0.2898         0.25
+  3         0.86           0.25
+  4         2.805          0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -38545.4959 (s.e. 764.9567)
+Unconstrained log-likelihood (without tree): -16751.5993
+Number of free parameters (#branches + #model parameters): 130
+Akaike information criterion (AIC) score: 77350.9918
+Corrected Akaike information criterion (AICc) score: 77364.2344
+Bayesian information criterion (BIC) score: 78118.2671
+
+Total tree length (sum of branch lengths): 5.5991
+Sum of internal branch lengths: 1.9766 (35.3028% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Anolis_carolinensis' is drawn at root
+
++------Anolis_carolinensis
+|
+|                     +--Aquila_chrysaetos_chrysaetos
+|                  +--|
+|                  |  +--Strigops_habroptila
+|               +--|
+|               |  |  +-------Ficedula_albicollis
+|               |  +--|
+|               |     +--Taeniopygia_guttata
+|        +------|
+|        |      |  +--Coturnix_japonica
+|        |      +--|
+|        |         +--Gallus_gallus
+|     +--|
+|     |  |                                  +--Balaenoptera_musculus
+|     |  |                               +--|
+|     |  |                               |  |     +--Delphinapterus_leucas
+|     |  |                               |  |  +--|
+|     |  |                               |  |  |  +--Monodon_monoceros
+|     |  |                               |  +--|
+|     |  |                               |     +--Phocoena_sinus
+|     |  |                            +--|
+|     |  |                            |  |        +--Bison_bison_bison
+|     |  |                            |  |     +--|
+|     |  |                            |  |     |  +--Bos_grunniens
+|     |  |                            |  |  +--|
+|     |  |                            |  |  |  +--Capra_hircus
+|     |  |                            |  +--|
+|     |  |                            |     +--Moschus_moschiferus
+|     |  |                         +--|
+|     |  |                         |  |  +--Catagonus_wagneri
+|     |  |                         |  +--|
+|     |  |                         |     +--Sus_scrofa
+|     |  |                      +--|
+|     |  |                      |  |           +--Canis_lupus_dingo
+|     |  |                      |  |        +--|
+|     |  |                      |  |        |  |  +--Mustela_putorius_furo
+|     |  |                      |  |        |  +--|
+|     |  |                      |  |        |     +--Ursus_americanus
+|     |  |                      |  |     +--|
+|     |  |                      |  |     |  |  +--Panthera_leo
+|     |  |                      |  |     |  +--|
+|     |  |                      |  |     |     +**Panthera_pardus
+|     |  |                      |  |  +--|
+|     |  |                      |  |  |  |  +--Equus_asinus
+|     |  |                      |  |  |  +--|
+|     |  |                      |  |  |     +--Equus_caballus
+|     |  |                      |  +--|
+|     |  |                      |     |  +--Myotis_lucifugus
+|     |  |                      |     +--|
+|     |  |                      |        +--Rhinolophus_ferrumequinum
+|     |  |                   +--|
+|     |  |                   |  |  +--Microcebus_murinus
+|     |  |                   |  +--|
+|     |  |                   |     +--Prolemur_simus
+|     |  |                +--|
+|     |  |                |  |     +--Callithrix_jacchus
+|     |  |                |  |  +--|
+|     |  |                |  |  |  +--Cebus_imitator
+|     |  |                |  +--|
+|     |  |                |     |        +--Homo_sapiens
+|     |  |                |     |     +--|
+|     |  |                |     |     |  +--Pongo_abelii
+|     |  |                |     |  +--|
+|     |  |                |     |  |  |  +------Macaca_mulatta
+|     |  |                |     |  |  +--|
+|     |  |                |     |  |     +--Rhinopithecus_roxellana
+|     |  |                |     +--|
+|     |  |                |        +--Nomascus_leucogenys
+|     |  |             +--|
+|     |  |             |  |        +--Cavia_porcellus
+|     |  |             |  |     +--|
+|     |  |             |  |     |  |  +--Chinchilla_lanigera
+|     |  |             |  |     |  +--|
+|     |  |             |  |     |     +--Octodon_degus
+|     |  |             |  |  +--|
+|     |  |             |  |  |  |  +---Jaculus_jaculus
+|     |  |             |  |  |  +--|
+|     |  |             |  |  |     |        +--Mesocricetus_auratus
+|     |  |             |  |  |     |     +--|
+|     |  |             |  |  |     |     |  +--Peromyscus_maniculatus_bairdii
+|     |  |             |  |  |     |  +--|
+|     |  |             |  |  |     |  |  |     +--Mus_caroli
+|     |  |             |  |  |     |  |  |  +--|
+|     |  |             |  |  |     |  |  |  |  +--Mus_musculus
+|     |  |             |  |  |     |  |  +--|
+|     |  |             |  |  |     |  |     +--Rattus_norvegicus
+|     |  |             |  |  |     +--|
+|     |  |             |  |  |        +--Nannospalax_galili
+|     |  |             |  +--|
+|     |  |             |     |     +--Ictidomys_tridecemlineatus
+|     |  |             |     |  +--|
+|     |  |             |     |  |  +--Marmota_marmota_marmota
+|     |  |             |     +--|
+|     |  |             |        +--Sciurus_vulgaris
+|     |  |        +----|
+|     |  |        |    +--Loxodonta_africana
+|     |  |     +--|
+|     |  |     |  |       +---Monodelphis_domestica
+|     |  |     |  |    +--|
+|     |  |     |  |    |  |  +--Phascolarctos_cinereus
+|     |  |     |  |    |  +--|
+|     |  |     |  |    |     +--Vombatus_ursinus
+|     |  |     |  +----|
+|     |  |     |       +---Sarcophilus_harrisii
+|     |  |  +--|
+|     |  |  |  +------------Ornithorhynchus_anatinus
+|     |  +--|
+|     |     |         +------------------------------------Callorhinchus_milii
+|     |     +---------|
+|     |               +-------------------------------Erpetoichthys_calabaricus
++-----|
+|     |      +--Chelonoidis_abingdonii
+|     |   +--|
+|     |   |  +--Gopherus_evgoodei
+|     +---|
+|         +--Chrysemys_picta_bellii
+|
+|        +--Naja_naja
+|  +-----|
+|  |     +--Pseudonaja_textilis
++--|
+   +-------Podarcis_muralis
+
+Tree in newick format:
+
+(Anolis_carolinensis:0.1244461265,(((((Aquila_chrysaetos_chrysaetos:0.0176974634,Strigops_habroptila:0.0398813028):0.0116803781,(Ficedula_albicollis:0.1538486374,Taeniopygia_guttata:0.0669180094):0.0321727690):0.0117168319,(Coturnix_japonica:0.0099952437,Gallus_gallus:0.0680940726):0.0599698476):0.1278113473,(((((((((((Balaenoptera_musculus:0.0090079523,((Delphinapterus_leucas:0.0020119449,Monodon_monoceros:0.0016196836):0.0026457039,Phocoena_sinus:0.0663354911):0.0159562882):0.0291906541,(((Bison_bison_bison:0.0031291734,Bos_grunniens:0.0020672814):0.0094995689,Capra_hircus:0.0135154920):0.0011501820,Moschus_moschiferus:0.0157212023):0.0363492944):0.0029441027,(Catagonus_wagneri:0.0403253218,Sus_scrofa:0.0491983921):0.0575201161):0.0258935757,((((Canis_lupus_dingo:0.0337640858,(Mustela_putorius_furo:0.0379708773,Ursus_americanus:0.0294418379):0.0180467474):0.0131858295,(Panthera_leo:0.0008149541,Panthera_pardus:0.0002331216):0.0330145006):0.0243341220,(Equus_asinus:0.0004045004,Equus_caballus:0.0232972815):0.0496211923):0.0077841844,(Myotis_lucifugus:0.0405993712,Rhinolophus_ferrumequinum:0.0521136676):0.0135676701):0.0058029117):0.0146006944,(Microcebus_murinus:0.0508005680,Prolemur_simus:0.0328602061):0.0465958249):0.0130033570,((Callithrix_jacchus:0.0127383795,Cebus_imitator:0.0205917113):0.0193955418,(((Homo_sapiens:0.0047266635,Pongo_abelii:0.0051669372):0.0032835234,(Macaca_mulatta:0.1388649150,Rhinopithecus_roxellana:0.0083245005):0.0175685044):0.0024679979,Nomascus_leucogenys:0.0102826357):0.0102964342):0.0457772803):0.0095276410,(((Cavia_porcellus:0.0456369975,(Chinchilla_lanigera:0.0278577205,Octodon_degus:0.0453798690):0.0068456172):0.0411204738,(Jaculus_jaculus:0.0768977742,(((Mesocricetus_auratus:0.0375103247,Peromyscus_maniculatus_bairdii:0.0456150915):0.0175132390,((Mus_caroli:0.0077144249,Mus_musculus:0.0095709838):0.0247705333,Rattus_norvegicus:0.0445446817):0.0212439886):0.0238307813,Nannospalax_galili:0.0499352480):0.0109105503):0.0198631679):0.0077515919,((Ictidomys_tridecemlineatus:0.0144213580,Marmota_marmota_marmota:0.0052059624):0.0267611917,Sciurus_vulgaris:0.0571567487):0.0288364585):0.0122420233):0.0119899670,Loxodonta_africana:0.0541558054):0.1039220853,((Monodelphis_domestica:0.0791192660,(Phascolarctos_cinereus:0.0289086452,Vombatus_ursinus:0.0112095626):0.0172903399):0.0066484006,Sarcophilus_harrisii:0.0876052875):0.1048792039):0.0289483903,Ornithorhynchus_anatinus:0.2363249602):0.0684467873,(Callorhinchus_milii:0.6660917467,Erpetoichthys_calabaricus:0.5814864378):0.1799829996):0.0450214998):0.0550832355,((Chelonoidis_abingdonii:0.0142822473,Gopherus_evgoodei:0.0115393857):0.0058801822,Chrysemys_picta_bellii:0.0275824940):0.0759424171):0.1166538672,((Naja_naja:0.0069390984,Pseudonaja_textilis:0.0174259805):0.1230478358,Podarcis_muralis:0.1455384506):0.0188372085);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t tgfbi_m_tree.treefile -m "GTR{1.11061,3.47831,0.982316,0.924057,4.27124}+F{0.251358,0.279993,0.256227,0.212422}+G4{0.560855}" --length 2703
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s tgfbi_codon_m.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s tgfbi_codon_m.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Nov  1 02:47:28 2026
+Total CPU time used: 110.53 seconds (0h:1m:50s)
+Total wall-clock time used: 13.331 seconds (0h:0m:13s)
+

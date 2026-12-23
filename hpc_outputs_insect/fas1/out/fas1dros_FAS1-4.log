@@ -1,0 +1,64 @@
+
+Analysis Description
+--------------------
+Fit an MG94xREV model with several selectable options frequency
+estimator and 
+ report the fit results including dN/dS ratios, and
+synonymous and non-synonymous branch lengths. v0.2 adds LRT test for
+dN/dS != 1. 
+ v0.3 adds LRT test support for dN/dS != 1 for local
+models. v0.4 adds the lineage option
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+
+- __Written by__: Sergei L Kosakovsky Pond
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 0.4
+
+rooted: No
+type: global
+
+>code => Universal
+
+-------
+>[WARNING]
+'/data/Downloads/fas1_dros_run/fas1dros_FAS1-4.fasta'
+contains 1 duplicate sequence. Identical sequences do not contribute any
+information to the analysis and only slow down computation. Please
+consider removing duplicate or 'nearly' duplicate sequences, e.g. using
+https://github.com/veg/hyphy-analyses/tree/master/remove-duplicates
+prior to running selection analyses
+-------
+/data/Downloads/fas1_dros_run/fas1dros_tree.treefile
+fas1dros_tree.treefile
+
+>Loaded a multiple sequence alignment with **41** sequences, **165** codons, and **1** partitions from `/data/Downloads/fas1_dros_run/fas1dros_FAS1-4.fasta`
+
+>frequencies => CF3x4
+
+>lrt => No
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+
+>kill-zero-lengths => Yes
+
+### Deleted 1 zero-length internal branches: `Node35`
+* Log(L) = -4859.54, AIC-c =  9893.84 (87 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  1.708
+
+### Fitting Standard MG94
+* Log(L) = -4258.60, AIC-c =  8705.81 (93 estimated parameters)
+* non-synonymous/synonymous rate ratio =   0.0561 (95% profile CI   0.0479-  0.0653)
+
+### **Synonymous tree** 
+(drosophila_innubila:0.07631874912954861,((((((((drosophila_subobscura:0.001755405772194334,drosophila_guanche:0.00168634319123151)Node9:0.02503541511217312,drosophila_obscura:0.01248397631530194)Node8:0.002049497423405656,((drosophila_pseudoobscura:0,drosophila_persimilis:0)Node14:0.003920367427280066,drosophila_miranda:0.004882671583553656)Node13:0.01596960352748239)Node7:0.0274343304579727,((((((drosophila_eugracilis:0.0423175112468101,((((drosophila_santomea:0.008419387649402305,drosophila_yakuba:0)Node28:0.002146031069121888,drosophila_teissieri:0.009990942903737489)Node27:0.008729848793590055,((drosophila_mauritiana:0.001664746391452673,drosophila_simulans:0.001668203954865387,drosophila_sechellia:0.003590907727130877)Node33:0.001364515198494894,drosophila_melanogaster:0.01144660203121864)Node32:0.01167746459875518)Node26:0.002272257443481456,drosophila_erecta:0.01065587679159683)Node25:0.02614016830952786)Node23:0.009595908833375721,((drosophila_biarmipes:0.01877568143722838,(drosophila_subpulchrella:0.01217555367377848,drosophila_suzukii:0.006881987701176039)Node43:0.0140799188743353)Node41:0,drosophila_takahashii:0.03203971536774671)Node40:0.008027014633733665)Node22:0.006623979431685235,drosophila_ficusphila:0.03292796703545901)Node21:0.005203907270593365,((drosophila_gunungcola:0.01171625244027975,drosophila_elegans:0.006859121529879181)Node49:0.01037713236769096,drosophila_rhopaloa:0.03166695822321412)Node48:0.01968863790641473)Node20:0.03240554175171322,(drosophila_serrata:0.02006626879747555,drosophila_kikkawai:0.0449551825742894)Node53:0.03726884226922041)Node19:0.03061563227025385,(drosophila_ananassae:0.03089601615087571,drosophila_bipectinata:0.02059658069487606)Node56:0.04970321793498744)Node18:0.04414035625946078)Node6:0.05089529384495865,(drosophila_willistoni:0.02557311836276701,drosophila_tropicalis:0.019318000900579)Node59:0.1057389154631068)Node5:0.07190756794166123,drosophila_busckii:0.07610811508199868)Node4:0.0132335883462131,((drosophila_hydei:0.03711661422044427,(drosophila_mojavensis:0.007110429884354911,drosophila_navojoa:0.01402300161328228)Node66:0.03240310745491354)Node64:0.03652884055693835,(drosophila_montana:0.004522302950670304,(drosophila_virilis:0.008246592108745327,drosophila_novamexicana:0.003437179883465983)Node71:0.01654898700953604)Node69:0.02509476844862183)Node63:0.01421886038793654)Node3:0.01600067507863734,drosophila_grimshawi:0.04089279023590695)Node2:0.03132716748621789,((drosophila_albomicans:0.004966817722007306,drosophila_sulfurigaster:0.003267651220811865)Node76:0.004958918307582744,drosophila_nasuta:0)Node75:0.1006995563062499)
+
+### **Non-synonymous tree** 
+(drosophila_innubila:0.01580436969741109,((((((((drosophila_subobscura:0.0003635159395188156,drosophila_guanche:0.0003492142040443377)Node9:0.005184426637932717,drosophila_obscura:0.002585228128488362)Node8:0.0004244175296742842,((drosophila_pseudoobscura:0,drosophila_persimilis:0)Node14:0.0008118442306391727,drosophila_miranda:0.001011121745280914)Node13:0.003307044742583361)Node7:0.005681202927248638,((((((drosophila_eugracilis:0.008763267218697057,((((drosophila_santomea:0.001743518028723196,drosophila_yakuba:0)Node28:0.0004444080751501874,drosophila_teissieri:0.002068961520954207)Node27:0.001807809474211852,((drosophila_mauritiana:0.0003447418586262239,drosophila_simulans:0.0003454578636846138,drosophila_sechellia:0.0007436184937010935)Node33:0.0002825688693893968,drosophila_melanogaster:0.002370404813284262)Node32:0.002418212690224794)Node26:0.0004705475010277791,drosophila_erecta:0.002206658497227061)Node25:0.005413203028459691)Node23:0.001987156400164384,((drosophila_biarmipes:0.003888137766134938,(drosophila_subpulchrella:0.002521358823693877,drosophila_suzukii:0.001425147543990751)Node43:0.002915721834248402)Node41:0,drosophila_takahashii:0.006634903119443823)Node40:0.001662263969011226)Node22:0.001371718234384271,drosophila_ficusphila:0.006818845570034011)Node21:0.001077644423074804,((drosophila_gunungcola:0.002426245020343028,drosophila_elegans:0.001420412332409562)Node49:0.002148935067837229,drosophila_rhopaloa:0.006557711187097747)Node48:0.004077196178664367)Node20:0.006710659804180089,(drosophila_serrata:0.004155397384522144,drosophila_kikkawai:0.009309485982437315)Node53:0.00771777011724122)Node19:0.006339998708544643,(drosophila_ananassae:0.006398061642713297,drosophila_bipectinata:0.004265216339589483)Node56:0.01029272675921516)Node18:0.009140748726316004)Node6:0.01053958626102098,(drosophila_willistoni:0.005295776221839822,drosophila_tropicalis:0.004000443292504951)Node59:0.02189680688483947)Node5:0.01489088593240206,drosophila_busckii:0.01576075081743322)Node4:0.002740460568763778,((drosophila_hydei:0.007686246168164317,(drosophila_mojavensis:0.001472454198759345,drosophila_navojoa:0.002903935196677613)Node66:0.006710155700968039)Node64:0.007564527817399931,(drosophila_montana:0.0009364952718861367,(drosophila_virilis:0.001707734887126221,drosophila_novamexicana:0.0007117839615346697)Node71:0.003427025623446663)Node69:0.005196717747033812)Node63:0.002944494358330842)Node3:0.00331347915466592,drosophila_grimshawi:0.008468230706322343)Node2:0.00648734606072326,((drosophila_albomicans:0.00102854703979765,drosophila_sulfurigaster:0.0006766773371540036)Node76:0.001026911199753324,drosophila_nasuta:0)Node75:0.02085323769559859)
+**Combined tree** 
+(drosophila_innubila:0.09212311882695963,((((((((drosophila_subobscura:0.002118921711713149,drosophila_guanche:0.002035557395275848)Node9:0.0302198417501058,drosophila_obscura:0.0150692044437903)Node8:0.002473914953079942,((drosophila_pseudoobscura:0,drosophila_persimilis:0)Node14:0.004732211657919241,drosophila_miranda:0.005893793328834578)Node13:0.01927664827006577)Node7:0.03311553338522132,((((((drosophila_eugracilis:0.05108077846550717,((((drosophila_santomea:0.01016290567812551,drosophila_yakuba:0)Node28:0.002590439144272071,drosophila_teissieri:0.01205990442469169)Node27:0.0105376582678019,((drosophila_mauritiana:0.002009488250078898,drosophila_simulans:0.002013661818550003,drosophila_sechellia:0.004334526220831973)Node33:0.001647084067884292,drosophila_melanogaster:0.0138170068445029)Node32:0.01409567728897998)Node26:0.002742804944509233,drosophila_erecta:0.01286253528882389)Node25:0.03155337133798754)Node23:0.01158306523354009,((drosophila_biarmipes:0.02266381920336334,(drosophila_subpulchrella:0.01469691249747236,drosophila_suzukii:0.008307135245166788)Node43:0.01699564070858372)Node41:0,drosophila_takahashii:0.03867461848719051)Node40:0.009689278602744893)Node22:0.007995697666069496,drosophila_ficusphila:0.03974681260549302)Node21:0.006281551693668167,((drosophila_gunungcola:0.01414249746062279,drosophila_elegans:0.008279533862288734)Node49:0.01252606743552819,drosophila_rhopaloa:0.03822466941031182)Node48:0.02376583408507908)Node20:0.0391162015558933,(drosophila_serrata:0.02422166618199769,drosophila_kikkawai:0.05426466855672666)Node53:0.04498661238646162)Node19:0.03695563097879851,(drosophila_ananassae:0.03729407779358902,drosophila_bipectinata:0.02486179703446554)Node56:0.05999594469420253)Node18:0.05328110498577675)Node6:0.06143488010597955,(drosophila_willistoni:0.03086889458460685,drosophila_tropicalis:0.02331844419308397)Node59:0.1276357223479463)Node5:0.08679845387406328,drosophila_busckii:0.09186886589943201)Node4:0.01597404891497689,((drosophila_hydei:0.04480286038860853,(drosophila_mojavensis:0.008582884083114256,drosophila_navojoa:0.01692693680995989)Node66:0.03911326315588161)Node64:0.04409336837433833,(drosophila_montana:0.005458798222556439,(drosophila_virilis:0.009954326995871557,drosophila_novamexicana:0.004148963845000658)Node71:0.01997601263298271)Node69:0.03029148619565566)Node63:0.0171633547462674)Node3:0.01931415423330329,drosophila_grimshawi:0.0493610209422293)Node2:0.03781451354694116,((drosophila_albomicans:0.005995364761804953,drosophila_sulfurigaster:0.003944328557965871)Node76:0.005985829507336077,drosophila_nasuta:0)Node75:0.1215527940018486)
+
+### Writing detailed analysis report to `/data/Downloads/fas1_dros_run/out/fas1dros_FAS1-4.MG94.json'

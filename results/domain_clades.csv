@@ -1,0 +1,5 @@
+domain_position,n_chordate_tips,smallest_clade_size,tree_size,monophyletic,support_shalrt_ufboot
+D1,4,4,194,True,99.7/100
+D2,4,4,194,True,99.1/100
+D3,4,4,194,True,97.9/100
+D4,4,167,194,False,88.8/58

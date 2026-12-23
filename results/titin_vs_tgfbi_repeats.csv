@@ -1,0 +1,7 @@
+set,n,median,max
+titin adjacent,161,0.297,0.533
+titin non-adjacent,400,0.23,0.556
+TGFBI_human adjacent,3,0.244,0.268
+TGFBI_human non-adjacent,3,0.263,0.341
+POSTN_human adjacent,3,0.239,0.25
+POSTN_human non-adjacent,3,0.231,0.292

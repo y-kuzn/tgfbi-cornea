@@ -1,0 +1,10 @@
+test,p
+"predicted solubility against deposit class, whole protein",0.0009995
+"likelihood ratio, accessibility added to solubility (whole protein)",0.0002531
+"likelihood ratio, solubility added to accessibility (whole protein)",0.4768
+"predicted solubility against deposit class, substituted position",0.0004888
+"likelihood ratio, accessibility added to solubility (substituted position)",0.001662
+"likelihood ratio, solubility added to accessibility (substituted position)",0.592
+"predicted solubility against deposit class, seven-residue window",0.0004402
+"likelihood ratio, accessibility added to solubility (seven-residue window)",0.002297
+"likelihood ratio, solubility added to accessibility (seven-residue window)",0.5398

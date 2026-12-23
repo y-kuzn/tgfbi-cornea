@@ -1,0 +1,16 @@
+quantity,value
+seed,42
+resamples,20000
+AUC AlphaMissense,0.86764706
+AUC burial,0.89558824
+difference burial minus AlphaMissense,0.02794118
+bootstrap mean difference,0.02887184
+95pct CI lower,-0.13823529
+95pct CI upper,0.18823529
+fraction below zero,0.3491
+fraction equal to zero,0.0112
+fraction above zero,0.6397
+LR accessibility added to AlphaMissense,8.65
+p accessibility added,0.003265
+LR AlphaMissense added to accessibility,2.6
+p AlphaMissense added,0.1069

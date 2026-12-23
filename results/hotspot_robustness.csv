@@ -1,0 +1,39 @@
+check,dropped,n_am,n_gr,odds_ratio,p_fisher
+all variants,,34,10,23.02,0.0005271
+drop position,113,34,9,inf,8.622e-05
+drop position,123,34,9,20.48,0.001164
+drop position,124,34,7,15.42,0.006074
+drop position,496,33,10,25.65,0.0003398
+drop position,501,33,10,25.65,0.0003398
+drop position,505,33,10,22.1,0.0006568
+drop position,516,34,9,20.48,0.001164
+drop position,518,32,10,21.19,0.0008228
+drop position,522,33,10,22.1,0.0006568
+drop position,527,33,10,22.1,0.0006568
+drop position,538,32,10,21.19,0.0008228
+drop position,539,33,10,22.1,0.0006568
+drop position,540,33,10,22.1,0.0006568
+drop position,542,33,10,22.1,0.0006568
+drop position,544,33,10,22.1,0.0006568
+drop position,546,33,10,22.1,0.0006568
+drop position,547,33,9,22.83,0.0007761
+drop position,548,33,10,25.65,0.0003398
+drop position,555,34,8,17.95,0.002629
+drop position,558,32,10,21.19,0.0008228
+drop position,559,34,9,20.48,0.001164
+drop position,565,33,10,25.65,0.0003398
+drop position,569,32,10,21.19,0.0008228
+drop position,572,33,10,22.1,0.0006568
+drop position,594,33,10,25.65,0.0003398
+drop position,613,33,10,25.65,0.0003398
+drop position,620,32,10,21.19,0.0008228
+drop position,621,33,10,25.65,0.0003398
+drop position,622,32,10,21.19,0.0008228
+drop position,624,33,10,22.1,0.0006568
+drop position,625,33,10,22.1,0.0006568
+drop position,626,32,10,21.19,0.0008228
+drop position,631,33,10,25.65,0.0003398
+drop region,R124 (FAS1-1),34,7,15.42,0.006074
+drop region,548-561 (FAS1-4),31,7,15.82,0.005983
+drop region,615-632 (motif and integrin site),24,10,19.75,0.001965
+bootstrap over positions,6358 draws,,,15.78,

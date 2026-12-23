@@ -1,0 +1,1253 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond",
+   "contact":"spond@temple.edu",
+   "info":"Fit an MG94xREV model with several selectable options frequency estimator and 
+\nreport the fit results including dN/dS ratios, and synonymous and non-synonymous branch lengths. v0.2 adds LRT test for dN/dS != 1. 
+\nv0.3 adds LRT test support for dN/dS != 1 for local models. v0.4 adds the lineage option",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "version":"0.4"
+  },
+ "branch attributes":{
+   "0":{
+     "Anolis_carolinensis":{
+       "Nucleotide GTR":0.1006107358958144,
+       "Standard MG94":0.09632280469852673,
+       "dN":0.02583122638470448,
+       "dS":0.3216463538185466,
+       "nonsynonymous":0.01967574700325635,
+       "original name":"Anolis_carolinensis",
+       "synonymous":0.07664705769527036
+      },
+     "Aquila_chrysaetos_chrysaetos":{
+       "Nucleotide GTR":0.02783484090919927,
+       "Standard MG94":0.02801487144701141,
+       "dN":0.007512846918765167,
+       "dS":0.09354878402709507,
+       "nonsynonymous":0.005722565125105598,
+       "original name":"Aquila_chrysaetos_chrysaetos",
+       "synonymous":0.02229230632190582
+      },
+     "Balaenoptera_musculus":{
+       "Nucleotide GTR":0.007523195179346603,
+       "Standard MG94":0.008666022904257461,
+       "dN":0.002323997937928949,
+       "dS":0.0289380555101824,
+       "nonsynonymous":0.001770198394059043,
+       "original name":"Balaenoptera_musculus",
+       "synonymous":0.00689582451019842
+      },
+     "Bison_bison_bison":{
+       "Nucleotide GTR":0.005107748979491755,
+       "Standard MG94":0.005239002957719517,
+       "dN":0.00140496190756226,
+       "dS":0.01749436391796467,
+       "nonsynonymous":0.001070165025489312,
+       "original name":"Bison_bison_bison",
+       "synonymous":0.004168837932230204
+      },
+     "Bos_grunniens":{
+       "Nucleotide GTR":1e-06,
+       "Standard MG94":0,
+       "dN":1.312846032246166e-10,
+       "dS":4.196460549044589e-10,
+       "nonsynonymous":1e-10,
+       "original name":"Bos_grunniens",
+       "synonymous":1e-10
+      },
+     "Callithrix_jacchus":{
+       "Nucleotide GTR":0.01160884428908156,
+       "Standard MG94":0.01190737948703264,
+       "dN":0.003193243968972917,
+       "dS":0.0397617698895387,
+       "nonsynonymous":0.002432306523796666,
+       "original name":"Callithrix_jacchus",
+       "synonymous":0.009475072963235956
+      },
+     "Callorhinchus_milii":{
+       "Nucleotide GTR":0.3048298770889069,
+       "Standard MG94":0.4843932040612604,
+       "dN":0.1299014345821907,
+       "dS":1.617512160162117,
+       "nonsynonymous":0.09894643499050731,
+       "original name":"Callorhinchus_milii",
+       "synonymous":0.3854467690707535
+      },
+     "Canis_lupus_dingo":{
+       "Nucleotide GTR":0.02859978019601296,
+       "Standard MG94":0.02935552423484811,
+       "dN":0.007872374507006433,
+       "dS":0.09802556480911204,
+       "nonsynonymous":0.005996418706874166,
+       "original name":"Canis_lupus_dingo",
+       "synonymous":0.02335910552797394
+      },
+     "Capra_hircus":{
+       "Nucleotide GTR":0.002795566391862537,
+       "Standard MG94":0.003084661720786217,
+       "dN":0.000827224617049382,
+       "dS":0.01030047036483053,
+       "nonsynonymous":0.000630100252985548,
+       "original name":"Capra_hircus",
+       "synonymous":0.002454561467800679
+      },
+     "Catagonus_wagneri":{
+       "Nucleotide GTR":0.01413387736972524,
+       "Standard MG94":0.01455588298981258,
+       "dN":0.003903502497834443,
+       "dS":0.0486057969858329,
+       "nonsynonymous":0.002973313246151103,
+       "original name":"Catagonus_wagneri",
+       "synonymous":0.01158256974366148
+      },
+     "Cavia_porcellus":{
+       "Nucleotide GTR":0.05713115359475429,
+       "Standard MG94":0.05909355623549514,
+       "dN":0.01584732747114131,
+       "dS":0.1973284203757097,
+       "nonsynonymous":0.01207097182906354,
+       "original name":"Cavia_porcellus",
+       "synonymous":0.04702258440643164
+      },
+     "Cebus_imitator":{
+       "Nucleotide GTR":0.009034186954433658,
+       "Standard MG94":0.009670971908211534,
+       "dN":0.002593498658007317,
+       "dS":0.0322938359394077,
+       "nonsynonymous":0.001975478155324936,
+       "original name":"Cebus_imitator",
+       "synonymous":0.007695493752886598
+      },
+     "Chelonoidis_abingdonii":{
+       "Nucleotide GTR":0.01110989915216687,
+       "Standard MG94":0.01116776168111725,
+       "dN":0.002994898052421224,
+       "dS":0.0372919978429655,
+       "nonsynonymous":0.002281225656977622,
+       "original name":"Chelonoidis_abingdonii",
+       "synonymous":0.008886536024139626
+      },
+     "Chinchilla_lanigera":{
+       "Nucleotide GTR":0.04924296129650708,
+       "Standard MG94":0.05692745600375793,
+       "dN":0.01526643672950345,
+       "dS":0.1900952605468988,
+       "nonsynonymous":0.01162850506040217,
+       "original name":"Chinchilla_lanigera",
+       "synonymous":0.04529895094335579
+      },
+     "Chrysemys_picta_bellii":{
+       "Nucleotide GTR":0.02774858150598736,
+       "Standard MG94":0.02821397479528798,
+       "dN":0.007566241166154273,
+       "dS":0.09421364076799525,
+       "nonsynonymous":0.005763235733903305,
+       "original name":"Chrysemys_picta_bellii",
+       "synonymous":0.0224507390613847
+      },
+     "Coturnix_japonica":{
+       "Nucleotide GTR":0.004029200983138984,
+       "Standard MG94":0.006599767158967752,
+       "dN":0.001769882844495718,
+       "dS":0.0220383018266269,
+       "nonsynonymous":0.001348126742225516,
+       "original name":"Coturnix_japonica",
+       "synonymous":0.005251640416742241
+      },
+     "Delphinapterus_leucas":{
+       "Nucleotide GTR":0.002554399380093554,
+       "Standard MG94":0.002670360072049172,
+       "dN":0.0007161198821573866,
+       "dS":0.008917011742395667,
+       "nonsynonymous":0.000545471338274274,
+       "original name":"Delphinapterus_leucas",
+       "synonymous":0.002124888733774897
+      },
+     "Equus_asinus":{
+       "Nucleotide GTR":0.002553831932603223,
+       "Standard MG94":0.002661467468323226,
+       "dN":0.0007137351212410772,
+       "dS":0.008887317075869334,
+       "nonsynonymous":0.0005436548564799623,
+       "original name":"Equus_asinus",
+       "synonymous":0.002117812611843263
+      },
+     "Equus_caballus":{
+       "Nucleotide GTR":1e-06,
+       "Standard MG94":0,
+       "dN":1.312846032246166e-10,
+       "dS":4.196460549044589e-10,
+       "nonsynonymous":1e-10,
+       "original name":"Equus_caballus",
+       "synonymous":1e-10
+      },
+     "Erpetoichthys_calabaricus":{
+       "Nucleotide GTR":0.2924451234957217,
+       "Standard MG94":0.3932617126110905,
+       "dN":0.1054623809874283,
+       "dS":1.313200922187526,
+       "nonsynonymous":0.08033111149141482,
+       "original name":"Erpetoichthys_calabaricus",
+       "synonymous":0.3129306011196752
+      },
+     "Ficedula_albicollis":{
+       "Nucleotide GTR":0.02813105533203805,
+       "Standard MG94":0.02542449940801031,
+       "dN":0.006818177709646211,
+       "dS":0.08489887267966356,
+       "nonsynonymous":0.005193432849075912,
+       "original name":"Ficedula_albicollis",
+       "synonymous":0.02023106655893442
+      },
+     "Gallus_gallus":{
+       "Nucleotide GTR":0.01930783227035441,
+       "Standard MG94":0.01641530271183261,
+       "dN":0.004402149645143043,
+       "dS":0.05481487255913987,
+       "nonsynonymous":0.003353134744682396,
+       "original name":"Gallus_gallus",
+       "synonymous":0.01306216796715022
+      },
+     "Gopherus_evgoodei":{
+       "Nucleotide GTR":0.0139790405870545,
+       "Standard MG94":0.01075984634919206,
+       "dN":0.002885505958641048,
+       "dS":0.03592986475733677,
+       "nonsynonymous":0.00219790126775506,
+       "original name":"Gopherus_evgoodei",
+       "synonymous":0.008561945081437008
+      },
+     "Homo_sapiens":{
+       "Nucleotide GTR":0.01020081933546208,
+       "Standard MG94":0.0103240084365555,
+       "dN":0.002768625767874295,
+       "dS":0.03447449106993018,
+       "nonsynonymous":0.002108873165528342,
+       "original name":"Homo_sapiens",
+       "synonymous":0.008215135271027152
+      },
+     "Ictidomys_tridecemlineatus":{
+       "Nucleotide GTR":0.01040335940393454,
+       "Standard MG94":0.01056685115141674,
+       "dN":0.00283374975552281,
+       "dS":0.03528540468515336,
+       "nonsynonymous":0.002158478363738138,
+       "original name":"Ictidomys_tridecemlineatus",
+       "synonymous":0.008408372787678611
+      },
+     "Jaculus_jaculus":{
+       "Nucleotide GTR":0.05222880868695103,
+       "Standard MG94":0.06391315173314217,
+       "dN":0.01713981540037126,
+       "dS":0.2134222760680382,
+       "nonsynonymous":0.01305546498171345,
+       "original name":"Jaculus_jaculus",
+       "synonymous":0.05085768675142868
+      },
+     "Loxodonta_africana":{
+       "Nucleotide GTR":0.0598976954487255,
+       "Standard MG94":0.06764396301528605,
+       "dN":0.01814032022505219,
+       "dS":0.2258804042282646,
+       "nonsynonymous":0.01381755345218637,
+       "original name":"Loxodonta_africana",
+       "synonymous":0.05382640956309975
+      },
+     "Macaca_mulatta":{
+       "Nucleotide GTR":0.007648611258294734,
+       "Standard MG94":0.007852070298908944,
+       "dN":0.002105717395943243,
+       "dS":0.02622006065412664,
+       "nonsynonymous":0.001603933244434264,
+       "original name":"Macaca_mulatta",
+       "synonymous":0.006248137054474675
+      },
+     "Marmota_marmota_marmota":{
+       "Nucleotide GTR":0.007511887250546154,
+       "Standard MG94":0.00721632357081863,
+       "dN":0.001935226952812622,
+       "dS":0.02409714056596765,
+       "nonsynonymous":0.001474070001568742,
+       "original name":"Marmota_marmota_marmota",
+       "synonymous":0.00574225356924989
+      },
+     "Mesocricetus_auratus":{
+       "Nucleotide GTR":0.0509979548424196,
+       "Standard MG94":0.05737108656255056,
+       "dN":0.01538540670168407,
+       "dS":0.191576655862626,
+       "nonsynonymous":0.01171912495737293,
+       "original name":"Mesocricetus_auratus",
+       "synonymous":0.04565196160517757
+      },
+     "Microcebus_murinus":{
+       "Nucleotide GTR":0.04175751607087994,
+       "Standard MG94":0.05793925917360977,
+       "dN":0.01553777555543367,
+       "dS":0.19347392878007,
+       "nonsynonymous":0.01183518491414403,
+       "original name":"Microcebus_murinus",
+       "synonymous":0.04610407425946571
+      },
+     "Monodelphis_domestica":{
+       "Nucleotide GTR":0.04832349927229748,
+       "Standard MG94":0.04512903528169167,
+       "dN":0.0121024126169628,
+       "dS":0.1506973316976792,
+       "nonsynonymous":0.009218455416479128,
+       "original name":"Monodelphis_domestica",
+       "synonymous":0.03591057986521248
+      },
+     "Monodon_monoceros":{
+       "Nucleotide GTR":0.002544004090796595,
+       "Standard MG94":0.002658116019788283,
+       "dN":0.0007128363514627906,
+       "dS":0.008876125736449256,
+       "nonsynonymous":0.0005429702599955224,
+       "original name":"Monodon_monoceros",
+       "synonymous":0.002115145759792759
+      },
+     "Moschus_moschiferus":{
+       "Nucleotide GTR":0.01063342446672217,
+       "Standard MG94":0.0121494912484135,
+       "dN":0.003258171934247627,
+       "dS":0.04057024266510292,
+       "nonsynonymous":0.002481762410991316,
+       "original name":"Moschus_moschiferus",
+       "synonymous":0.009667728837422186
+      },
+     "Mus_caroli":{
+       "Nucleotide GTR":0.01563532017943615,
+       "Standard MG94":0.01714880365478774,
+       "dN":0.004598855180972992,
+       "dS":0.05726421884387881,
+       "nonsynonymous":0.003502966127036808,
+       "original name":"Mus_caroli",
+       "synonymous":0.0136458375277509
+      },
+     "Mus_musculus":{
+       "Nucleotide GTR":0.01577962177223543,
+       "Standard MG94":0.01469524342759136,
+       "dN":0.003940875278128805,
+       "dS":0.0490711569472501,
+       "nonsynonymous":0.003001780240281725,
+       "original name":"Mus_musculus",
+       "synonymous":0.01169346318730964
+      },
+     "Mustela_putorius_furo":{
+       "Nucleotide GTR":0.04237219537571416,
+       "Standard MG94":0.04724589206080373,
+       "dN":0.01267009756816808,
+       "dS":0.1577660551083866,
+       "nonsynonymous":0.009650863282490667,
+       "original name":"Mustela_putorius_furo",
+       "synonymous":0.03759502877831303
+      },
+     "Myotis_lucifugus":{
+       "Nucleotide GTR":0.02817390871291433,
+       "Standard MG94":0.02759941489894361,
+       "dN":0.007401432470444907,
+       "dS":0.09216146890193555,
+       "nonsynonymous":0.005637700300454652,
+       "original name":"Myotis_lucifugus",
+       "synonymous":0.02196171459848896
+      },
+     "Naja_naja":{
+       "Nucleotide GTR":0.007781140558061742,
+       "Standard MG94":0.004615399099617325,
+       "dN":0.001237727860719158,
+       "dS":0.01541199196239789,
+       "nonsynonymous":0.0009427821925176658,
+       "original name":"Naja_naja",
+       "synonymous":0.003672616907099663
+      },
+     "Nannospalax_galili":{
+       "Nucleotide GTR":0.03936827733645297,
+       "Standard MG94":0.03882496317316986,
+       "dN":0.01041182735742438,
+       "dS":0.1296464308828462,
+       "nonsynonymous":0.007930729957427411,
+       "original name":"Nannospalax_galili",
+       "synonymous":0.03089423321574246
+      },
+     "Node101":{
+       "Nucleotide GTR":0.09803410382301804,
+       "Standard MG94":0.1004063904546391,
+       "dN":0.02692633598473782,
+       "dS":0.3352824857093258,
+       "nonsynonymous":0.02050989630419128,
+       "synonymous":0.07989649415044776
+      },
+     "Node102":{
+       "Nucleotide GTR":0.008570966104914621,
+       "Standard MG94":0.005207033119396634,
+       "dN":0.001396388443222375,
+       "dS":0.01738760849321444,
+       "nonsynonymous":0.001063634583891971,
+       "synonymous":0.004143398535504663
+      },
+     "Node104":{
+       "Nucleotide GTR":0.02256282243696579,
+       "Standard MG94":0.02085065702625001,
+       "dN":0.005591594260576304,
+       "dS":0.06962564917212119,
+       "nonsynonymous":0.004259139398859721,
+       "synonymous":0.01659151762739028
+      },
+     "Node109":{
+       "Nucleotide GTR":0.0639456170621841,
+       "Standard MG94":0.1417946817168479,
+       "dN":0.0380255800798027,
+       "dS":0.4734885213094627,
+       "nonsynonymous":0.02896423430152295,
+       "synonymous":0.1128304474153253
+      },
+     "Node112":{
+       "Nucleotide GTR":0.06372664177753265,
+       "Standard MG94":0.05569531633331581,
+       "dN":0.01493600948681277,
+       "dS":0.1859808326745655,
+       "nonsynonymous":0.01137681732659736,
+       "synonymous":0.04431849900671838
+      },
+     "Node113":{
+       "Nucleotide GTR":0.009685888895738235,
+       "Standard MG94":0.005993385530820734,
+       "dN":0.001607267343823623,
+       "dS":0.02001343927900396,
+       "nonsynonymous":0.001224261874085667,
+       "synonymous":0.004769123656735062
+      },
+     "Node117":{
+       "Nucleotide GTR":0.02092986083226575,
+       "Standard MG94":0.0165802615095392,
+       "dN":0.004446387227936076,
+       "dS":0.05536571195775038,
+       "nonsynonymous":0.003386830685947759,
+       "synonymous":0.01319343082359145
+      },
+     "Node118":{
+       "Nucleotide GTR":0.1226272277911292,
+       "Standard MG94":0.1244561831088623,
+       "dN":0.03337585373394382,
+       "dS":0.4155908627497773,
+       "nonsynonymous":0.02542251940758097,
+       "synonymous":0.09903366370128157
+      },
+     "Node12":{
+       "Nucleotide GTR":0.03649156488460812,
+       "Standard MG94":0.04578336416688964,
+       "dN":0.01227788630272706,
+       "dS":0.1528823023365722,
+       "nonsynonymous":0.009352114414910224,
+       "synonymous":0.03643124975197944
+      },
+     "Node15":{
+       "Nucleotide GTR":0.04784139001353212,
+       "Standard MG94":0.06352323472756932,
+       "dN":0.01703524998127125,
+       "dS":0.2121202439736983,
+       "nonsynonymous":0.01297581708962887,
+       "synonymous":0.05054741763794057
+      },
+     "Node16":{
+       "Nucleotide GTR":0.0380522217598341,
+       "Standard MG94":0.050586708916123,
+       "dN":0.01356601621141858,
+       "dS":0.1689218926450131,
+       "nonsynonymous":0.01033328804613006,
+       "synonymous":0.04025342086999285
+      },
+     "Node17":{
+       "Nucleotide GTR":0.02497803260107971,
+       "Standard MG94":0.02335734296747375,
+       "dN":0.006263821073590784,
+       "dS":0.07799611134550073,
+       "nonsynonymous":0.00477117721327453,
+       "synonymous":0.01858616575419925
+      },
+     "Node18":{
+       "Nucleotide GTR":0.0776549575679127,
+       "Standard MG94":0.0968726927070538,
+       "dN":0.02597869179208077,
+       "dS":0.3234825697956956,
+       "nonsynonymous":0.01978807198558805,
+       "synonymous":0.07708462072146563
+      },
+     "Node19":{
+       "Nucleotide GTR":0.0081824729397342,
+       "Standard MG94":0.01309695267559569,
+       "dN":0.003512256008033872,
+       "dS":0.04373405744801621,
+       "nonsynonymous":0.002675299251980605,
+       "synonymous":0.01042165342361509
+      },
+     "Node2":{
+       "Nucleotide GTR":0.09869613522679499,
+       "Standard MG94":0.09953634242862032,
+       "dN":0.02669301213587363,
+       "dS":0.3323771739704099,
+       "nonsynonymous":0.02033217260839354,
+       "synonymous":0.07920416982022681
+      },
+     "Node20":{
+       "Nucleotide GTR":0.01760229745856646,
+       "Standard MG94":0.01745919629512916,
+       "dN":0.004682094270468988,
+       "dS":0.05830069884807308,
+       "nonsynonymous":0.003566369669761145,
+       "synonymous":0.013892826625368
+      },
+     "Node21":{
+       "Nucleotide GTR":0.02360372528969047,
+       "Standard MG94":0.0203134768673226,
+       "dN":0.005447536762063297,
+       "dS":0.06783186793824371,
+       "nonsynonymous":0.004149410234148352,
+       "synonymous":0.01616406663317424
+      },
+     "Node22":{
+       "Nucleotide GTR":0.00463859303468392,
+       "Standard MG94":0.007045919888924679,
+       "dN":0.001889529196216279,
+       "dS":0.02352811931362773,
+       "nonsynonymous":0.001439261840159168,
+       "synonymous":0.005606658048765499
+      },
+     "Node23":{
+       "Nucleotide GTR":0.01936950935065484,
+       "Standard MG94":0.02681194736589569,
+       "dN":0.007190254523743405,
+       "dS":0.08953191444130619,
+       "nonsynonymous":0.005476845225667097,
+       "synonymous":0.02133510214022862
+      },
+     "Node24":{
+       "Nucleotide GTR":0.003380258485020509,
+       "Standard MG94":0.003030920333230067,
+       "dN":0.0008128125995366426,
+       "dS":0.01012101419751179,
+       "nonsynonymous":0.0006191225624119766,
+       "synonymous":0.002411797770818089
+      },
+     "Node25":{
+       "Nucleotide GTR":0.005544844542455511,
+       "Standard MG94":0.00733623761470838,
+       "dN":0.001967384725046476,
+       "dS":0.02449756407013665,
+       "nonsynonymous":0.001498564703494172,
+       "synonymous":0.005837672911214196
+      },
+     "Node27":{
+       "Nucleotide GTR":0.01315231854995598,
+       "Standard MG94":0.0136667190748972,
+       "dN":0.003665052273599639,
+       "dS":0.04563665242993392,
+       "nonsynonymous":0.002791684770017587,
+       "synonymous":0.01087503430487963
+      },
+     "Node3":{
+       "Nucleotide GTR":0.06419158603613312,
+       "Standard MG94":0.04189319862294354,
+       "dN":0.01123464688342072,
+       "dS":0.1398920497491706,
+       "nonsynonymous":0.008557474835186284,
+       "synonymous":0.03333572378775725
+      },
+     "Node32":{
+       "Nucleotide GTR":0.03626675327392166,
+       "Standard MG94":0.04042869486813131,
+       "dN":0.01084190574439133,
+       "dS":0.1350016990750677,
+       "nonsynonymous":0.00825832236080401,
+       "synonymous":0.0321703725073273
+      },
+     "Node33":{
+       "Nucleotide GTR":0.002443284373561747,
+       "Standard MG94":0.001703503461470339,
+       "dN":0.0004568345336090606,
+       "dS":0.005688431507098635,
+       "nonsynonymous":0.000347972665787363,
+       "synonymous":0.001355530795682977
+      },
+     "Node34":{
+       "Nucleotide GTR":0.01003728250165451,
+       "Standard MG94":0.01030926954079192,
+       "dN":0.002764673186195213,
+       "dS":0.03442527414672596,
+       "nonsynonymous":0.002105862468476289,
+       "synonymous":0.008203407072315641
+      },
+     "Node39":{
+       "Nucleotide GTR":0.01448825742342272,
+       "Standard MG94":0.0172165928319141,
+       "dN":0.004617034443778569,
+       "dS":0.05749058415497313,
+       "nonsynonymous":0.003516813343206152,
+       "synonymous":0.01369977948870794
+      },
+     "Node4":{
+       "Nucleotide GTR":0.07701573284872859,
+       "Standard MG94":0.1138884828275654,
+       "dN":0.03054187626426513,
+       "dS":0.3803026226038959,
+       "nonsynonymous":0.0232638675930723,
+       "synonymous":0.09062461523449318
+      },
+     "Node43":{
+       "Nucleotide GTR":0.014931579993361,
+       "Standard MG94":0.017448093084369,
+       "dN":0.004679116683264797,
+       "dS":0.05826362240217994,
+       "nonsynonymous":0.00356410162984553,
+       "synonymous":0.01388399145452347
+      },
+     "Node44":{
+       "Nucleotide GTR":0.01149086601030661,
+       "Standard MG94":0.01132188892086979,
+       "dN":0.003036230898101525,
+       "dS":0.0378066679135234,
+       "nonsynonymous":0.002312709048529322,
+       "synonymous":0.009009179872340482
+      },
+     "Node45":{
+       "Nucleotide GTR":0.01105941842030488,
+       "Standard MG94":0.01547966715180385,
+       "dN":0.004151236955875673,
+       "dS":0.05169054735569374,
+       "nonsynonymous":0.003162013559787561,
+       "synonymous":0.01231765359201629
+      },
+     "Node47":{
+       "Nucleotide GTR":0.02108073297922385,
+       "Standard MG94":0.02562025760507927,
+       "dN":0.006870674876033509,
+       "dS":0.08555255910952185,
+       "nonsynonymous":0.005233420147736883,
+       "synonymous":0.02038683745734239
+      },
+     "Node5":{
+       "Nucleotide GTR":0.006266553068879696,
+       "Standard MG94":0,
+       "dN":1.312846032246166e-10,
+       "dS":4.196460549044589e-10,
+       "nonsynonymous":1e-10,
+       "synonymous":1e-10
+      },
+     "Node50":{
+       "Nucleotide GTR":0.02193363513949426,
+       "Standard MG94":0.02227992726762671,
+       "dN":0.005974886703995865,
+       "dS":0.0743983461798446,
+       "nonsynonymous":0.004551094764534841,
+       "synonymous":0.0177288325030919
+      },
+     "Node53":{
+       "Nucleotide GTR":0.05624397012783203,
+       "Standard MG94":0.06863624941287198,
+       "dN":0.01840642516930425,
+       "dS":0.2291939009928801,
+       "nonsynonymous":0.01402024663761405,
+       "synonymous":0.05461600277525803
+      },
+     "Node56":{
+       "Nucleotide GTR":0.009927596138364879,
+       "Standard MG94":0.01045981092689302,
+       "dN":0.002805044400850088,
+       "dS":0.03492797013953635,
+       "nonsynonymous":0.002136613381883708,
+       "synonymous":0.008323197545009311
+      },
+     "Node59":{
+       "Nucleotide GTR":0.02030448172834865,
+       "Standard MG94":0.03095225063569182,
+       "dN":0.008300574259533582,
+       "dS":0.1033574405418071,
+       "nonsynonymous":0.006322580146989529,
+       "synonymous":0.02462967048870232
+      },
+     "Node6":{
+       "Nucleotide GTR":0.01184131906092312,
+       "Standard MG94":0.007716161728552434,
+       "dN":0.002069270315114482,
+       "dS":0.02576622735634553,
+       "nonsynonymous":0.001576171359237107,
+       "synonymous":0.006139990369315336
+      },
+     "Node62":{
+       "Nucleotide GTR":0.03609102776209772,
+       "Standard MG94":0.04236457807597818,
+       "dN":0.01136105837447464,
+       "dS":0.141466105683361,
+       "nonsynonymous":0.00865376296642863,
+       "synonymous":0.03371081510954956
+      },
+     "Node63":{
+       "Nucleotide GTR":0.01533193013830998,
+       "Standard MG94":0.01848984971135388,
+       "dN":0.00495848823347698,
+       "dS":0.06174231285024914,
+       "nonsynonymous":0.003776900041350193,
+       "synonymous":0.0147129496700037
+      },
+     "Node66":{
+       "Nucleotide GTR":0.01148526097637648,
+       "Standard MG94":0.0109354146864517,
+       "dN":0.00293258873908887,
+       "dS":0.03651613210806733,
+       "nonsynonymous":0.002233764407294178,
+       "synonymous":0.008701650279157511
+      },
+     "Node67":{
+       "Nucleotide GTR":0.00730173700389183,
+       "Standard MG94":0.007816072934249277,
+       "dN":0.002096063855655599,
+       "dS":0.02609985629415091,
+       "nonsynonymous":0.001596580104728211,
+       "synonymous":0.006219492829521078
+      },
+     "Node68":{
+       "Nucleotide GTR":0.01311563147337421,
+       "Standard MG94":0.01419504112684917,
+       "dN":0.003806734262311608,
+       "dS":0.04740085419071258,
+       "nonsynonymous":0.002899604499545629,
+       "synonymous":0.01129543662730354
+      },
+     "Node71":{
+       "Nucleotide GTR":0.01819256880495146,
+       "Standard MG94":0.01941993951155812,
+       "dN":0.005207913696765504,
+       "dS":0.0648481193505461,
+       "nonsynonymous":0.003966888400352032,
+       "synonymous":0.01545305111120611
+      },
+     "Node75":{
+       "Nucleotide GTR":0.007861856906308648,
+       "Standard MG94":0.006616132917608513,
+       "dN":0.001774271707732519,
+       "dS":0.02209295125892644,
+       "nonsynonymous":0.001351469756660569,
+       "synonymous":0.005264663160947946
+      },
+     "Node77":{
+       "Nucleotide GTR":0.0379810745254868,
+       "Standard MG94":0.0435244542576067,
+       "dN":0.01167210646240816,
+       "dS":0.1453392273794061,
+       "nonsynonymous":0.008890689521632784,
+       "synonymous":0.03463376473597388
+      },
+     "Node79":{
+       "Nucleotide GTR":0.005717884664530418,
+       "Standard MG94":0,
+       "dN":1.312846032246166e-10,
+       "dS":4.196460549044589e-10,
+       "nonsynonymous":1e-10,
+       "synonymous":1e-10
+      },
+     "Node82":{
+       "Nucleotide GTR":0.02095265438135409,
+       "Standard MG94":0.02394602680509542,
+       "dN":0.006421690495335868,
+       "dS":0.07996187646743144,
+       "nonsynonymous":0.004891426974379404,
+       "synonymous":0.01905459983071601
+      },
+     "Node84":{
+       "Nucleotide GTR":0.01309322711558732,
+       "Standard MG94":0.0068339786981262,
+       "dN":0.001832692179303264,
+       "dS":0.02282039375001224,
+       "nonsynonymous":0.00139596886023846,
+       "synonymous":0.005438009837887735
+      },
+     "Node85":{
+       "Nucleotide GTR":0.008236678646612266,
+       "Standard MG94":0.009616188197546989,
+       "dN":0.002578807117029047,
+       "dS":0.03211089919001537,
+       "nonsynonymous":0.001964287550625363,
+       "synonymous":0.007651900646921624
+      },
+     "Node86":{
+       "Nucleotide GTR":0.009436376358155502,
+       "Standard MG94":0.008498946172055951,
+       "dN":0.002279192381169859,
+       "dS":0.02838014378939381,
+       "nonsynonymous":0.001736069824783915,
+       "synonymous":0.00676287634727202
+      },
+     "Node89":{
+       "Nucleotide GTR":0.01738973952616241,
+       "Standard MG94":0.02103006574801209,
+       "dN":0.005639706930485894,
+       "dS":0.07022474054387512,
+       "nonsynonymous":0.00429578700926326,
+       "synonymous":0.01673427873874883
+      },
+     "Node9":{
+       "Nucleotide GTR":0.03214930044405089,
+       "Standard MG94":0.03491007489674051,
+       "dN":0.009361957955720583,
+       "dS":0.1165736228010883,
+       "nonsynonymous":0.007131040293965839,
+       "synonymous":0.02777903460277464
+      },
+     "Node90":{
+       "Nucleotide GTR":0.01665910224389664,
+       "Standard MG94":0.01733481424446882,
+       "dN":0.004648738297095324,
+       "dS":0.05788535553243166,
+       "nonsynonymous":0.003540962293302389,
+       "synonymous":0.01379385195116643
+      },
+     "Node95":{
+       "Nucleotide GTR":0.0315399489187544,
+       "Standard MG94":0.03759433571503169,
+       "dN":0.01008180565004271,
+       "dS":0.1255370526721722,
+       "nonsynonymous":0.007679351121466707,
+       "synonymous":0.02991498459356501
+      },
+     "Node96":{
+       "Nucleotide GTR":0.03233964403888052,
+       "Standard MG94":0.03348223960317278,
+       "dN":0.008979050327317791,
+       "dS":0.1118057174492157,
+       "nonsynonymous":0.006839378043406517,
+       "synonymous":0.02664286155976626
+      },
+     "Nomascus_leucogenys":{
+       "Nucleotide GTR":0.003059221244654325,
+       "Standard MG94":0.002830051258344006,
+       "dN":0.0007589448310127961,
+       "dS":0.0094502612461809,
+       "nonsynonymous":0.0005780912706985962,
+       "original name":"Nomascus_leucogenys",
+       "synonymous":0.002251959987645409
+      },
+     "Octodon_degus":{
+       "Nucleotide GTR":0.04500903771967442,
+       "Standard MG94":0.05016366555089219,
+       "dN":0.01345256717957174,
+       "dS":0.1675092432069132,
+       "nonsynonymous":0.01024687347118349,
+       "original name":"Octodon_degus",
+       "synonymous":0.03991679207970873
+      },
+     "Ornithorhynchus_anatinus":{
+       "Nucleotide GTR":0.1010959345071369,
+       "Standard MG94":0.1341051795470684,
+       "dN":0.03596345915262528,
+       "dS":0.447811317003271,
+       "nonsynonymous":0.02739350865927128,
+       "original name":"Ornithorhynchus_anatinus",
+       "synonymous":0.1067116708877972
+      },
+     "Panthera_leo":{
+       "Nucleotide GTR":1e-06,
+       "Standard MG94":0,
+       "dN":1.312846032246166e-10,
+       "dS":4.196460549044589e-10,
+       "nonsynonymous":1e-10,
+       "original name":"Panthera_leo",
+       "synonymous":1e-10
+      },
+     "Panthera_pardus":{
+       "Nucleotide GTR":1e-06,
+       "Standard MG94":0,
+       "dN":1.312846032246166e-10,
+       "dS":4.196460549044589e-10,
+       "nonsynonymous":1e-10,
+       "original name":"Panthera_pardus",
+       "synonymous":1e-10
+      },
+     "Peromyscus_maniculatus_bairdii":{
+       "Nucleotide GTR":0.04262535002893107,
+       "Standard MG94":0.03982730409278645,
+       "dN":0.01068062865832406,
+       "dS":0.1329935022548527,
+       "nonsynonymous":0.008135476968346723,
+       "original name":"Peromyscus_maniculatus_bairdii",
+       "synonymous":0.03169182712443976
+      },
+     "Phascolarctos_cinereus":{
+       "Nucleotide GTR":0.00730615138612753,
+       "Standard MG94":0.006345628624882273,
+       "dN":0.00170172961715163,
+       "dS":0.0211896685968406,
+       "nonsynonymous":0.001296214160193727,
+       "original name":"Phascolarctos_cinereus",
+       "synonymous":0.005049414464688548
+      },
+     "Phocoena_sinus":{
+       "Nucleotide GTR":0.002550496869052328,
+       "Standard MG94":0.002679197115239551,
+       "dN":0.0007184897432088443,
+       "dS":0.008946520878156594,
+       "nonsynonymous":0.0005472764707827701,
+       "original name":"Phocoena_sinus",
+       "synonymous":0.00213192064445678
+      },
+     "Podarcis_muralis":{
+       "Nucleotide GTR":0.09080480172408616,
+       "Standard MG94":0.0895949880300559,
+       "dN":0.02402700405145763,
+       "dS":0.2991804620980327,
+       "nonsynonymous":0.01830146373703054,
+       "original name":"Podarcis_muralis",
+       "synonymous":0.07129352429302531
+      },
+     "Pongo_abelii":{
+       "Nucleotide GTR":1e-06,
+       "Standard MG94":0,
+       "dN":1.312846032246166e-10,
+       "dS":4.196460549044589e-10,
+       "nonsynonymous":1e-10,
+       "original name":"Pongo_abelii",
+       "synonymous":1e-10
+      },
+     "Prolemur_simus":{
+       "Nucleotide GTR":0.02224310120938891,
+       "Standard MG94":0.02029541888124601,
+       "dN":0.00544269408822447,
+       "dS":0.0677715677279558,
+       "nonsynonymous":0.004145721550388123,
+       "original name":"Prolemur_simus",
+       "synonymous":0.01614969733085788
+      },
+     "Pseudonaja_textilis":{
+       "Nucleotide GTR":0.02524312872899463,
+       "Standard MG94":0.02403471022862947,
+       "dN":0.006445473041920229,
+       "dS":0.0802580129837337,
+       "nonsynonymous":0.004909542233899724,
+       "original name":"Pseudonaja_textilis",
+       "synonymous":0.01912516799472977
+      },
+     "Rattus_norvegicus":{
+       "Nucleotide GTR":0.0284798627550276,
+       "Standard MG94":0.02962994049685772,
+       "dN":0.007945965684192374,
+       "dS":0.09894191053201921,
+       "nonsynonymous":0.006052473396745173,
+       "original name":"Rattus_norvegicus",
+       "synonymous":0.02357746710011259
+      },
+     "Rhinolophus_ferrumequinum":{
+       "Nucleotide GTR":0.05524132547764442,
+       "Standard MG94":0.0699159509659799,
+       "dN":0.01874960724987848,
+       "dS":0.2334671500933539,
+       "nonsynonymous":0.01428164978173376,
+       "original name":"Rhinolophus_ferrumequinum",
+       "synonymous":0.05563430118424621
+      },
+     "Rhinopithecus_roxellana":{
+       "Nucleotide GTR":0.00508617353707678,
+       "Standard MG94":0.004857359234221687,
+       "dN":0.001302615163706237,
+       "dS":0.01621995841757452,
+       "nonsynonymous":0.000992207107087474,
+       "original name":"Rhinopithecus_roxellana",
+       "synonymous":0.003865152127134216
+      },
+     "Sarcophilus_harrisii":{
+       "Nucleotide GTR":0.09390175321676897,
+       "Standard MG94":0.09378788001667225,
+       "dN":0.02515142668898241,
+       "dS":0.313181595304973,
+       "nonsynonymous":0.01915794089421933,
+       "original name":"Sarcophilus_harrisii",
+       "synonymous":0.07462993912245289
+      },
+     "Sciurus_vulgaris":{
+       "Nucleotide GTR":0.02346763242973722,
+       "Standard MG94":0.02413510395094192,
+       "dN":0.006472395980644582,
+       "dS":0.08059325316729297,
+       "nonsynonymous":0.004930049542497282,
+       "original name":"Sciurus_vulgaris",
+       "synonymous":0.01920505440844468
+      },
+     "Strigops_habroptila":{
+       "Nucleotide GTR":0.01522134110985522,
+       "Standard MG94":0.01411881247383416,
+       "dN":0.003786291755480603,
+       "dS":0.04714630732223714,
+       "nonsynonymous":0.002884033361476963,
+       "original name":"Strigops_habroptila",
+       "synonymous":0.01123477911235719
+      },
+     "Sus_scrofa":{
+       "Nucleotide GTR":0.01799148530977735,
+       "Standard MG94":0.02044446925144824,
+       "dN":0.005482665451885118,
+       "dS":0.0682692848392972,
+       "nonsynonymous":0.004176167895716417,
+       "original name":"Sus_scrofa",
+       "synonymous":0.01626830135573182
+      },
+     "Taeniopygia_guttata":{
+       "Nucleotide GTR":0.01466905630506948,
+       "Standard MG94":0.0170161427021527,
+       "dN":0.004563279025246927,
+       "dS":0.05682123016801226,
+       "nonsynonymous":0.003475867628924888,
+       "original name":"Taeniopygia_guttata",
+       "synonymous":0.01354027507322779
+      },
+     "Ursus_americanus":{
+       "Nucleotide GTR":0.01073841825193948,
+       "Standard MG94":0.01076474478101187,
+       "dN":0.002886819588384946,
+       "dS":0.03594622186756836,
+       "nonsynonymous":0.002198901864711316,
+       "original name":"Ursus_americanus",
+       "synonymous":0.008565842916300562
+      },
+     "Vombatus_ursinus":{
+       "Nucleotide GTR":0.01798418953436674,
+       "Standard MG94":0.01648532035424755,
+       "dN":0.004420926523347573,
+       "dS":0.05504867928285617,
+       "nonsynonymous":0.003367437166857831,
+       "original name":"Vombatus_ursinus",
+       "synonymous":0.0131178831873897
+      }
+    },
+   "attributes":{
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "Standard MG94":{
+       "attribute type":"branch length",
+       "display order":1
+      },
+     "dN":{
+       "attribute type":"branch length",
+       "display order":2
+      },
+     "dS":{
+       "attribute type":"branch length",
+       "display order":2
+      },
+     "nonsynonymous":{
+       "attribute type":"branch length",
+       "display order":3
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      },
+     "synonymous":{
+       "attribute type":"branch length",
+       "display order":2
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132] 
+      ],
+     "name":"fitter.filter.default"
+    }
+  },
+ "fits":{
+   "Nucleotide GTR":{
+     "AIC-c":13810.24050184364,
+     "Equilibrium frequencies":      [
+[0.2547246660149886],
+      [0.2777370478983382],
+      [0.2660475724991854],
+      [0.2014907135874878] 
+      ],
+     "Log Likelihood":-6775.438765226112,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.3520924188952561,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.3408383960532995,
+       "Substitution rate from nucleotide C to nucleotide G":0.2830230238716094,
+       "Substitution rate from nucleotide C to nucleotide T":1.724302252837561,
+       "Substitution rate from nucleotide G to nucleotide T":0.2585065250685776
+      },
+     "display order":0,
+     "estimated parameters":129
+    },
+   "Standard MG94":{
+     "AIC-c":12469.3229752973,
+     "Confidence Intervals":{
+       "non-synonymous/synonymous rate ratio":{
+         "LB":0.07248694356742598,
+         "UB":0.09045228830936991
+        }
+      },
+     "Log Likelihood":-6099.464495538195,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.3912020929377954,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.482350930330011,
+       "Substitution rate from nucleotide C to nucleotide G":0.2074495726974933,
+       "Substitution rate from nucleotide C to nucleotide T":0.8742135064606545,
+       "Substitution rate from nucleotide G to nucleotide T":0.2591686646667575,
+       "non-synonymous/synonymous rate ratio":0.08109223116942824
+      },
+     "display order":1,
+     "estimated parameters":133
+    }
+  },
+ "input":{
+   "file name":"/work/tgfbi_FAS1-2.fasta",
+   "number of sequences":62,
+   "number of sites":133,
+   "partition count":1,
+   "trees":{
+     "0":"(Anolis_carolinensis:0.1244461265,(((((Aquila_chrysaetos_chrysaetos:0.0176974634,Strigops_habroptila:0.0398813028)Node6:0.0116803781,(Ficedula_albicollis:0.1538486374,Taeniopygia_guttata:0.06691800940000001)Node9:0.032172769)Node5:0.0117168319,(Coturnix_japonica:0.0099952437,Gallus_gallus:0.0680940726)Node12:0.0599698476)Node4:0.1278113473,(((((((((((Balaenoptera_musculus:0.0090079523,(Phocoena_sinus:0.0663354911,Delphinapterus_leucas:0.0020119449,Monodon_monoceros:0.0016196836)Node27:0.0159562882)Node25:0.0291906541,(((Bison_bison_bison:0.0031291734,Bos_grunniens:0.0020672814)Node34:0.0094995689,Capra_hircus:0.013515492)Node33:0.001150182,Moschus_moschiferus:0.0157212023)Node32:0.0363492944)Node24:0.0029441027,(Catagonus_wagneri:0.0403253218,Sus_scrofa:0.0491983921)Node39:0.0575201161)Node23:0.0258935757,(((Canis_lupus_dingo:0.0337640858,(Mustela_putorius_furo:0.0379708773,Ursus_americanus:0.0294418379)Node47:0.0180467474)Node45:0.0131858295,(Panthera_leo:0.0008149541,Panthera_pardus:0.0002331216)Node50:0.0330145006)Node44:0.024334122,(Equus_asinus:0.0004045004,Equus_caballus:0.0232972815)Node53:0.0496211923)Node43:0.0077841844,(Myotis_lucifugus:0.0405993712,Rhinolophus_ferrumequinum:0.0521136676)Node56:0.0135676701)Node22:0.0146006944,(Microcebus_murinus:0.050800568,Prolemur_simus:0.0328602061)Node59:0.0465958249)Node21:0.013003357,((Callithrix_jacchus:0.0127383795,Cebus_imitator:0.0205917113)Node63:0.0193955418,(((Homo_sapiens:0.0047266635,Pongo_abelii:0.0051669372)Node68:0.0032835234,(Macaca_mulatta:0.138864915,Rhinopithecus_roxellana:0.0083245005)Node71:0.0175685044)Node67:0.0024679979,Nomascus_leucogenys:0.0102826357)Node66:0.0102964342)Node62:0.0457772803)Node20:0.009527641,(((Ictidomys_tridecemlineatus:0.014421358,Marmota_marmota_marmota:0.0052059624)Node96:0.0267611917,Sciurus_vulgaris:0.0571567487)Node95:0.0288364585,(Cavia_porcellus:0.0456369975,(Chinchilla_lanigera:0.0278577205,Octodon_degus:0.045379869)Node79:0.0068456172)Node77:0.0411204738,(Jaculus_jaculus:0.0768977742,(((Mesocricetus_auratus:0.0375103247,Peromyscus_maniculatus_bairdii:0.0456150915)Node86:0.017513239,((Mus_caroli:0.0077144249,Mus_musculus:0.0095709838)Node90:0.0247705333,Rattus_norvegicus:0.0445446817)Node89:0.0212439886)Node85:0.0238307813,Nannospalax_galili:0.049935248)Node84:0.014421358)Node82:0.0052059624)Node75:0.0122420233)Node19:0.011989967,Loxodonta_africana:0.0541558054)Node18:0.1039220853,((Monodelphis_domestica:0.07911926599999999,(Phascolarctos_cinereus:0.0289086452,Vombatus_ursinus:0.0112095626)Node104:0.0172903399)Node102:0.0066484006,Sarcophilus_harrisii:0.0876052875)Node101:0.1048792039)Node17:0.0289483903,Ornithorhynchus_anatinus:0.2363249602)Node16:0.06844678730000001,(Callorhinchus_milii:0.6660917467,Erpetoichthys_calabaricus:0.5814864378)Node109:0.1799829996)Node15:0.0450214998)Node3:0.0550832355,((Chelonoidis_abingdonii:0.0142822473,Gopherus_evgoodei:0.0115393857)Node113:0.0058801822,Chrysemys_picta_bellii:0.027582494)Node112:0.07594241710000001)Node2:0.1166538672,((Naja_naja:0.0069390984,Pseudonaja_textilis:0.0174259805)Node118:0.1230478358,Podarcis_muralis:0.1455384506)Node117:0.0188372085)"
+    }
+  },
+ "test results":{
+   "non-synonymous/synonymous rate ratio":{
+     "LRT":1484.09912756252,
+     "p-value":0
+    }
+  },
+ "tested":{
+   "0":{
+     "Anolis_carolinensis":"test",
+     "Aquila_chrysaetos_chrysaetos":"test",
+     "Balaenoptera_musculus":"test",
+     "Bison_bison_bison":"test",
+     "Bos_grunniens":"test",
+     "Callithrix_jacchus":"test",
+     "Callorhinchus_milii":"test",
+     "Canis_lupus_dingo":"test",
+     "Capra_hircus":"test",
+     "Catagonus_wagneri":"test",
+     "Cavia_porcellus":"test",
+     "Cebus_imitator":"test",
+     "Chelonoidis_abingdonii":"test",
+     "Chinchilla_lanigera":"test",
+     "Chrysemys_picta_bellii":"test",
+     "Coturnix_japonica":"test",
+     "Delphinapterus_leucas":"test",
+     "Equus_asinus":"test",
+     "Equus_caballus":"test",
+     "Erpetoichthys_calabaricus":"test",
+     "Ficedula_albicollis":"test",
+     "Gallus_gallus":"test",
+     "Gopherus_evgoodei":"test",
+     "Homo_sapiens":"test",
+     "Ictidomys_tridecemlineatus":"test",
+     "Jaculus_jaculus":"test",
+     "Loxodonta_africana":"test",
+     "Macaca_mulatta":"test",
+     "Marmota_marmota_marmota":"test",
+     "Mesocricetus_auratus":"test",
+     "Microcebus_murinus":"test",
+     "Monodelphis_domestica":"test",
+     "Monodon_monoceros":"test",
+     "Moschus_moschiferus":"test",
+     "Mus_caroli":"test",
+     "Mus_musculus":"test",
+     "Mustela_putorius_furo":"test",
+     "Myotis_lucifugus":"test",
+     "Naja_naja":"test",
+     "Nannospalax_galili":"test",
+     "Node101":"test",
+     "Node102":"test",
+     "Node104":"test",
+     "Node109":"test",
+     "Node112":"test",
+     "Node113":"test",
+     "Node117":"test",
+     "Node118":"test",
+     "Node12":"test",
+     "Node15":"test",
+     "Node16":"test",
+     "Node17":"test",
+     "Node18":"test",
+     "Node19":"test",
+     "Node2":"test",
+     "Node20":"test",
+     "Node21":"test",
+     "Node22":"test",
+     "Node23":"test",
+     "Node24":"test",
+     "Node25":"test",
+     "Node27":"test",
+     "Node3":"test",
+     "Node32":"test",
+     "Node33":"test",
+     "Node34":"test",
+     "Node39":"test",
+     "Node4":"test",
+     "Node43":"test",
+     "Node44":"test",
+     "Node45":"test",
+     "Node47":"test",
+     "Node5":"test",
+     "Node50":"test",
+     "Node53":"test",
+     "Node56":"test",
+     "Node59":"test",
+     "Node6":"test",
+     "Node62":"test",
+     "Node63":"test",
+     "Node66":"test",
+     "Node67":"test",
+     "Node68":"test",
+     "Node71":"test",
+     "Node75":"test",
+     "Node77":"test",
+     "Node79":"test",
+     "Node82":"test",
+     "Node84":"test",
+     "Node85":"test",
+     "Node86":"test",
+     "Node89":"test",
+     "Node9":"test",
+     "Node90":"test",
+     "Node95":"test",
+     "Node96":"test",
+     "Nomascus_leucogenys":"test",
+     "Octodon_degus":"test",
+     "Ornithorhynchus_anatinus":"test",
+     "Panthera_leo":"test",
+     "Panthera_pardus":"test",
+     "Peromyscus_maniculatus_bairdii":"test",
+     "Phascolarctos_cinereus":"test",
+     "Phocoena_sinus":"test",
+     "Podarcis_muralis":"test",
+     "Pongo_abelii":"test",
+     "Prolemur_simus":"test",
+     "Pseudonaja_textilis":"test",
+     "Rattus_norvegicus":"test",
+     "Rhinolophus_ferrumequinum":"test",
+     "Rhinopithecus_roxellana":"test",
+     "Sarcophilus_harrisii":"test",
+     "Sciurus_vulgaris":"test",
+     "Strigops_habroptila":"test",
+     "Sus_scrofa":"test",
+     "Taeniopygia_guttata":"test",
+     "Ursus_americanus":"test",
+     "Vombatus_ursinus":"test"
+    }
+  },
+ "timers":{
+   "LRT":{
+     "order":2,
+     "timer":9
+    },
+   "Overall":{
+     "order":0,
+     "timer":18
+    },
+   "Standard MG94":{
+     "order":null,
+     "timer":18
+    }
+  }
+}

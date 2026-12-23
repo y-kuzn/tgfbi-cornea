@@ -1,0 +1,8 @@
+comparison,same_clade,same_localisation,Q,df,p
+TGFBI vs POSTN,True,True,41.26,3,5.773002038516073e-09
+TGFBI vs Fas1,False,False,238.24,3,2.2810249253719865e-51
+TGFBI vs Mfas,False,False,180.53,3,6.790646087104184e-39
+POSTN vs Fas1,False,False,100.85,3,1.0196285600152313e-21
+POSTN vs Mfas,False,False,60.9,3,3.775569507987502e-13
+Fas1 vs Mfas,True,True,11.9,3,0.007730060663439683
+all four tandem,False,False,314.0,9,2.788973642557829e-62

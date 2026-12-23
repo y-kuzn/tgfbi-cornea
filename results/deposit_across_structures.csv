@@ -1,0 +1,4 @@
+pdb,variant,resolution,n,median_amyloid,median_granular,p_mannwhitney,odds_ratio,or_lo,or_hi,p_fisher
+5NV6,wild type,2.93,44,0.041,0.442,1.66e-04,23.02,2.6,1137.86,0.0005
+7ASG,R555W,2.0,44,0.015,0.401,1.55e-04,10.42,1.66,118.73,0.0071
+7AS7,R124H,2.65,44,0.032,0.317,3.22e-04,10.42,1.66,118.73,0.0071

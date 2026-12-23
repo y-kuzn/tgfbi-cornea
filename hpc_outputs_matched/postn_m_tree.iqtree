@@ -1,0 +1,235 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: postn_codon_m.fasta
+Type of analysis: tree reconstruction
+Random seed number: 294367
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 62 sequences with 3222 nucleotide sites
+Number of constant sites: 1354 (= 42.0236% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1354 (= 42.0236% of all sites)
+Number of parsimony informative sites: 1438
+Number of distinct site patterns: 1839
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+G4
+
+Rate parameter R:
+
+  A-C: 1.6481
+  A-G: 3.8981
+  A-T: 1.0729
+  C-G: 1.3132
+  C-T: 6.7981
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.3264
+  pi(C) = 0.1971
+  pi(G) = 0.2215
+  pi(T) = 0.2549
+
+Rate matrix Q:
+
+  A   -0.7837    0.1742    0.4629    0.1466
+  C    0.2884    -1.373     0.156     0.929
+  G    0.6822    0.1388   -0.9576    0.1367
+  T    0.1878    0.7185    0.1188    -1.025
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5768
+
+ Category  Relative_rate  Proportion
+  1         0.04835        0.25
+  2         0.2991         0.25
+  3         0.869          0.25
+  4         2.784          0.25
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -38809.3317 (s.e. 706.6502)
+Unconstrained log-likelihood (without tree): -20478.7243
+Number of free parameters (#branches + #model parameters): 130
+Akaike information criterion (AIC) score: 77878.6634
+Corrected Akaike information criterion (AICc) score: 77889.6825
+Bayesian information criterion (BIC) score: 78668.7719
+
+Total tree length (sum of branch lengths): 4.2927
+Sum of internal branch lengths: 1.6995 (39.5892% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'anolis_carolinensis' is drawn at root
+
++----anolis_carolinensis
+|
+|                        +--aquila_chrysaetos_chrysaetos
+|                     +--|
+|                     |  |  +--coturnix_japonica
+|                     |  +--|
+|                     |     +--gallus_gallus
+|                  +--|
+|                  |  +--strigops_habroptila
+|             +----|
+|             |    |  +--ficedula_albicollis
+|             |    +--|
+|             |       +--taeniopygia_guttata
+|          +--|
+|          |  |      +--chelonoidis_abingdonii
+|          |  |   +--|
+|          |  |   |  +--gopherus_evgoodei
+|          |  +---|
+|          |      +--chrysemys_picta_bellii
+|       +--|
+|       |  |                                +--balaenoptera_musculus
+|       |  |                             +--|
+|       |  |                             |  |     +--delphinapterus_leucas
+|       |  |                             |  |  +--|
+|       |  |                             |  |  |  +--monodon_monoceros
+|       |  |                             |  +--|
+|       |  |                             |     +--phocoena_sinus
+|       |  |                          +--|
+|       |  |                          |  |        +**bison_bison_bison
+|       |  |                          |  |     +--|
+|       |  |                          |  |     |  +--bos_grunniens
+|       |  |                          |  |  +--|
+|       |  |                          |  |  |  +--capra_hircus
+|       |  |                          |  +--|
+|       |  |                          |     +--moschus_moschiferus
+|       |  |                       +--|
+|       |  |                       |  |  +--catagonus_wagneri
+|       |  |                       |  +--|
+|       |  |                       |     +--sus_scrofa
+|       |  |                    +--|
+|       |  |                    |  |        +--canis_lupus_dingo
+|       |  |                    |  |     +--|
+|       |  |                    |  |     |  |  +--mustela_putorius_furo
+|       |  |                    |  |     |  +--|
+|       |  |                    |  |     |     +--ursus_americanus
+|       |  |                    |  |  +--|
+|       |  |                    |  |  |  |  +--panthera_leo
+|       |  |                    |  |  |  +--|
+|       |  |                    |  |  |     +--panthera_pardus
+|       |  |                    |  +--|
+|       |  |                    |     |  +--myotis_lucifugus
+|       |  |                    |     +--|
+|       |  |                    |        +--rhinolophus_ferrumequinum
+|       |  |                 +**|
+|       |  |                 |  |           +--callithrix_jacchus
+|       |  |                 |  |        +--|
+|       |  |                 |  |        |  +--cebus_imitator
+|       |  |                 |  |     +--|
+|       |  |                 |  |     |  |        +--homo_sapiens
+|       |  |                 |  |     |  |     +--|
+|       |  |                 |  |     |  |     |  +--pongo_abelii
+|       |  |                 |  |     |  |  +--|
+|       |  |                 |  |     |  |  |  |  +--nomascus_leucogenys
+|       |  |                 |  |     |  |  |  +--|
+|       |  |                 |  |     |  |  |     +--rhinopithecus_roxellana
+|       |  |                 |  |     |  +--|
+|       |  |                 |  |     |     +--macaca_mulatta
+|       |  |                 |  |  +--|
+|       |  |                 |  |  |  |  +--microcebus_murinus
+|       |  |                 |  |  |  +--|
+|       |  |                 |  |  |     +--prolemur_simus
+|       |  |                 |  +--|
+|       |  |                 |     |           +-----cavia_porcellus
+|       |  |                 |     |        +--|
+|       |  |                 |     |        |  +--octodon_degus
+|       |  |                 |     |     +--|
+|       |  |                 |     |     |  +--chinchilla_lanigera
+|       |  |                 |     |  +--|
+|       |  |                 |     |  |  |  +--jaculus_jaculus
+|       |  |                 |     |  |  +--|
+|       |  |                 |     |  |     |        +--mesocricetus_auratus
+|       |  |                 |     |  |     |     +--|
+|       |  |                 |     |  |     |     |  +--peromyscus_maniculatus_bairdii
+|       |  |                 |     |  |     |  +--|
+|       |  |                 |     |  |     |  |  |     +--mus_caroli
+|       |  |                 |     |  |     |  |  |  +--|
+|       |  |                 |     |  |     |  |  |  |  +--mus_musculus
+|       |  |                 |     |  |     |  |  +--|
+|       |  |                 |     |  |     |  |     +--rattus_norvegicus
+|       |  |                 |     |  |     +--|
+|       |  |                 |     |  |        +--nannospalax_galili
+|       |  |                 |     +--|
+|       |  |                 |        |     +--ictidomys_tridecemlineatus
+|       |  |                 |        |  +--|
+|       |  |                 |        |  |  +--marmota_marmota_marmota
+|       |  |                 |        +--|
+|       |  |                 |           +--sciurus_vulgaris
+|       |  |              +--|
+|       |  |              |  |  +--equus_asinus
+|       |  |              |  +--|
+|       |  |              |     +--equus_caballus
+|       |  |          +---|
+|       |  |          |   +--loxodonta_africana
+|       |  |       +--|
+|       |  |       |  |   +--monodelphis_domestica
+|       |  |       |  +---|
+|       |  |       |      |     +--phascolarctos_cinereus
+|       |  |       |      |  +--|
+|       |  |       |      |  |  +--vombatus_ursinus
+|       |  |       |      +--|
+|       |  |       |         +--sarcophilus_harrisii
+|       |  +-------|
+|       |          +-------ornithorhynchus_anatinus
+|  +----|
+|  |    |            +---------------------------------------callorhinchus_milii
+|  |    +------------|
+|  |                 +---------------------erpetoichthys_calabaricus
++--|
+|  |    +--naja_naja
+|  +----|
+|       +--pseudonaja_textilis
+|
++----podarcis_muralis
+
+Tree in newick format:
+
+(anolis_carolinensis:0.0897308056,(((((((aquila_chrysaetos_chrysaetos:0.0255585340,(coturnix_japonica:0.0119349744,gallus_gallus:0.0117832501):0.0430049511):0.0014947267,strigops_habroptila:0.0261560742):0.0073303434,(ficedula_albicollis:0.0328631796,taeniopygia_guttata:0.0161754883):0.0292730061):0.0926517363,((chelonoidis_abingdonii:0.0205887709,gopherus_evgoodei:0.0109581914):0.0093136568,chrysemys_picta_bellii:0.0166458432):0.0760801229):0.0223503984,(((((((((balaenoptera_musculus:0.0084787625,((delphinapterus_leucas:0.0008158799,monodon_monoceros:0.0008168810):0.0004540191,phocoena_sinus:0.0028265010):0.0084710954):0.0119373775,(((bison_bison_bison:0.0000010000,bos_grunniens:0.0008198460):0.0099572992,capra_hircus:0.0119772593):0.0032491960,moschus_moschiferus:0.0110033827):0.0234012543):0.0054733581,(catagonus_wagneri:0.0139058214,sus_scrofa:0.0178142814):0.0171473455):0.0086091989,(((canis_lupus_dingo:0.0218952564,(mustela_putorius_furo:0.0203209635,ursus_americanus:0.0226866114):0.0013472192):0.0035168305,(panthera_leo:0.0008520956,panthera_pardus:0.0011996089):0.0233054521):0.0139316515,(myotis_lucifugus:0.0328626917,rhinolophus_ferrumequinum:0.0203910416):0.0082934901):0.0042961521):0.0010706837,((((callithrix_jacchus:0.0103181677,cebus_imitator:0.0086416599):0.0286680123,(((homo_sapiens:0.0058775564,pongo_abelii:0.0057578496):0.0008161129,(nomascus_leucogenys:0.0151009242,rhinopithecus_roxellana:0.0325510910):0.0195129727):0.0057910754,macaca_mulatta:0.0157084640):0.0121291379):0.0196164390,(microcebus_murinus:0.0290380800,prolemur_simus:0.0257831346):0.0136288939):0.0062948498,((((cavia_porcellus:0.1121188683,octodon_degus:0.0438568574):0.0013698917,chinchilla_lanigera:0.0346155528):0.0562601232,(jaculus_jaculus:0.0567118514,(((mesocricetus_auratus:0.0490025003,peromyscus_maniculatus_bairdii:0.0313369866):0.0165746663,((mus_caroli:0.0056945123,mus_musculus:0.0069818299):0.0185494926,rattus_norvegicus:0.0365933792):0.0106241589):0.0533444602,nannospalax_galili:0.0541772234):0.0156748201):0.0330402296):0.0039094327,((ictidomys_tridecemlineatus:0.0083426598,marmota_marmota_marmota:0.0028387724):0.0257140393,sciurus_vulgaris:0.0181678172):0.0197762505):0.0265100696):0.0039216397):0.0002222406,(equus_asinus:0.0019138349,equus_caballus:0.0013610503):0.0288214723):0.0175390398,loxodonta_africana:0.0552920762):0.0766612599,(monodelphis_domestica:0.0361818856,((phascolarctos_cinereus:0.0134071533,vombatus_ursinus:0.0149281143):0.0129027977,sarcophilus_harrisii:0.0362913338):0.0111518935):0.0785760348):0.0377094703,ornithorhynchus_anatinus:0.1410083770):0.1470400449):0.0199469760,(callorhinchus_milii:0.7069311564,erpetoichthys_calabaricus:0.4042874460):0.2347647661):0.1022604817,(naja_naja:0.0226346616,pseudonaja_textilis:0.0059480080):0.1016414544):0.0125274989,podarcis_muralis:0.0928050764);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t postn_m_tree.treefile -m "GTR{1.64811,3.89814,1.07294,1.31322,6.7981}+F{0.326426,0.197141,0.221518,0.254915}+G4{0.576757}" --length 3222
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s postn_codon_m.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s postn_codon_m.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Nov  1 02:47:46 2026
+Total CPU time used: 130.433 seconds (0h:2m:10s)
+Total wall-clock time used: 18.6301 seconds (0h:0m:18s)
+

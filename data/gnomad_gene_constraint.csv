@@ -1,0 +1,3 @@
+gene,ensembl_gene,oe_mis,oe_mis_lower,oe_mis_upper,oe_lof,oe_lof_lower,oe_lof_upper,pli,mis_z,source
+TGFBI,ENSG00000120708,0.957,0.904,1.013,0.678,0.541,0.858,0.0,0.547,"gnomAD v4 gene_constraint, queried 2026-11-01"
+POSTN,ENSG00000133110,0.943,0.894,0.994,0.68,0.561,0.828,,,"gnomAD v4 gene_constraint, queried 2026-11-01"

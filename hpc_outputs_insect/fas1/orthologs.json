@@ -1,0 +1,282 @@
+[
+ {
+  "species": "drosophila_innubila_gca004354385v1rs",
+  "id": "LOC117792479",
+  "protein_id": "XP_034488532.1",
+  "perc_id": 74.0741,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_subobscura_gca008121235v1rs",
+  "id": "LOC117897169",
+  "protein_id": "XP_034661737.1",
+  "perc_id": 78.3745,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_guanche_gca900245975v1rs",
+  "id": "LOC117585195",
+  "protein_id": "XP_034130441.1",
+  "perc_id": 78.8099,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_eugracilis_gca018153835v1rs",
+  "id": "LOC108111493",
+  "protein_id": "XP_017076486.1",
+  "perc_id": 94.2137,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_grimshawi_gca018153295v1rs",
+  "id": "LOC6567408",
+  "protein_id": "XP_043070742.1",
+  "perc_id": 76.6423,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_ficusphila_gca018152265v1rs",
+  "id": "LOC108087005",
+  "protein_id": "XP_017039636.1",
+  "perc_id": 92.6537,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_santomea_gca016746245v2rs",
+  "id": "LOC120450729",
+  "protein_id": "XP_039489770.1",
+  "perc_id": 94.6064,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_pseudoobscura_gca009870125v2rs",
+  "id": "LOC4801486",
+  "protein_id": "XP_033232981.1",
+  "perc_id": 79.5356,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_teissieri_gca016746235v2rs",
+  "id": "LOC122619219",
+  "protein_id": "XP_043651927.1",
+  "perc_id": 94.6064,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_busckii_gca011750605v1rs",
+  "id": "LOC108603426",
+  "protein_id": "XP_017847722.1",
+  "perc_id": 76.4535,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_ananassae_gca017639315v2rs",
+  "id": "LOC6499854",
+  "protein_id": "XP_044570037.1",
+  "perc_id": 85.5685,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_mauritiana_gca004382145v1rs",
+  "id": "LOC117142267",
+  "protein_id": "XP_033162024.1",
+  "perc_id": 96.7647,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_albomicans_gca009650485v2rs",
+  "id": "LOC117576501",
+  "protein_id": "XP_051863458.1",
+  "perc_id": 75.0367,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_gunungcola_gca025200985v1rs",
+  "id": "LOC128252741",
+  "protein_id": "XP_052836686.1",
+  "perc_id": 90.1146,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_rhopaloa_gca018152115v1rs",
+  "id": "LOC108043554",
+  "protein_id": "XP_016977795.1",
+  "perc_id": 91.2913,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_hydei_gca003285905v2rs",
+  "id": "LOC111598931",
+  "protein_id": "XP_023170178.2",
+  "perc_id": 75.6204,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_biarmipes_gca025231255v1rs",
+  "id": "LOC108023212",
+  "protein_id": "XP_016948005.1",
+  "perc_id": 94.9405,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_willistoni_gca018902025v2rs",
+  "id": "LOC6649701",
+  "protein_id": "XP_023035373.1",
+  "perc_id": 77.2321,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_miranda_gca003369915v2rs",
+  "id": "LOC108156145",
+  "protein_id": "XP_033244555.1",
+  "perc_id": 79.5356,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_mojavensis_gca018153725v1rs",
+  "id": "LOC6574695",
+  "protein_id": "XP_015023086.1",
+  "perc_id": 74.9638,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_erecta_gca003286155v2rs",
+  "id": "LOC6552493",
+  "protein_id": "XP_026832098.1",
+  "perc_id": 96.7017,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_yakuba_gca016746365v2rs",
+  "id": "LOC6536706",
+  "protein_id": "XP_039231026.1",
+  "perc_id": 94.898,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_subpulchrella_gca014743375v2rs",
+  "id": "LOC119545709",
+  "protein_id": "XP_037707423.1",
+  "perc_id": 93.4211,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_obscura_gca018151105v1rs",
+  "id": "LOC111066677",
+  "protein_id": "XP_022211132.2",
+  "perc_id": 79.1606,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_navojoa_gca001654015v2rs",
+  "id": "LOC108655575",
+  "protein_id": "XP_017962855.1",
+  "perc_id": 74.9638,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_simulans_gca016746395v2rs",
+  "id": "LOC6727789",
+  "protein_id": "XP_016034372.1",
+  "perc_id": 95.7726,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_sechellia_gca004382195v2rs",
+  "id": "LOC6616848",
+  "protein_id": "XP_032576608.1",
+  "perc_id": 99.5468,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_persimilis_gca003286085v2rs",
+  "id": "LOC6588037",
+  "protein_id": "XP_026840283.1",
+  "perc_id": 79.8834,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_montana_gca035044405v1rs",
+  "id": "GeneID_135435967",
+  "protein_id": "XP_064549346.1",
+  "perc_id": 74.7826,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_takahashii_gca030179915v2rs",
+  "id": "GeneID_108062355",
+  "protein_id": "XP_017004476.1",
+  "perc_id": 93.0197,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_virilis_gca030788295v1rs",
+  "id": "GeneID_6630378",
+  "protein_id": "XP_015027666.1",
+  "perc_id": 76.8328,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_sulfurigaster_gca023558435v2rs",
+  "id": "LOC133839342",
+  "protein_id": "XP_062126774.1",
+  "perc_id": 75.1836,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_tropicalis_gca018151085v1rs",
+  "id": "GeneID_137583892",
+  "protein_id": "XP_068155172.1",
+  "perc_id": 77.533,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_novamexicana_gca003285875v3rs",
+  "id": "LOC115771630",
+  "protein_id": "XP_030573281.1",
+  "perc_id": 76.3393,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_serrata_gca002093755v2rs",
+  "id": "LOC110191335",
+  "protein_id": "XP_020817829.1",
+  "perc_id": 91.5929,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_nasuta_gca023558535v2rs",
+  "id": "LOC132787608",
+  "protein_id": "XP_060650752.1",
+  "perc_id": 75.2212,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_elegans_gca018152505v1rs",
+  "id": "LOC108135102",
+  "protein_id": "XP_017111169.1",
+  "perc_id": 92.3538,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_kikkawai_gca030179895v2rs",
+  "id": "GeneID_108077764",
+  "protein_id": "XP_070142436.1",
+  "perc_id": 91.9643,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_suzukii_gca037355615v1rs",
+  "id": "GeneID_108015665",
+  "protein_id": "XP_065722881.1",
+  "perc_id": 94.8148,
+  "type": "ortholog_one2one"
+ },
+ {
+  "species": "drosophila_bipectinata_gca030179905v2rs",
+  "id": "GeneID_108129734",
+  "protein_id": "XP_070137653.1",
+  "perc_id": 87.6133,
+  "type": "ortholog_one2one"
+ }
+]

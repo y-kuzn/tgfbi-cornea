@@ -1,0 +1,4 @@
+pdb,chains,construct_fragment,construct_from,construct_to,construct_mutation,construct_contains_FAS1_3,modelled_from,modelled_to,spans_the_motif,motif_as_resolved,differences_from_wild_type
+9OEK,10,FAS1-4 domain,503,657,V624M,False,569,609,False,,
+8HGA,4,,611,633,G623R,False,611,633,True,ATNRV,G623R
+8HIA,20,,611,633,,False,611,633,True,ATNRV,G623R

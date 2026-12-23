@@ -1,0 +1,5 @@
+pdb,state,residues_of_window_present,rsa_window_615_624,rsa_M619
+5NV6,assembled protein,10,0.148,0.039
+5NV6,FAS1-4 excised from the assembled structure,10,0.238,0.399
+2VXP,"isolated FAS1-4, crystal",10,0.239,0.368
+2LTB,"isolated FAS1-4, NMR (first model)",10,0.249,0.512

@@ -1,0 +1,7 @@
+quantity,stated,measured,verdict
+columns after removal,1074,1074,measured from the shipped alignment
+occupancy after removal,0.778,0.778,measured from the shipped alignment
+species entering the first alignment,125,125,count from shipped table (Ensembl release 116)
+assemblies removed after it,11,11,count from shipped table (Ensembl release 116)
+mean protein length of that set,,837.76,from shipped table (Ensembl release 116)
+columns before removal,2944,2935-2944,inside the window (at the upper edge)
